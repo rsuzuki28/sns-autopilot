@@ -1,0 +1,22 @@
+{
+  "id": "x-02",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-01T12:15:00+09:00",
+  "theme": "【タグ:ラウンジ・特典】12:15／単発ポスト／実写真あり（スタアラゴールド表記のラウンジ入口）／SFC PLUS・LITEの判定期間が12/16開始",
+  "intent": "保存・フォロー。ブログ誘導なし",
+  "text": "2028年4月からSFCは2種類に。判定は12/16開始。\n\n判定期間：2026/12/16〜2027/12/15\n・年300万円以上決済→SFC PLUS\n・300万円未満→SFC LITE（スタアラはシルバー）\n\n決済先のカードは年内に整理を（ANA公式 11/23確認）",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/jp/amc/super-flyers-card/update2026/"
+  ],
+  "blog_url": "",
+  "media": [
+    "photo.jpg"
+  ],
+  "materials": [
+    "1mZTR0KM8CtPw_bHZbq6fcz4qiScJKCZW"
+  ],
+  "warnings": []
+}
