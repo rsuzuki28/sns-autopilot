@@ -16,13 +16,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 161,
+   "impression_count": 165,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 12.58
+  "score": 12.29
  },
  "2026-11-23/x-04": {
   "key": "2026-11-23/x-04",
@@ -41,13 +41,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 111,
+   "impression_count": 114,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 18.13
+  "score": 17.66
  },
  "2026-11-23/ig-carousel": {
   "key": "2026-11-23/ig-carousel",
@@ -84,13 +84,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 83,
+   "impression_count": 89,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 24.18
+  "score": 22.56
  },
  "2026-11-24/x-03": {
   "key": "2026-11-24/x-03",
@@ -110,13 +110,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 39,
+   "impression_count": 41,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 51.32
+  "score": 48.82
  },
  "2026-11-24/x-04": {
   "key": "2026-11-24/x-04",
@@ -140,12 +140,12 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 140,
+   "impression_count": 160,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 14.43
+  "score": 12.66
  }
 }
