@@ -84,13 +84,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 89,
+   "impression_count": 91,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 22.56
+  "score": 22.07
  },
  "2026-11-24/x-03": {
   "key": "2026-11-24/x-03",
@@ -110,13 +110,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 41,
+   "impression_count": 44,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 48.82
+  "score": 45.5
  },
  "2026-11-24/x-04": {
   "key": "2026-11-24/x-04",
@@ -140,12 +140,12 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 160,
+   "impression_count": 164,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 12.66
+  "score": 12.36
  }
 }
