@@ -1,0 +1,19 @@
+{
+  "id": "x-03",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-04T18:30:00+09:00",
+  "theme": "最新キャンペーン速報＋交換ルート（ANAマイル→Marriott 20%増量と減額特典の比較）",
+  "intent": "テーマタグ：キャンペーン速報｜形式：X単体｜投稿時刻：18:30｜素材：なし｜1行目の型：A（具体的な数字）｜CTA：問いかけ（他者リプ狙い）｜ブログ誘導：なし｜狙い：ANAマイル保有者全体に届くよう1行目で対象を広く示す。締切まで約2か月あり『3日以上前』ルールを満たす。今週の速報枠の1本としてカウント",
+  "text": "ANAマイル→Marriott Bonvoyポイントが20%増量。\n・10,000マイル→12,000ポイント\n・2027/1/31 23:59申込完了分まで\n\n一方、ANAの中国大陸の減額特典は片道5,000マイル（12/5〜20ほか）。\n\n交換前に、特典航空券で使う場合と比べてから。\nホテルに回す？飛行機に使う？",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/jp/mycampaign/",
+    "https://www.ana.co.jp/ja/jp/mycampaign/discount-mile-2026-11/international-flight-awards/"
+  ],
+  "blog_url": "",
+  "media": [],
+  "materials": [],
+  "warnings": []
+}
