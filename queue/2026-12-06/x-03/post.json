@@ -1,0 +1,20 @@
+{
+  "id": "x-03",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-06T18:30:00+09:00",
+  "theme": "初心者向け基礎｜アメックス→ANAマイルの通常移行（上限なしキャンペーン終了後）",
+  "intent": "キャンペーン終了後に残る通常ルールを整理する初心者向け基礎。ストック型記事へ誘導（リプ欄にUTM付きリンク）。【記録】形式:X単発／投稿時刻:18:30／素材:なし／1行目の型:A（数字）／CTA種別:ブログ誘導（リプ欄）／テーマタグ:初心者向け基礎",
+  "text": "年40,000マイルまで、1ポイント＝1マイル。\nアメックス→ANAマイルの通常移行の基本です。\n\n・上限なしキャンペーンは11/30で終了\n・11月申込分のマイル積算は12月末予定\n・ANAコース参加費は年5,500円（税込）\n・参加費の元が取れるかは移すマイル数次第",
+  "thread": [
+    "詳しい解説はブログにまとめています。プロフィールのリンクからどうぞ"
+  ],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.americanexpress.com/ja-jp/rewards/membership-rewards/agency/ANA/移行上限なしキャンペーン/ana1-ncap"
+  ],
+  "blog_url": "https://cc-lifeblog.com/amex-ana-mile-no-cap-campaign-2026/",
+  "media": [],
+  "materials": [],
+  "warnings": []
+}
