@@ -1,0 +1,22 @@
+{
+  "id": "x-01",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-07T07:30:00+09:00",
+  "theme": "ポイ活・交換ルート／ANAカードマイルプラス（12/15締切・参加登録必須）",
+  "intent": "【記録】テーマタグ：キャンペーン速報｜形式：単発ポスト｜投稿時刻：07:30｜素材：あり（羽田ANA FESTA併設スタバ）※素材なし版は最後の写真の一文を削除｜1行目の型：A（数字）｜CTA種別：行動喚起（参加登録）｜ブログ誘導なし｜締切12/15の8日前で、3日以上前ルールを満たす",
+  "text": "スタバでANAマイル最大4倍。\n12/15（火）までの「ANAカードマイルプラス」です（12/7時点）。\n\n・対象：スタバ、マツキヨ、ココカラファイン、apollostation等\n・事前の参加登録が必要\n\n写真は11/17修行時の羽田のスタバ。\n登録だけ先に済ませておくと安心です。",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/jp/amc/anacard/cardmileplus/"
+  ],
+  "blog_url": "",
+  "media": [
+    "photo.jpg"
+  ],
+  "materials": [
+    "18SPfege_l48b6m_IFZ1E7hYXrq8lG7Bm"
+  ],
+  "warnings": []
+}
