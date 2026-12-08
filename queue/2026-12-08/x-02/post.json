@@ -1,0 +1,19 @@
+{
+  "id": "x-02",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-08T12:15:00+09:00",
+  "theme": "年会費回収｜マリオットアメックス・プレミアムを申し込む/見送るの線引き",
+  "intent": "記録｜タグ=年会費回収｜形式=単発｜投稿時刻=12:15｜素材=なし｜1行目の型=B（結論から書きます）｜CTA=問いかけ（他者リプ狙い）｜狙い=最多インプだった『保有者の一人称＋決済額で線引き』型をテーマAで再現。ブログ（マリオット記事）は旧年会費のままなので誘導しない",
+  "text": "結論から書きます。\n私も持つマリオットアメックス・プレミアム、年会費は82,500円（11/21確認）。\n\n2025/8/21以降の申込なら\n・年400万円以上使える→最大75,000ptの無料宿泊\n・届かない→無料宿泊なし。他特典で回収できるか要計算\n\nあなたは申し込む？見送る？",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.americanexpress.com/ja-jp/benefits/marriott-bonvoy-premium-card/faq/",
+    "https://www.americanexpress.com/ja-jp/credit-cards/marriott-bonvoy-premium/"
+  ],
+  "blog_url": "",
+  "media": [],
+  "materials": [],
+  "warnings": []
+}
