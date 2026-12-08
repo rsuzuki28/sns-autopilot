@@ -1,0 +1,22 @@
+{
+  "id": "x-03",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-09T18:30:00+09:00",
+  "theme": "SFC改定（これから修行する人向け）：PLUS/LITEの線引き",
+  "intent": "記録｜テーマタグ:制度改定／形式:単発＋写真／投稿時刻:2026-12-09 18:30／素材:あり（優先搭乗Group 2の案内看板。SFC・プラチナの表記入り）／1行目の型:対象者提示（A/B検証の対象外）／CTA:なし／ブログ誘導:なし（週2本の上限を21:30に回す）｜素材なし版:本文はそのままで、写真なしでも成立する｜狙い:判定期間の開始（12/16）前に出すSFC改定2本のうち「これから修行する人向け」",
+  "text": "これからSFC修行をする人へ。\n\n2028年4月からSFCは2種類に（年間カード決済で判定）。\n・300万円以上→PLUS：スターアライアンスゴールド\n・300万円未満→LITE：同シルバー\n\n修行費用とは別に、年300万円をカードに集められるかで狙い方が変わります。\n（ANA公式・11/23確認）",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/jp/amc/super-flyers-card/update2026/"
+  ],
+  "blog_url": "",
+  "media": [
+    "photo.jpg"
+  ],
+  "materials": [
+    "1SF-hGEEq3md-TudZFptKR-QzFwznSgkz"
+  ],
+  "warnings": []
+}
