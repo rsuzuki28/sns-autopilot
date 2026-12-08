@@ -147,5 +147,30 @@
    "retweet_count": 0
   },
   "score": 12.36
+ },
+ "2026-12-08/x-01": {
+  "key": "2026-12-08/x-01",
+  "platform": "x",
+  "kind": "post",
+  "remote_id": "2130130545128456648",
+  "posted_at": "2026-12-08T11:41:12.879577+09:00",
+  "theme": "キャンペーン速報｜ANAカードマイルプラス最大4倍（12/15まで）",
+  "intent": "記録｜タグ=キャンペーン速報（初心者向け基礎を兼ねる）｜形式=単発｜投稿時刻=07:30｜素材=あり（羽田のANA FESTA併設スタバ）｜1行目の型=A（数字）｜CTA=行動（参加登録）｜狙い=朝の軽い速報。締切12/15の7日前なので3日前ルールを満たす。1行目で『ANAカード保有者全般』に広く当てる",
+  "summary": "スタバ・ドラッグストアでANAマイル最大4倍。\nANAカードマイルプラスの企画は12/15（火）まで。\n\n・対象：スターバックス、マツモトキヨシ、ココカラファイン等\n・参加登録が必要\n・倍率と条件は公式で確認を\n\nANAカード保有者は、登録だけ先に。",
+  "blog_url": "",
+  "materials": [
+   "18SPfege_l48b6m_IFZ1E7hYXrq8lG7Bm"
+  ],
+  "url": "https://x.com/i/web/status/2130130545128456648",
+  "thread_ids": [],
+  "metrics": {
+   "bookmark_count": 0,
+   "impression_count": 3,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0
+  },
+  "score": 0.0
  }
 }

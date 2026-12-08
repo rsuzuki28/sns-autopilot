@@ -1,56 +1,6 @@
 {
-  "updated_at": "2026-12-07T17:40:54.931417+09:00",
+  "updated_at": "2026-12-08T12:46:44.774039+09:00",
   "posts": [
-    {
-      "key": "2026-11-23/x-03",
-      "platform": "x",
-      "kind": "post",
-      "remote_id": "2124801344188084319",
-      "posted_at": "2026-11-23T18:44:55.370658+09:00",
-      "theme": "クレカ比較・選び方（ANAダイナース プレミアム値上げ後の判断）",
-      "intent": "保有者として値上げを隠さず伝え、決済額で残す人・切り替える人を分ける",
-      "summary": "結論から書きます。\n私のメインカード、ANAダイナース プレミアムは年会費198,000円に（+27,500円）。\n\n残す目安\n・年200万円以上を集約（約30,000マイルの試算）\n・家族会員無料を使う（2人なら1人99,000円）\n\n年100万円未満なら、一般（33,000円）かSFC（34,100円）への切替を検討。",
-      "blog_url": "https://cc-lifeblog.com/ana-diners-annual-fee-revision-2026/",
-      "materials": [],
-      "url": "https://x.com/i/web/status/2124801344188084319",
-      "thread_ids": [
-        "2124801357786030148"
-      ],
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 165,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 0
-      },
-      "score": 12.29
-    },
-    {
-      "key": "2026-11-23/x-04",
-      "platform": "x",
-      "kind": "post",
-      "remote_id": "2124843563943182771",
-      "posted_at": "2026-11-23T21:32:41.381967+09:00",
-      "theme": "最新キャンペーン速報（ANAとJALのブラックフライデー特典航空券比較）",
-      "intent": "夜の保存されやすい比較まとめ。ANA・JAL両方のマイラーに届く切り口",
-      "summary": "保存版｜ブラックフライデーの特典航空券、ANAとJALの違い\n\nANA\n・国内線全路線＋国際線36路線が減額\n・発券は11/24 23:59まで\n\nJAL\n・対象の国際線が減額、ホノルル片道14,000マイルから\n・申込は11/30まで\n\n締切の早いANAから先に確認を。",
-      "blog_url": "https://cc-lifeblog.com/ana-mile-award-ticket-guide-2026/",
-      "materials": [],
-      "url": "https://x.com/i/web/status/2124843563943182771",
-      "thread_ids": [
-        "2124843577620717889"
-      ],
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 114,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 0
-      },
-      "score": 17.66
-    },
     {
       "key": "2026-11-24/x-02",
       "platform": "x",
@@ -131,6 +81,31 @@
         "retweet_count": 0
       },
       "score": 12.36
+    },
+    {
+      "key": "2026-12-08/x-01",
+      "platform": "x",
+      "kind": "post",
+      "remote_id": "2130130545128456648",
+      "posted_at": "2026-12-08T11:41:12.879577+09:00",
+      "theme": "キャンペーン速報｜ANAカードマイルプラス最大4倍（12/15まで）",
+      "intent": "記録｜タグ=キャンペーン速報（初心者向け基礎を兼ねる）｜形式=単発｜投稿時刻=07:30｜素材=あり（羽田のANA FESTA併設スタバ）｜1行目の型=A（数字）｜CTA=行動（参加登録）｜狙い=朝の軽い速報。締切12/15の7日前なので3日前ルールを満たす。1行目で『ANAカード保有者全般』に広く当てる",
+      "summary": "スタバ・ドラッグストアでANAマイル最大4倍。\nANAカードマイルプラスの企画は12/15（火）まで。\n\n・対象：スターバックス、マツモトキヨシ、ココカラファイン等\n・参加登録が必要\n・倍率と条件は公式で確認を\n\nANAカード保有者は、登録だけ先に。",
+      "blog_url": "",
+      "materials": [
+        "18SPfege_l48b6m_IFZ1E7hYXrq8lG7Bm"
+      ],
+      "url": "https://x.com/i/web/status/2130130545128456648",
+      "thread_ids": [],
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "score": 0.0
     },
     {
       "key": "2026-11-23/ig-carousel",
