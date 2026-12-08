@@ -1,0 +1,18 @@
+{
+  "id": "x-02",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-09T12:15:00+09:00",
+  "theme": "交換ルート速報：ANAマイル→Marriott Bonvoyポイント20%増量",
+  "intent": "記録｜テーマタグ:キャンペーン速報／形式:単発テキスト／投稿時刻:2026-12-09 12:15／素材:なし（ホテル写真の素材なし）／1行目の型:対象者提示（A/B検証の対象外）／CTA:なし／ブログ誘導:なし｜狙い:今週の速報枠1本目（週2本まで）。締切まで50日以上あり、締切3日前ルールを満たす。対象はANAマイレージクラブとMarriott Bonvoyの両会員（Bonvoyは無料登録可）",
+  "text": "ANAマイルの使い道に迷っている人向け。\n\nANAマイル→Marriott Bonvoyポイントの交換が20%増量中。\n・通常 10,000マイル→10,000pt\n・期間中 10,000マイル→12,000pt\n・申込完了 2027/1/31 23:59まで\n\n特典航空券の予定がある人は、先に航空券の必要マイルと比べてから。",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/jp/mycampaign/marriott-2026-12/"
+  ],
+  "blog_url": "",
+  "media": [],
+  "materials": [],
+  "warnings": []
+}
