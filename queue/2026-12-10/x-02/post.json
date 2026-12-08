@@ -1,0 +1,19 @@
+{
+  "id": "x-02",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-10T12:15:00+09:00",
+  "theme": "SFC改定（これから修行する人向け）",
+  "intent": "【12:15】記録：テーマタグ＝制度改定／形式＝単発・素材なし／投稿時刻＝12:15／素材＝なし／1行目の型＝A/B対象外（対象者明示）／CTA種別＝なし／ブログ誘導＝なし。判定期間開始（12/16）前の『これから修行する人向け』1本目。",
+  "text": "これからSFC修行を始める人へ。\n\n取得の流れは同じでも、取った後が変わります。\n\n・取得：年50,000PPでプラチナ→SFC申込\n・判定：ANAカード等の年間決済300万円以上でPLUS、未満でLITE\n・初回の判定期間：12/16〜2027/12/15\n\n修行の総額と一緒に、決済の置き場所も決めておくのが近道です。",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/jp/promotion/sfc/update-2026-revised/",
+    "https://www.ana.co.jp/ja/jp/amc/super-flyers-card/update2026/"
+  ],
+  "blog_url": "",
+  "media": [],
+  "materials": [],
+  "warnings": []
+}

@@ -1,0 +1,31 @@
+{
+  "id": "x-04",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-10T21:30:00+09:00",
+  "theme": "SFC改定（保有者向け・決済額300万円の線引き）",
+  "intent": "【21:30・必達枠】記録：テーマタグ＝制度改定／形式＝スレッド4ツイート／投稿時刻＝21:30／素材＝あり（ANAラウンジ入口・スターアライアンスゴールド）※素材なし版も可／1行目の型＝A（数字始まり）／CTA種別＝二択問いかけ＋ブログ（リプ欄）／ブログ誘導＝あり（SFC改定記事、utm_source=x&utm_medium=social&utm_campaign=2026w50）。判定期間開始前の『保有者向け』。最多インプ型（保有者の一人称＋決済額で線引き）を応用。",
+  "text": "12/16から、SFCは「年300万円」で2種類に分かれます。\n\n保有者向けに整理しました（ANA公式・11/23確認）。\n\n・判定期間：2026/12/16〜2027/12/15\n・ANAカード・ANA Payの年間決済300万円以上→SFC PLUS\n・300万円未満→SFC LITE\n・新区分は2028年4月から\n\n続きはスレッドで。",
+  "thread": [
+    "LITEになると（9月の見直し内容・報道ベース）\n\n・国内線ANAラウンジ：混雑時を除き事前予約制で利用可\n・国際線ANAラウンジ：羽田・成田・ホノルルのみ\n・スターアライアンス：シルバー\n\nPLUSはゴールドを維持。予約制の運用の細部は公式の続報待ちです。",
+    "私はSFCをANAダイナース プレミアム（年会費198,000円）で持っています。\n\nこれまでの残す目安は「年200万円以上を集約できるか」でした。\n12/16からは、ここに「年300万円でPLUS」という線が加わります。\n\n年会費とラウンジ・ステイタスをまとめて判断する1年になります。",
+    "注意点\n・ANAグループ便で100万ライフタイムマイル到達者は、決済額に関係なくPLUSと報じられています\n・2028年度のライフソリューション（ステイタス）とは別の制度\n・4月案のままの記事も多いので公式で確認を\n\nあなたは300万円、集約する？しない？",
+    "詳しい解説はブログにまとめています。プロフィールのリンクからどうぞ"
+  ],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/jp/promotion/sfc/update-2026-revised/",
+    "https://www.ana.co.jp/ja/jp/amc/super-flyers-card/update2026/",
+    "https://www.bousaid.com/20260930-ana-sfc-revision-2026/",
+    "https://teamelite.jp/travel/ana-sfc-minaoshi-9gatsu-checkpoints/",
+    "https://www.diners.co.jp/"
+  ],
+  "blog_url": "https://cc-lifeblog.com/2026%e5%b9%b45%e6%9c%88%e6%94%b9%e8%a8%82%e3%81%a7%e5%a4%89%e3%82%8f%e3%82%8bsfc%e6%88%a6%e7%95%a5/",
+  "media": [
+    "photo.jpg"
+  ],
+  "materials": [
+    "1fzlhq1PkS-nWYLbSuBto0DK7TJqooUGz"
+  ],
+  "warnings": []
+}
