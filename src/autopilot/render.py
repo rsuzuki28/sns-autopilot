@@ -180,19 +180,44 @@ def _phone_inset(path: Path, height: int) -> Image.Image:
     return frame
 
 
+def _pill_layout(d, text: str, max_w: int):
+    """サブタイトルの帯が画面からはみ出さないよう、文字を縮め、必要なら2行に折り返す。"""
+    for size in (40, 36, 32):
+        f = font("bold", size)
+        if d.textlength(text, font=f) + 56 <= max_w:
+            return f, [text]
+    f, lines = fit(d, text, "bold", [36, 32, 30, 28], max_w - 56, 2)
+    return f, lines
+
+
+def _draw_pill(d, text: str, x: int, y_top: int, max_w: int, fill) -> int:
+    f, lines = _pill_layout(d, text, max_w)
+    lh = int(f.size * 1.35)
+    h = max(64, lh * len(lines) + 24)
+    sw = int(max(d.textlength(l, font=f) for l in lines)) + 56
+    d.rounded_rectangle([x, y_top, x + sw, y_top + h], radius=32, fill=fill)
+    ty = y_top + (h - lh * len(lines)) // 2 + lh // 2
+    for l in lines:
+        d.text((x + 28, ty), l, font=f, fill=(255, 255, 255), anchor="lm")
+        ty += lh
+    return h
+
+
+def _pill_height(d, text: str, max_w: int) -> int:
+    f, lines = _pill_layout(d, text, max_w)
+    return max(64, int(f.size * 1.35) * len(lines) + 24)
+
+
 def carousel_cover_screenshot(t: Theme, title: str, subtitle: str, photo: Path) -> Image.Image:
     im = Image.new("RGB", (W, H), t.brand)
     d = ImageDraw.Draw(im)
     phone = _phone_inset(photo, 640)
     im.paste(phone, ((W - phone.width) // 2, 70), phone)
     d = ImageDraw.Draw(im)
-    fs = font("bold", 40)
-    sw = int(d.textlength(subtitle, font=fs)) + 56
     y = 70 + phone.height + 60
-    d.rounded_rectangle([80, y, 80 + sw, y + 64], radius=32, fill=t.accent)
-    d.text((108, y + 32), subtitle, font=fs, fill=(255, 255, 255), anchor="lm")
+    ph = _draw_pill(d, subtitle, 80, y, W - 160, t.accent)
     ft, lines = fit(d, title, "bold", [96, 88, 80, 72, 64], W - 160, 3)
-    _draw_lines(d, lines, ft, 80, y + 100, (255, 255, 255), 1.3)
+    _draw_lines(d, lines, ft, 80, y + ph + 36, (255, 255, 255), 1.3)
     d.rectangle([0, H - 24, W, H], fill=t.accent)
     fh = font("regular", 34)
     d.text((W - 80, H - 100), "スワイプ →", font=fh, fill=(255, 255, 255), anchor="ra")
@@ -212,10 +237,8 @@ def carousel_cover(t: Theme, title: str, subtitle: str, total: int, photo: Path 
     lh = int(ft.size * 1.35)
     block_h = lh * len(lines)
     y = (H - 200 - block_h) if photo else (H - block_h) // 2
-    fs = font("bold", 40)
-    sw = int(d.textlength(subtitle, font=fs)) + 56
-    d.rounded_rectangle([80, y - 100, 80 + sw, y - 36], radius=32, fill=t.accent)
-    d.text((108, y - 68), subtitle, font=fs, fill=(255, 255, 255), anchor="lm")
+    ph = _pill_height(d, subtitle, W - 160)
+    _draw_pill(d, subtitle, 80, y - 36 - ph, W - 160, t.accent)
     _draw_lines(d, lines, ft, 80, y, (255, 255, 255), 1.35)
     fh = font("regular", 34)
     d.text((W - 80, H - 100), "スワイプ →", font=fh, fill=(255, 255, 255), anchor="ra")
