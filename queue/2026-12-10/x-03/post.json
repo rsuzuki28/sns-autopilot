@@ -1,0 +1,19 @@
+{
+  "id": "x-03",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-10T18:30:00+09:00",
+  "theme": "初心者向け基礎（マイルとPPの違い）",
+  "intent": "【18:30】記録：テーマタグ＝初心者向け基礎／形式＝単発・素材なし／投稿時刻＝18:30／素材＝なし／1行目の型＝A/B対象外（定義始まり）／CTA種別＝二択問いかけ／ブログ誘導＝なし。週1本以上の初心者向け基礎の1本目。対象を広く取る。",
+  "text": "マイルとPPは別物です。\n\n・マイル：特典航空券などに使う\n・PP（プレミアムポイント）：ステイタス判定用\n\n年間PPの目安（うちANAグループ便）\n・プラチナ 50,000（25,000）\n・ダイヤモンド 100,000（50,000）\n\nSFCはプラチナ達成後に申し込めるカード。\n\nあなたが貯めたいのはどっち？",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/jp/amc/premium/overview/status-life/usage_performance/2027/",
+    "https://www.ana.co.jp/ja/jp/amc/super-flyers-card/update2026/"
+  ],
+  "blog_url": "",
+  "media": [],
+  "materials": [],
+  "warnings": []
+}
