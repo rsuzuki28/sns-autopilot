@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T09:57:35.254067+09:00",
+  "updated_at": "2026-12-10T14:14:22.536882+09:00",
   "posts": [
     {
       "key": "2026-12-08/x-01",
@@ -18,13 +18,13 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 11,
+        "impression_count": 18,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "score": 0.01
+      "score": 0.02
     },
     {
       "key": "2026-12-08/x-03",
@@ -41,7 +41,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 6,
+        "impression_count": 13,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -64,7 +64,109 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 2,
+        "impression_count": 22,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "score": 0.02
+    },
+    {
+      "key": "2026-12-09/x-02",
+      "platform": "x",
+      "kind": "post",
+      "remote_id": "2130544015359529312",
+      "posted_at": "2026-12-09T15:04:11.662236+09:00",
+      "theme": "交換ルート速報：ANAマイル→Marriott Bonvoyポイント20%増量",
+      "intent": "記録｜テーマタグ:キャンペーン速報／形式:単発テキスト／投稿時刻:2026-12-09 12:15／素材:なし（ホテル写真の素材なし）／1行目の型:対象者提示（A/B検証の対象外）／CTA:なし／ブログ誘導:なし｜狙い:今週の速報枠1本目（週2本まで）。締切まで50日以上あり、締切3日前ルールを満たす。対象はANAマイレージクラブとMarriott Bonvoyの両会員（Bonvoyは無料登録可）",
+      "summary": "ANAマイルの使い道に迷っている人向け。\n\nANAマイル→Marriott Bonvoyポイントの交換が20%増量中。\n・通常 10,000マイル→10,000pt\n・期間中 10,000マイル→12,000pt\n・申込完了 2027/1/31 23:59まで\n\n特典航空券の予定がある人は、先に航空券の必要マイルと比べてから。",
+      "blog_url": "",
+      "materials": [],
+      "url": "https://x.com/i/web/status/2130544015359529312",
+      "thread_ids": [],
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 17,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "score": 0.02
+    },
+    {
+      "key": "2026-12-09/x-03",
+      "platform": "x",
+      "kind": "post",
+      "remote_id": "2130596528158884321",
+      "posted_at": "2026-12-09T18:32:51.863332+09:00",
+      "theme": "SFC改定（これから修行する人向け）：PLUS/LITEの線引き",
+      "intent": "記録｜テーマタグ:制度改定／形式:単発＋写真／投稿時刻:2026-12-09 18:30／素材:あり（優先搭乗Group 2の案内看板。SFC・プラチナの表記入り）／1行目の型:対象者提示（A/B検証の対象外）／CTA:なし／ブログ誘導:なし（週2本の上限を21:30に回す）｜素材なし版:本文はそのままで、写真なしでも成立する｜狙い:判定期間の開始（12/16）前に出すSFC改定2本のうち「これから修行する人向け」",
+      "summary": "これからSFC修行をする人へ。\n\n2028年4月からSFCは2種類に（年間カード決済で判定）。\n・300万円以上→PLUS：スターアライアンスゴールド\n・300万円未満→LITE：同シルバー\n\n修行費用とは別に、年300万円をカードに集められるかで狙い方が変わります。\n（ANA公式・11/23確認）",
+      "blog_url": "",
+      "materials": [
+        "1SF-hGEEq3md-TudZFptKR-QzFwznSgkz"
+      ],
+      "url": "https://x.com/i/web/status/2130596528158884321",
+      "thread_ids": [],
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 46,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "score": 0.05
+    },
+    {
+      "key": "2026-12-09/x-04",
+      "platform": "x",
+      "kind": "post",
+      "remote_id": "2130642002777932108",
+      "posted_at": "2026-12-09T21:33:43.836830+09:00",
+      "theme": "SFC改定（保有者向け）：300万円の線引きスレッド",
+      "intent": "記録｜テーマタグ:制度改定／形式:スレッド4ツイート＋写真／投稿時刻:2026-12-09 21:30（必達枠）／素材:あり（スターアライアンスゴールドの表示があるANAラウンジ入口）／1行目の型:A（数字始まり）／CTA:二択の問いかけ（週3本のうち1本目）／ブログ誘導:あり（SFC改定記事。リプ欄に設置、今週1本目）｜素材なし版:本文はそのままで、写真なしでも成立する｜狙い:保存されやすい夜のまとめ。最多インプだった「保有者の一人称＋決済額で線引き」型をSFCに応用",
+      "summary": "300万円。\nSFCを持っている人が、12/16から意識する数字です。\n\n2028年4月以降\n・年間カード決済300万円以上→SFC PLUS\n・300万円未満→SFC LITE\n\n判定期間は2026/12/16〜2027/12/15（ANA公式・11/23確認）。\nSFC保有者として、私の線引きをスレッドで。",
+      "blog_url": "",
+      "materials": [
+        "1mZTR0KM8CtPw_bHZbq6fcz4qiScJKCZW"
+      ],
+      "url": "https://x.com/i/web/status/2130642002777932108",
+      "thread_ids": [
+        "2130642017244074439",
+        "2130642031169130973",
+        "2130642045467607095"
+      ],
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 34,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "score": 58.86
+    },
+    {
+      "key": "2026-12-10/x-01",
+      "platform": "x",
+      "kind": "post",
+      "remote_id": "2130836860398379386",
+      "posted_at": "2026-12-10T10:27:51.491957+09:00",
+      "theme": "SFC・ダイヤ修行（全区間プレミアムクラスの理由・実体験）",
+      "intent": "【07:30・余力枠】記録：テーマタグ＝ラウンジ・特典／形式＝単発・写真1枚／投稿時刻＝07:30／素材＝あり（プレミアムクラス和食）※素材なし版は同文で画像なし／1行目の型＝A/B対象外（一人称の方針宣言）／CTA種別＝なし／ブログ誘導＝なし。朝は軽めに、時間優先の修行スタイルを実体験で示す。",
+      "summary": "修行は全区間プレミアムクラスで組んでいます。\n\n理由はシンプルで、\n・機内で食事が済む\n・座席に余裕があり、移動中も疲れにくい\n・空港で店を探す時間が要らない\n\nPP単価より「1日の拘束時間と疲れにくさ」を優先する人向けの組み方です。",
+      "blog_url": "",
+      "materials": [
+        "1umXSB-vOBL5FlZQCo4ntMYJrJy0nYNhP"
+      ],
+      "url": "https://x.com/i/web/status/2130836860398379386",
+      "thread_ids": [],
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -87,6 +189,25 @@
       ],
       "url": "https://www.instagram.com/p/DgFWDRBDne0/",
       "permalink": "https://www.instagram.com/p/DgFWDRBDne0/",
+      "metrics": {},
+      "score": 0.0
+    },
+    {
+      "key": "2026-12-09/ig-carousel",
+      "platform": "instagram",
+      "kind": "carousel",
+      "remote_id": "17912295060331568",
+      "posted_at": "2026-12-09T20:03:49.729131+09:00",
+      "theme": "SFC保有者向け：2028年4月からPLUS/LITE、判定は12/16から",
+      "intent": "",
+      "summary": "結論から書きます。\nSFCは2028年4月から、年間カード決済300万円以上の「SFC PLUS」（スターアライアンスゴールド維持）と、300万円未満の「SFC LITE」（スターアライアンスはシルバー）に分かれます。\n判定期間は2026/12/16〜2027/12/15です（ANA公式で11/23に確認）。\n\n私もSFC保有者として、決済額で冷静に線を引きます。\n300万円のために不要な買い物を",
+      "blog_url": "",
+      "materials": [
+        "1Tk7HugonEC25nXXKs-Abu4xczktvACfu",
+        "1JhtZQoC0KQTM_3PiEQYiFSLf_ftvIZ93"
+      ],
+      "url": "https://www.instagram.com/p/DgubYsQDXGS/",
+      "permalink": "https://www.instagram.com/p/DgubYsQDXGS/",
       "metrics": {},
       "score": 0.0
     }
