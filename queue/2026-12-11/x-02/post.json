@@ -1,0 +1,18 @@
+{
+  "id": "x-02",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-11T12:15:00+09:00",
+  "theme": "ふるさと納税（12/31締切の『何時まで』問題）",
+  "intent": "12月限定のふるさと納税枠（週2本のうち1本）。昼休みに『まだの人』へ締切時刻の落とし穴を短く伝え、リプ欄リンクから締切時刻の記事へ誘導する。確認できていない時刻の数字は本文に出さない",
+  "text": "ふるさと納税をまだ残している人へ。\n\n締切は12/31。\nただ「31日中に申し込めばOK」とは限りません。\n\n支払い方法によって、決済を終えるべき時刻が変わります。\n\n駆け込むなら、使うサイトと支払い方法の締め時刻を先に確認を。",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [],
+  "blog_url": "",
+  "media": [],
+  "materials": [],
+  "warnings": [
+    "ブログ一覧に無いURLなので外しました: https://cc-lifeblog.com/furusato-shimekiri-nanji/?utm_source=x&utm_medium=social&utm_campaign=2026w50"
+  ]
+}

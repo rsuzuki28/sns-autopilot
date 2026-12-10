@@ -1,0 +1,22 @@
+{
+  "id": "x-03",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-11T18:30:00+09:00",
+  "theme": "制度改定（ANAアップグレードポイントの使用期限）",
+  "intent": "保有者向けの使い切りリマインド。期限まで3ヶ月半ある今のうちに出し、締切直前の単独投稿を避ける。末尾の二択で他者リプを狙う（今週の二択1本目）",
+  "text": "SFC・ダイヤ・プラチナの人へ。\n\nアップグレードポイントは、2026年度分が最後の付与です。\n・使えるのは2027/3/31まで\n・この先の新たな付与はありません\n\n年明けの出張や旅行で、使う便を先に決めておくと安心です。\n\nあなたはもう使い切った？まだ残ってる？",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/us/amc/premium-members/"
+  ],
+  "blog_url": "",
+  "media": [
+    "photo.jpg"
+  ],
+  "materials": [
+    "1fI_jR06rC5kysg1eH6jOC9x_SM6nlJ6C"
+  ],
+  "warnings": []
+}
