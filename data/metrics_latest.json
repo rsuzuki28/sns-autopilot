@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T14:14:22.536882+09:00",
+  "updated_at": "2026-12-11T16:17:09.751491+09:00",
   "posts": [
     {
       "key": "2026-12-08/x-01",
@@ -41,13 +41,13 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 13,
+        "impression_count": 20,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "score": 0.01
+      "score": 0.02
     },
     {
       "key": "2026-12-09/x-01",
@@ -64,7 +64,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 22,
+        "impression_count": 23,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -87,7 +87,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 17,
+        "impression_count": 19,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -112,13 +112,13 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 46,
+        "impression_count": 66,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "score": 0.05
+      "score": 0.07
     },
     {
       "key": "2026-12-09/x-04",
@@ -141,13 +141,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 34,
+        "impression_count": 60,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 58.86
+      "score": 33.39
     },
     {
       "key": "2026-12-10/x-01",
@@ -166,13 +166,36 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 1,
+        "impression_count": 3,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
       "score": 0.0
+    },
+    {
+      "key": "2026-12-10/x-03",
+      "platform": "x",
+      "kind": "post",
+      "remote_id": "2130959050925899950",
+      "posted_at": "2026-12-10T18:33:23.848434+09:00",
+      "theme": "初心者向け基礎（マイルとPPの違い）",
+      "intent": "【18:30】記録：テーマタグ＝初心者向け基礎／形式＝単発・素材なし／投稿時刻＝18:30／素材＝なし／1行目の型＝A/B対象外（定義始まり）／CTA種別＝二択問いかけ／ブログ誘導＝なし。週1本以上の初心者向け基礎の1本目。対象を広く取る。",
+      "summary": "マイルとPPは別物です。\n\n・マイル：特典航空券などに使う\n・PP（プレミアムポイント）：ステイタス判定用\n\n年間PPの目安（うちANAグループ便）\n・プラチナ 50,000（25,000）\n・ダイヤモンド 100,000（50,000）\n\nSFCはプラチナ達成後に申し込めるカード。\n\nあなたが貯めたいのはどっち？",
+      "blog_url": "",
+      "materials": [],
+      "url": "https://x.com/i/web/status/2130959050925899950",
+      "thread_ids": [],
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 26,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "score": 0.03
     },
     {
       "key": "2026-11-23/ig-carousel",
@@ -208,6 +231,25 @@
       ],
       "url": "https://www.instagram.com/p/DgubYsQDXGS/",
       "permalink": "https://www.instagram.com/p/DgubYsQDXGS/",
+      "metrics": {},
+      "score": 0.0
+    },
+    {
+      "key": "2026-12-10/ig-carousel-repost",
+      "platform": "instagram",
+      "kind": "carousel",
+      "remote_id": "18396739570225152",
+      "posted_at": "2026-12-10T15:28:38.480542+09:00",
+      "theme": "SFC保有者向け：2028年4月からPLUS/LITE、判定は12/16から",
+      "intent": "12/9カルーセル表紙の文字切れ修正版の再投稿",
+      "summary": "結論から書きます。\nSFCは2028年4月から、年間カード決済300万円以上の「SFC PLUS」（スターアライアンスゴールド維持）と、300万円未満の「SFC LITE」（スターアライアンスはシルバー）に分かれます。\n判定期間は2026/12/16〜2027/12/15です（ANA公式で11/23に確認）。\n\n私もSFC保有者として、決済額で冷静に線を引きます。\n300万円のために不要な買い物を",
+      "blog_url": "",
+      "materials": [
+        "1Tk7HugonEC25nXXKs-Abu4xczktvACfu",
+        "1JhtZQoC0KQTM_3PiEQYiFSLf_ftvIZ93"
+      ],
+      "url": "https://www.instagram.com/p/DgwgsFHCb-h/",
+      "permalink": "https://www.instagram.com/p/DgwgsFHCb-h/",
       "metrics": {},
       "score": 0.0
     }
