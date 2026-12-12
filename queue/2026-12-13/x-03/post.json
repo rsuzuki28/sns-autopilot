@@ -1,0 +1,25 @@
+{
+  "id": "x-03",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-13T18:30:00+09:00",
+  "theme": "SFC改定（LITEのラウンジ利用は9/29に見直し済み）",
+  "intent": "投稿日時: 2026-12-13(日) 18:30｜テーマタグ: 制度改定｜形式: 単発ポスト｜素材: あり（ANAラウンジ入口写真）｜1行目の型: その他（誤解の訂正）｜CTA種別: なし｜ブログ誘導: なし（SFC改定記事が9/29見直しを反映しているか未確認のため）｜狙い: 12/16の判定開始前に、既出の「300万円」2本とは別の切り口（古い情報の訂正）で出す",
+  "text": "「SFC LITEはANAラウンジ不可」は古い情報です。\n\n当初案（4/23）から、9/29に見直されました。\n・国内線：混雑時を除き利用可。事前予約の仕組みも（枠に限り）\n・国際線：羽田・成田・ホノルルのANAラウンジなどが利用可\n・300万円の基準は変わらず\n\n適用は2028年4月、集計は12/16から。",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/jp/amc/super-flyers-card/update2026/",
+    "https://www.watch.impress.co.jp/docs/news/2104424.html",
+    "https://www.traicy.com/posts/20260929383388/",
+    "https://no-genkin.com/news/55909/"
+  ],
+  "blog_url": "",
+  "media": [
+    "photo.jpg"
+  ],
+  "materials": [
+    "1fzlhq1PkS-nWYLbSuBto0DK7TJqooUGz"
+  ],
+  "warnings": []
+}
