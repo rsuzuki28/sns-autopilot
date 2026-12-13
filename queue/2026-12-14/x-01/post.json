@@ -1,0 +1,22 @@
+{
+  "id": "x-01",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-14T07:30:00+09:00",
+  "theme": "キャンペーン速報｜ANA FESTA「50万マイル山分け」",
+  "intent": "07:30｜テーマタグ:キャンペーン速報｜形式:単発｜素材:あり（ANA FESTA看板の店舗写真）｜1行目の型:その他（誰向けかを提示）｜CTA種別:なし｜ブログ誘導:なし｜朝の軽め枠。年末の帰省で空港を使う広い層に向けた、手間の少ない小ネタ",
+  "text": "年末の帰省で空港の売店を使う人向け。\n\nANA FESTAで「50万マイル山分け」をやっています。\n・1,000円（税込）以上を購入\n・レジで会員番号を登録してから応募\n・抽選で1,000名に500マイル\n\n期間は2027/1/17まで。\nお土産のついでに、応募だけでも。",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/jp/mycampaign/anafesta-2026-12/"
+  ],
+  "blog_url": "",
+  "media": [
+    "photo.jpg"
+  ],
+  "materials": [
+    "15FlMF46sYWpauruNva7gdXTlcS3q3xRw"
+  ],
+  "warnings": []
+}

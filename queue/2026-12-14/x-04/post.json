@@ -1,0 +1,29 @@
+{
+  "id": "x-04",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-14T21:30:00+09:00",
+  "theme": "制度改定｜SFC LITEのラウンジ条件と判定ルール（保存用スレッド）",
+  "intent": "21:30（必達枠）｜テーマタグ:制度改定｜形式:スレッド4ツイート｜素材:あり（スターアライアンスゴールド表示のラウンジ案内）｜1行目の型:B（結論から書きます）｜CTA種別:二択の問いかけ｜ブログ誘導:なし｜判定期間開始前の保存用まとめ。過去投稿（300万円の線引き）と被らないよう、9/29見直し後のLITEのラウンジ条件と新規入会者の判定ルールに絞った",
+  "text": "結論から書きます。\n海外でスタアラのラウンジを使うSFC会員は、12/16からの1年で年300万円以上の決済が基準です。\n\n9/29の見直し後、LITEのラウンジは\n・国内線：混雑時間帯以外は利用可\n・国際線：羽田・成田・ホノルルのANAラウンジのみ\n・スタアラ他社：不可\n\n続きはスレッドで。",
+  "thread": [
+    "判定の決まり（ANA公式）\n・判定期間：2026/12/16〜2027/12/15\n・対象：ANAカード・ANA Payの決済額\n・新サービス開始：2028/4/1\n・新しくSFCに入る人は、入会日を含む判定期間で判定\n\n2027年にSFCを取る人も対象です。",
+    "使い分けの目安（私の考え）\n・海外の空港でラウンジを使う→PLUS狙い（年300万円以上）\n・国内線中心で混雑時間帯を避けられる→LITEでも足りる可能性\n・ホテル系アメックスも使う人は、決済の取り合いに注意",
+    "300万円・判定期間はANA公式で確認（2026/11/23）。LITEのラウンジ条件は二次情報のため、ANA公式で最新を確認してください。\n\nあなたはPLUSを狙う？LITEで十分？"
+  ],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/jp/promotion/sfc/update-2026-revised/",
+    "https://www.ana.co.jp/ja/jp/amc/super-flyers-card/update2026/",
+    "https://www.ana.co.jp/ja/ca/amc/super-flyers-card/update2026/",
+    "https://tabi-mile.com/ana-sfc-lite-lounge/"
+  ],
+  "blog_url": "",
+  "media": [
+    "photo.jpg"
+  ],
+  "materials": [
+    "1tEYo1oOLRvxsrtLwE21c_FgUeuWHLVox"
+  ],
+  "warnings": []
+}
