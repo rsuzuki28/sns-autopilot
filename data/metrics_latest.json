@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T16:13:27.049649+09:00",
+  "updated_at": "2026-12-13T14:43:29.471849+09:00",
   "posts": [
     {
       "key": "2026-12-08/x-01",
@@ -18,7 +18,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 20,
+        "impression_count": 21,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -64,7 +64,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 27,
+        "impression_count": 32,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -87,7 +87,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 19,
+        "impression_count": 21,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -112,13 +112,13 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 75,
+        "impression_count": 79,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "score": 0.07
+      "score": 0.08
     },
     {
       "key": "2026-12-09/x-04",
@@ -141,13 +141,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 71,
+        "impression_count": 79,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 28.24
+      "score": 25.4
     },
     {
       "key": "2026-12-10/x-01",
@@ -166,7 +166,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 3,
+        "impression_count": 4,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -189,13 +189,13 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 33,
+        "impression_count": 41,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "score": 0.03
+      "score": 0.04
     },
     {
       "key": "2026-11-23/ig-carousel",
