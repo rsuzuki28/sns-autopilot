@@ -188,7 +188,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 29,
+   "impression_count": 32,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -211,7 +211,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 35,
+   "impression_count": 36,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -259,7 +259,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 88,
+   "impression_count": 94,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -288,13 +288,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 84,
+   "impression_count": 88,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 23.89
+  "score": 22.82
  },
  "2026-12-10/x-01": {
   "key": "2026-12-10/x-01",
