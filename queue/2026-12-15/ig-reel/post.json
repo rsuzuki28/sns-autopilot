@@ -1,0 +1,89 @@
+{
+  "id": "ig-reel",
+  "platform": "instagram",
+  "kind": "reel",
+  "scheduled_at": "2026-12-15T20:00:00+09:00",
+  "theme": "忙しい人向け・最短快適なSFC修行（1日4区間を全区間プレミアムクラスで）",
+  "caption": "結論から書きます。\nSFC修行は、1日4区間をすべてプレミアムクラスで組んでいます。\n\n某日のルートは羽田→石垣→那覇→伊丹→羽田。\n・待ち時間はラウンジで\n・食事は機内で\n・座席に余裕があり、移動中も疲れにくい\n\nPP単価は高めでも、日数・搭乗回数・拘束時間を減らすのが私の方針です。\n格安ルートや乗り継ぎで粘る組み方は、時間を優先する人には向きません。\n\n1日4区間の実測記録は、詳しくはプロフィールのリンクから。\n参考になったら保存、修行の実体験をもっと見たい方はフォローしてください。\n\n※条件・特典は変更される場合があります。最新情報は公式サイトをご確認ください。\n\n#SFC修行 #ANAダイヤモンド #プレミアムクラス #ANA #空港ラウンジ #機内食",
+  "affiliate_card_id": "",
+  "sources": [],
+  "blog_url": "",
+  "script": {
+    "theme": "忙しい人向け・最短快適なSFC修行（1日4区間を全区間プレミアムクラスで）",
+    "hook": "1日4区間でも疲れにくい修行の組み方",
+    "hook_material_id": "1VnYFSxz8lByiA7HtBI11Pl0nAA8ugI1h",
+    "scenes": [
+      {
+        "text": "某日、羽田→石垣→那覇→伊丹→羽田",
+        "narration": "結論から。修行は1日4区間、全部プレミアムクラスで組んでいます。某日は羽田から石垣、那覇、伊丹を回って羽田へ。",
+        "seconds": 4,
+        "material_id": "1pLPHobBB8kJf-RkSqDOz5juUTi7pwTCq"
+      },
+      {
+        "text": "待ち時間はラウンジで",
+        "narration": "空港ではラウンジで待つので、座る場所を探さずに済みます。",
+        "seconds": 3,
+        "material_id": "18ZpZ98Nskt6rlA6YOXgHp9xGlRekzfFU"
+      },
+      {
+        "text": "座席に余裕＝疲れにくい",
+        "narration": "座席に余裕があるので、4区間でも疲れにくい。",
+        "seconds": 3,
+        "material_id": "1g8-LfGYzxqHpHW0iTt5YtFG4dei1Twst"
+      },
+      {
+        "text": "食事は機内で済む",
+        "narration": "食事は機内で。",
+        "seconds": 3,
+        "material_id": "1jPBvu_V4IqLWi8hMnSv6UgNmwqvFk5pM"
+      },
+      {
+        "text": "店探し・行列の時間が要らない",
+        "narration": "空港で店を探したり、並んだりする時間が要りません。",
+        "seconds": 3,
+        "material_id": "1208MbaoG9nQiZQRQIYT7mQRlvzD0q4VC"
+      },
+      {
+        "text": "石垣→那覇もそのまま乗り継ぎ",
+        "narration": "乗り継ぎは空港の中で完結。観光はしません。",
+        "seconds": 3,
+        "material_id": "1vLh2_QnFJxRFyR51CLHPSpklv3FpyekY"
+      },
+      {
+        "text": "比べるのは日数と疲れにくさ",
+        "narration": "比べるのはPP単価ではなく、何日・何回で終わるか。詳しくはプロフィールのリンクから。",
+        "seconds": 4,
+        "material_id": "1K-0fbb29J5d3Jot1J-YsLyEserTbG5UB"
+      }
+    ],
+    "blog_url": "",
+    "caption": "結論から書きます。\nSFC修行は、1日4区間をすべてプレミアムクラスで組んでいます。\n\n某日のルートは羽田→石垣→那覇→伊丹→羽田。\n・待ち時間はラウンジで\n・食事は機内で\n・座席に余裕があり、移動中も疲れにくい\n\nPP単価は高めでも、日数・搭乗回数・拘束時間を減らすのが私の方針です。\n格安ルートや乗り継ぎで粘る組み方は、時間を優先する人には向きません。\n\n1日4区間の実測記録は、詳しくはプロフィールのリンクから。\n参考になったら保存、修行の実体験をもっと見たい方はフォローしてください。",
+    "hashtags": [
+      "#SFC修行",
+      "#ANAダイヤモンド",
+      "#プレミアムクラス",
+      "#ANA",
+      "#空港ラウンジ",
+      "#機内食"
+    ],
+    "affiliate_card_id": "",
+    "sources": []
+  },
+  "media": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "materials": [
+    "1VnYFSxz8lByiA7HtBI11Pl0nAA8ugI1h",
+    "1pLPHobBB8kJf-RkSqDOz5juUTi7pwTCq",
+    "18ZpZ98Nskt6rlA6YOXgHp9xGlRekzfFU",
+    "1g8-LfGYzxqHpHW0iTt5YtFG4dei1Twst",
+    "1jPBvu_V4IqLWi8hMnSv6UgNmwqvFk5pM",
+    "1208MbaoG9nQiZQRQIYT7mQRlvzD0q4VC",
+    "1vLh2_QnFJxRFyR51CLHPSpklv3FpyekY",
+    "1K-0fbb29J5d3Jot1J-YsLyEserTbG5UB"
+  ],
+  "warnings": [
+    "ブログ一覧に無いURLなので外しました: https://cc-lifeblog.com/ana-diamond-shugyo-2026-pp-record/?utm_source=instagram&utm_medium=social&utm_campaign=2026w50"
+  ]
+}
