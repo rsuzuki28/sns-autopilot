@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T14:43:29.471849+09:00",
+  "updated_at": "2026-12-14T14:18:26.482083+09:00",
   "posts": [
     {
       "key": "2026-12-08/x-01",
@@ -41,7 +41,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 25,
+        "impression_count": 29,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -64,13 +64,13 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 32,
+        "impression_count": 35,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "score": 0.03
+      "score": 0.04
     },
     {
       "key": "2026-12-09/x-02",
@@ -87,7 +87,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 21,
+        "impression_count": 23,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -112,13 +112,13 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 79,
+        "impression_count": 88,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "score": 0.08
+      "score": 0.09
     },
     {
       "key": "2026-12-09/x-04",
@@ -141,13 +141,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 79,
+        "impression_count": 84,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 25.4
+      "score": 23.89
     },
     {
       "key": "2026-12-10/x-01",
@@ -189,7 +189,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 41,
+        "impression_count": 45,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
