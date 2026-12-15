@@ -1,0 +1,18 @@
+{
+  "id": "x-routeA",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-16T12:43:00+09:00",
+  "theme": "SFC・ダイヤ修行（鉄板ルートの実額）",
+  "intent": "12/15依頼：木曜までの投稿（手動作成）",
+  "text": "同じ1日4区間を3回飛んで、PPと費用を比べました。\n\n羽田→石垣→羽田→那覇→羽田（全区間プレミアムクラス）\n・1回目 12,196PP／281,430円\n・2回目 12,787PP／310,745円\n・3回目 12,441PP／286,820円\n\n差がつくのは運賃の組み方。株主優待やカード優待を1区間混ぜるだけで、PP単価が変わります。",
+  "thread": [
+    "1回目の実測記録（計算式つき）はブログにまとめています。\nhttps://cc-lifeblog.com/ana-diamond-shugyo-2026-pp-record/"
+  ],
+  "affiliate_card_id": "",
+  "sources": [],
+  "blog_url": "https://cc-lifeblog.com/ana-diamond-shugyo-2026-pp-record/",
+  "media": [],
+  "materials": [],
+  "warnings": []
+}

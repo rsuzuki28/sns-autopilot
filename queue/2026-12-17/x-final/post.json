@@ -1,0 +1,18 @@
+{
+  "id": "x-final",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-17T07:47:00+09:00",
+  "theme": "SFC・ダイヤ修行（最終日）",
+  "intent": "12/15依頼：木曜までの投稿（手動作成）",
+  "text": "今日がダイヤ修行の最終日。\n\n残りは4,757PP。\n羽田→伊丹→新千歳→羽田の3区間で4,985PPの予定なので、予定どおり飛べば50,228PPで終わります。\n\n5日間・19便。最後まで全区間プレミアムクラスです。",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [],
+  "blog_url": "",
+  "media": [
+    "photo.jpg"
+  ],
+  "materials": [],
+  "warnings": []
+}

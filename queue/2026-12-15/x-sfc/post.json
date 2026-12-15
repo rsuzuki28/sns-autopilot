@@ -1,0 +1,19 @@
+{
+  "id": "x-sfc",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-15T21:37:00+09:00",
+  "theme": "制度改定（SFC判定開始前日）",
+  "intent": "12/15依頼：木曜までの投稿（手動作成）",
+  "text": "明日12/16から、SFCの決済判定が始まります。\n\n・判定期間：2026/12/16〜2027/12/15\n・ANAカード・ANA Payの年間決済300万円以上→SFC PLUS\n・300万円未満→SFC LITE\n・新しい区分は2028年4月から\n\nLITEでも国内線ANAラウンジは混雑時を除き利用可（9/29の見直し）。\n\nあなたは300万円、届きそう？",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/jp/amc/super-flyers-card/update2026/",
+    "https://www.ana.co.jp/ja/jp/promotion/sfc/update-2026-revised/"
+  ],
+  "blog_url": "",
+  "media": [],
+  "materials": [],
+  "warnings": []
+}
