@@ -74,10 +74,10 @@ schedule:
   instagram:
     # 曜日ごとの投稿形式（mon..sun）。carousel / reel / none
     weekly:
-      mon: carousel
-      tue: reel
-      wed: carousel
-      thu: reel
+      mon: reel
+      tue: none
+      wed: reel
+      thu: none
       fri: carousel
       sat: reel
       sun: none
