@@ -165,7 +165,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 21,
+   "impression_count": 22,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -188,7 +188,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 37,
+   "impression_count": 39,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -211,7 +211,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 42,
+   "impression_count": 45,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -259,13 +259,13 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 101,
+   "impression_count": 110,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
    "retweet_count": 0
   },
-  "score": 0.1
+  "score": 0.11
  },
  "2026-12-09/x-04": {
   "key": "2026-12-09/x-04",
@@ -288,13 +288,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 95,
+   "impression_count": 102,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 21.15
+  "score": 19.71
  },
  "2026-12-10/x-01": {
   "key": "2026-12-10/x-01",
@@ -313,13 +313,13 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 4,
+   "impression_count": 5,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
    "retweet_count": 0
   },
-  "score": 0.0
+  "score": 0.01
  },
  "2026-12-09/ig-carousel": {
   "key": "2026-12-09/ig-carousel",
@@ -381,5 +381,53 @@
   "permalink": "https://www.instagram.com/p/DgwgsFHCb-h/",
   "metrics": {},
   "score": 0.0
+ },
+ "2026-12-15/x-sfc": {
+  "key": "2026-12-15/x-sfc",
+  "platform": "x",
+  "kind": "post",
+  "remote_id": "2132817980488609997",
+  "posted_at": "2026-12-15T21:40:07.190041+09:00",
+  "theme": "制度改定（SFC判定開始前日）",
+  "intent": "12/15依頼：木曜までの投稿（手動作成）",
+  "summary": "明日12/16から、SFCの決済判定が始まります。\n\n・判定期間：2026/12/16〜2027/12/15\n・ANAカード・ANA Payの年間決済300万円以上→SFC PLUS\n・300万円未満→SFC LITE\n・新しい区分は2028年4月から\n\nLITEでも国内線ANAラウンジは混雑時を除き利用可（9/29の見直し）。\n\nあなたは300万円、届きそう？",
+  "blog_url": "",
+  "materials": [],
+  "url": "https://x.com/i/web/status/2132817980488609997",
+  "thread_ids": [],
+  "metrics": {
+   "bookmark_count": 0,
+   "impression_count": 133,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0
+  },
+  "score": 0.13
+ },
+ "2026-12-16/x-routeA": {
+  "key": "2026-12-16/x-routeA",
+  "platform": "x",
+  "kind": "post",
+  "remote_id": "2133045956408926642",
+  "posted_at": "2026-12-16T12:46:04.260604+09:00",
+  "theme": "SFC・ダイヤ修行（鉄板ルートの実額）",
+  "intent": "12/15依頼：木曜までの投稿（手動作成）",
+  "summary": "同じ1日4区間を3回飛んで、PPと費用を比べました。\n\n羽田→石垣→羽田→那覇→羽田（全区間プレミアムクラス）\n・1回目 12,196PP／281,430円\n・2回目 12,787PP／310,745円\n・3回目 12,441PP／286,820円\n\n差がつくのは運賃の組み方。株主優待やカード優待を1区間混ぜるだけで、PP単価が変わります。",
+  "blog_url": "https://cc-lifeblog.com/ana-diamond-shugyo-2026-pp-record/",
+  "materials": [],
+  "url": "https://x.com/i/web/status/2133045956408926642",
+  "thread_ids": [
+   "2133045970464100378"
+  ],
+  "metrics": {
+   "bookmark_count": 0,
+   "impression_count": 7,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 1,
+   "retweet_count": 0
+  },
+  "score": 285.72
  }
 }

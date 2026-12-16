@@ -1,0 +1,21 @@
+{
+  "id": "x-sfc2",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-16T18:55:00+09:00",
+  "theme": "制度改定（SFC判定開始日・法人カード対象外）",
+  "intent": "12/16 Traicy記事を受けて。ANA公式FAQで確認済み",
+  "text": "今日からSFCの決済判定（〜2027/12/15）が始まりました。\n\n経営者が見落としやすい点\n・ANAカード〈法人用〉は300万円に入らない\n・家族カードは本会員に合算\n・100万LTマイル到達ならPLUS確定\n\n経費を法人カードで払っている人は要注意。",
+  "thread": [
+    "ANA公式の制度変更ページ（対象カード・FAQ）\nhttps://www.ana.co.jp/ja/jp/amc/super-flyers-card/update2026/"
+  ],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/jp/amc/super-flyers-card/update2026/",
+    "https://www.traicy.com/posts/20261216396752/"
+  ],
+  "blog_url": "",
+  "media": [],
+  "materials": [],
+  "warnings": []
+}
