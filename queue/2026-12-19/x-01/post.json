@@ -1,0 +1,18 @@
+{
+  "id": "x-01",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-19T07:28:00+09:00",
+  "theme": "ふるさと納税（締切12/31と支払い方法による締切時刻の違い）",
+  "intent": "朝の軽め枠。締切12日前のリマインドで、締切時刻の違いを詳しく書いたブログ記事（リプ欄リンク）へ誘導する",
+  "text": "ふるさと納税の締切は12/31。\nただ「31日中に払えばOK」とは限りません。\n\nその年の寄付として扱われる時刻は、支払い方法で変わります。\n\n年末は出張や会食で手が止まりがち。\n上限額を確かめて、この週末に済ませておくと安心です。",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [],
+  "blog_url": "",
+  "media": [],
+  "materials": [],
+  "warnings": [
+    "ブログ一覧に無いURLなので外しました: https://cc-lifeblog.com/furusato-shimekiri-nanji/?utm_source=x&utm_medium=social&utm_campaign=2026w51"
+  ]
+}

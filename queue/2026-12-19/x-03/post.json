@@ -1,0 +1,27 @@
+{
+  "id": "x-03",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-19T21:11:00+09:00",
+  "theme": "制度改定（2028年度ステイタスのライフソリューション対象に3サービス追加）",
+  "intent": "21:30の必達枠。保存されやすい制度まとめをスレッドにし、末尾は決済額の二択で他者リプを狙う。ダイヤ修行の実測記事へ誘導する",
+  "text": "結論から書きます。\n2028年度ステイタスの「ライフソリューション」対象に3つ追加されました（12/16報道）。\n\n・旅CUBE\n・ANA光・ANAホームWi-Fi\n・ANAグローバルeSIM\n\n対象は全17サービス、集計は2026/12/16〜2027/12/15。\nダイヤ修行3年目の私の整理をスレッドで。",
+  "thread": [
+    "PPと組み合わせる場合の条件\n・4〜7サービスの利用\n・ANAカード・ANA Payで300万〜600万円の決済\n\nどちらも集計はもう始まっています。\n搭乗だけで決まる仕組みではありません。",
+    "必須は2つです。\n・ANA Mall\n・ANAトラベラーズ\n\nほかのサービスで数を揃えても、この2つが抜けると条件を満たせません。先に押さえておくのが確実です。",
+    "忙しい人ほど「生活の置き換え」で埋めるのが早いと考えています。\n・海外出張が多い→ANAグローバルeSIM\n・自宅回線の見直し時期→ANA光・ANAホームWi-Fi\n\n搭乗回数も拘束時間も増えません。料金や条件は各サービスの公式で確認を。",
+    "注意点\n・条件達成の連絡は達成時ではなく、2028年2月ごろのメール\n・ANA公式は、期末ぎりぎりのカード決済がデータ到着の遅れで翌期扱いになる例を示しています\n\nあなたの年間ANAカード・ANA Pay決済は？\nA：300万円未満\nB：300万円以上"
+  ],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.traicy.com/posts/20261216396763/",
+    "https://www.ana.co.jp/ja/jp/amc/premium/overview/status-life/",
+    "https://www.ana.co.jp/ja/jp/amc/premium/overview/status-life/?tabitem=asw-tab__item-box-1"
+  ],
+  "blog_url": "",
+  "media": [],
+  "materials": [],
+  "warnings": [
+    "ブログ一覧に無いURLなので外しました: https://cc-lifeblog.com/ana-diamond-shugyo-2026-pp-record/?utm_source=x&utm_medium=social&utm_campaign=2026w51"
+  ]
+}
