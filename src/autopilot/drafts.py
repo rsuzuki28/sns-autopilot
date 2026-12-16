@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 import os
 import random
-from datetime import date, datetime
+from datetime import timedelta, date, datetime
 from pathlib import Path
 
 from . import compliance as cp
@@ -13,8 +13,19 @@ from .config import QUEUE_DIR, load_account, load_facts, load_facts_text, tz
 
 
 def _at(day: date, hhmm: str, cfg) -> str:
+    """予約時刻。schedule.jitter_min が設定されていれば、日付と枠から決まる揺らぎを足す（5分刻みを避ける）。"""
+    import hashlib
     h, m = map(int, hhmm.split(":"))
-    return datetime(day.year, day.month, day.day, h, m, tzinfo=tz(cfg)).isoformat()
+    base = datetime(day.year, day.month, day.day, h, m, tzinfo=tz(cfg))
+    j = int(cfg["schedule"].get("jitter_min", 0) or 0)
+    if j:
+        seed = int(hashlib.sha256(f"{day.isoformat()}-{hhmm}".encode()).hexdigest(), 16)
+        off = seed % (2 * j + 1) - j
+        t = base + timedelta(minutes=off)
+        if t.minute % 5 == 0:
+            t += timedelta(minutes=2)
+        base = t
+    return base.isoformat()
 
 
 def _cards() -> dict:
@@ -201,7 +212,7 @@ def add_blog_cta(thread: list[str], limit: int) -> list[str]:
     return thread + [BLOG_CTA_X]
 
 
-BLOG_CTA_IG = "\n\n📝 もっと詳しい解説はプロフィールのリンク（ブログ）から"
+BLOG_CTA_IG = "\n\n📝 ルートと費用の詳細はプロフィールのリンク（ブログ）から\n🗞 制度ニュースの解説はXで毎日 @Mr_NoR_"
 
 
 def _pick_bgm(idx: dict):

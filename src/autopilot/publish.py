@@ -45,6 +45,10 @@ def run(dry_run: bool = False) -> int:
             continue
         try:
             if item["platform"] == "x":
+                limit = 25000 if cfg["schedule"]["x"].get("premium") else 280
+                over = [t for t in [item["text"], *item.get("thread", [])] if cp.x_weighted_length(t) > limit]
+                if over:
+                    raise RuntimeError(f"X投稿が{limit}文字を超えています（{cp.x_weighted_length(over[0])}）")
                 imgs = [folder / m for m in item.get("media", [])]
                 ids = pf.x_post_thread(item["text"], item.get("thread", []), imgs)
                 remote_id = ids[0]
