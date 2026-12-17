@@ -122,6 +122,9 @@ def plan(day: date, research_notes: str, blog_posts: list[dict] | None = None, m
     n_x = len(cfg["schedule"]["x"]["slots"])
     themes = "\n".join(f"- {k}: {v}%" for k, v in cfg["account"]["themes"].items())
     learnings = LEARNINGS.read_text(encoding="utf-8") if LEARNINGS.exists() else "（まだありません。最初の数週間は色々な切り口を試してください）"
+    bench = LEARNINGS.parent / "benchmarks.md"
+    if bench.exists():
+        learnings += "\n\n# ユーザーが指定した参考アカウント（型をまねる。文面や画像はまねない）\n" + bench.read_text(encoding="utf-8")
 
     ig_req = {
         "carousel": "instagram_carousel に1件（スライド5〜8枚）、instagram_reel は空配列",
