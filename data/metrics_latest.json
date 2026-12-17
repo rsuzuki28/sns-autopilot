@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T07:19:56.839333+09:00",
+  "updated_at": "2026-12-18T04:16:58.857365+09:00",
   "posts": [
     {
       "key": "2026-12-08/x-01",
@@ -112,7 +112,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 118,
+        "impression_count": 121,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -189,7 +189,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 51,
+        "impression_count": 53,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -212,7 +212,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 149,
+        "impression_count": 155,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -262,13 +262,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 42,
+        "impression_count": 63,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 47.66
+      "score": 31.81
     },
     {
       "key": "2026-12-16/x-routeB",
@@ -282,6 +282,29 @@
       "blog_url": "",
       "materials": [],
       "url": "https://x.com/i/web/status/2133179655783895122",
+      "thread_ids": [],
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "score": 0.01
+    },
+    {
+      "key": "2026-12-17/x-final",
+      "platform": "x",
+      "kind": "post",
+      "remote_id": "2133333900038414786",
+      "posted_at": "2026-12-17T07:50:12.110518+09:00",
+      "theme": "SFC・ダイヤ修行（最終日）",
+      "intent": "12/15依頼：木曜までの投稿（手動作成）",
+      "summary": "今日がダイヤ修行の最終日。\n\n残りは4,757PP。\n羽田→伊丹→新千歳→羽田の3区間で4,985PPの予定なので、予定どおり飛べば50,228PPで終わります。\n\n5日間・19便。最後まで全区間プレミアムクラスです。",
+      "blog_url": "",
+      "materials": [],
+      "url": "https://x.com/i/web/status/2133333900038414786",
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
@@ -346,6 +369,22 @@
       ],
       "url": "https://www.instagram.com/p/DgwgsFHCb-h/",
       "permalink": "https://www.instagram.com/p/DgwgsFHCb-h/",
+      "metrics": {},
+      "score": 0.0
+    },
+    {
+      "key": "2026-12-17/ig-carousel-schedule",
+      "platform": "instagram",
+      "kind": "carousel",
+      "remote_id": "18583861165073649",
+      "posted_at": "2026-12-17T08:14:19.137469+09:00",
+      "theme": "SFC・ダイヤ修行（5日間の全スケジュール）",
+      "intent": "12/15依頼：スケジュール画像を表紙にしたカルーセル",
+      "summary": "ダイヤ修行、5日間・19便の全スケジュールです。\n\n・1〜3日目：羽田→石垣→羽田→那覇→羽田の鉄板ルート（3回で37,424PP）\n・4日目：羽田→石垣→那覇→伊丹→羽田（7,819PP）\n・5日目（今日・最終日）：羽田→伊丹→新千歳→羽田（4,985PPの予定）\n\n予定どおり飛べば合計50,228PP。航空券の総額は1,183,855円、PP単価は23.6円です。全区間ファーストクラス（旧プレ",
+      "blog_url": "",
+      "materials": [],
+      "url": "https://www.instagram.com/p/DhBwh7ljdPb/",
+      "permalink": "https://www.instagram.com/p/DhBwh7ljdPb/",
       "metrics": {},
       "score": 0.0
     }
