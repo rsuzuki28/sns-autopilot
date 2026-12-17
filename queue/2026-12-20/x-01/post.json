@@ -1,0 +1,24 @@
+{
+  "id": "x-01",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-20T07:37:00+09:00",
+  "theme": "空港ラウンジ・特典：SFC LITEのANAラウンジ利用（9/29見直し後）",
+  "intent": "【記録欄】テーマタグ：ラウンジ・特典／形式：単発ポスト（写真1枚）／予定時刻：07:40・実投稿時刻：（記入）／素材：あり（ANA LOUNGE入口サイン）。素材なし版は本文そのままで成立／1行目の型：A（キーワード「SFC LITE」）／CTA種別：なし（朝の軽め枠）／ブログ誘導：なし（URL空欄）。狙い：4月時点の古い記事が検索に残っているため、9/29見直し後の内容で誤解を訂正し、SFC保有者・修行予定者の保存を狙う",
+  "text": "「SFC LITEはANAラウンジに入れない」は、4月時点の古い情報です。\n\n9/29の見直し後（300万円未満のLITE）\n・国内線：混雑時以外は利用可（事前予約制）\n・国際線：ANAグループ便利用時、羽田・成田・ホノルル\n\n海外でスタアラ・ゴールドが要るなら、PLUS（年300万円）が必要です。",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/jp/promotion/sfc/update-2026-revised/",
+    "https://tabiris.com/archives/ana-sfc202609/",
+    "https://selectra.jp/money/news/ana-sfc-lite-lounge-revision-2026-09"
+  ],
+  "blog_url": "",
+  "media": [
+    "photo.jpg"
+  ],
+  "materials": [
+    "1fzlhq1PkS-nWYLbSuBto0DK7TJqooUGz"
+  ],
+  "warnings": []
+}
