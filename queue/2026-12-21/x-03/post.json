@@ -1,0 +1,29 @@
+{
+  "id": "x-03",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-21T21:29:00+09:00",
+  "theme": "2028年度ステイタス｜決済とライフソリューションの集計開始（搭乗回数を減らしたい人向け）",
+  "intent": "記録｜テーマタグ:制度改定／形式:スレッド4ツイート／予定21:30・実投稿:__:__（記入）／素材:あり（ANA SUITE CHECK-IN入口。素材なしでも成立）／1行目の型:A（数字＋ステイタス名）／CTA種別:二択の問い（金額）＋リプ欄のブログ誘導／ブログ誘導:あり（ana-diamond-shugyo-2026-pp-record、UTM付き）。保存されやすい要点まとめとして作成",
+  "text": "2028年度のダイヤ・プラチナ。\n決済とサービスの集計は、もう始まっています（2026/12/16〜2027/12/15）。\n\nダイヤ修行3年目の私が、搭乗回数を減らしたい人向けに要点を3つにまとめます↓",
+  "thread": [
+    "① ライフソリューションサービスの対象は17。\n・ANA MallとANAトラベラーズは必須\n・新たに旅CUBE、ANA光・ANAホームWi-Fi、ANAグローバルeSIMが追加",
+    "② PPの条件は、ANAグループ運航便の分だけ。期間は2027/1/1〜12/31です。\n\n③ 搭乗と組み合わせる場合の目安は、サービス4〜7件＋ANAカード・ANA Pay決済300万〜600万円（ステイタスで異なる）。\n※③は報道ベース。公式で確認を",
+    "飛ぶ回数を減らしたい人ほど、決済とサービスの比重が大きくなります。\n件数が必要なサービス条件は、年明けを待たずに1つずつ。\n\n2027年のANAカード・ANA Pay決済、見込みは300万円未満？300万円以上？"
+  ],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/jp/amc/premium/overview/status-life/",
+    "https://www.traicy.com/posts/20261216396763/"
+  ],
+  "blog_url": "",
+  "media": [
+    "photo.jpg"
+  ],
+  "materials": [
+    "1yFXcNwgl9pSmiLjXNMfhPaV1cnB4jkyg"
+  ],
+  "warnings": [
+    "ブログ一覧に無いURLなので外しました: https://cc-lifeblog.com/ana-diamond-shugyo-2026-pp-record/?utm_source=x&utm_medium=social&utm_campaign=2026w52"
+  ]
+}

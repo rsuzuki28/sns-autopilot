@@ -1,0 +1,107 @@
+{
+  "id": "ig-reel",
+  "platform": "instagram",
+  "kind": "reel",
+  "scheduled_at": "2026-12-21T20:17:00+09:00",
+  "theme": "2026年のPP集計は12/31まで｜プラチナ8万PPでSUITEラウンジ券（ダイヤが使うSUITEの実体験つき）",
+  "caption": "ダイヤ修行3年目。修行の合間はSUITEラウンジの窓際で休んでいます。\n\n2026年のPP集計は12/31の搭乗分まで。\n・プラチナで80,000PP→ANA SUITE LOUNGE利用券\n・ダイヤモンドで150,000PP→特別仕様のネームタグ\n申込不要、発送は2027年3月ごろ。\n\n12/12〜14の搭乗でPPが自動で付いていない人は、事後登録も忘れずに。\n\n年内の残りPPを確認するときのために保存を。修行の実体験はフォローして見てください。\n\n※条件・特典は変更される場合があります。最新情報は公式サイトをご確認ください。\n\n#ANA #SFC修行 #ダイヤ修行 #ANAラウンジ #プレミアムポイント",
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/jp/amc/premium/news/premium/premium_upgrade_platinum/",
+    "https://www.ana.co.jp/ja/jp/amc/premium/news/premium/premium_upgrade_diamond/",
+    "https://xtech.nikkei.com/atcl/nxt/news/24/03507/"
+  ],
+  "blog_url": "",
+  "script": {
+    "theme": "2026年のPP集計は12/31まで｜プラチナ8万PPでSUITEラウンジ券（ダイヤが使うSUITEの実体験つき）",
+    "hook": "プラチナ8万PPでSUITEラウンジ券",
+    "hook_material_id": "1VnYFSxz8lByiA7HtBI11Pl0nAA8ugI1h",
+    "scenes": [
+      {
+        "text": "2026年のPP集計は12/31まで",
+        "narration": "2026年のプレミアムポイント、集計は12月31日まで。",
+        "seconds": 3,
+        "material_id": "1KznfM6QmSXo9YcgLd-GXHOo2NHLLrjfc"
+      },
+      {
+        "text": "対象はANAグループ運航便",
+        "narration": "対象はANAグループ運航便でたまったPPです。",
+        "seconds": 3,
+        "material_id": "1QxJ6NmXKL_XNnEN4Or0LCMTGxNjM2NdJ"
+      },
+      {
+        "text": "私が修行で通うSUITEの入口",
+        "narration": "ダイヤの私が、修行で使っているのがこの入口の先。",
+        "seconds": 3,
+        "material_id": "1lR-Iq00r3KZCycoCMYrNbjUwBZ0SyuRF"
+      },
+      {
+        "text": "窓際から機体を眺めて休憩",
+        "narration": "窓際の席から、出発前の機体を眺めて休めます。",
+        "seconds": 3,
+        "material_id": "1-_WaRfSiu92zXL4R4rVu2s_T_HrCpp9E"
+      },
+      {
+        "text": "那覇では紅芋ベーグルも",
+        "narration": "那覇のSUITEラウンジでは、紅芋のベーグルをひとつ。",
+        "seconds": 3,
+        "material_id": "14OlaQVUL4DoxQUQAuYkKBmlyhTh08cv6"
+      },
+      {
+        "text": "ダイヤ15万PP→特別ネームタグ",
+        "narration": "ダイヤモンドは150,000PPで、特別仕様のネームタグ。",
+        "seconds": 3,
+        "material_id": "1d_RFPrxXJHGNJEAyc2eOrEyEsWBN8zhv"
+      },
+      {
+        "text": "申込不要・発送は2027年3月ごろ",
+        "narration": "申し込みは不要。発送は2027年3月ごろです。",
+        "seconds": 3,
+        "material_id": "1Es0kdcgWWxA_8tSL-6_ahg8LcGfI97q8"
+      },
+      {
+        "text": "12/12〜14搭乗分はPP確認を",
+        "narration": "12月12日から14日の搭乗分は、PPが付いたか確認を。",
+        "seconds": 3,
+        "material_id": "1vLh2_QnFJxRFyR51CLHPSpklv3FpyekY"
+      },
+      {
+        "text": "年内に飛ぶ人は保存して確認",
+        "narration": "年内にあと少し飛ぶ人は、保存して確認してください。",
+        "seconds": 2,
+        "material_id": ""
+      }
+    ],
+    "blog_url": "",
+    "caption": "ダイヤ修行3年目。修行の合間はSUITEラウンジの窓際で休んでいます。\n\n2026年のPP集計は12/31の搭乗分まで。\n・プラチナで80,000PP→ANA SUITE LOUNGE利用券\n・ダイヤモンドで150,000PP→特別仕様のネームタグ\n申込不要、発送は2027年3月ごろ。\n\n12/12〜14の搭乗でPPが自動で付いていない人は、事後登録も忘れずに。\n\n年内の残りPPを確認するときのために保存を。修行の実体験はフォローして見てください。",
+    "hashtags": [
+      "#ANA",
+      "#SFC修行",
+      "#ダイヤ修行",
+      "#ANAラウンジ",
+      "#プレミアムポイント"
+    ],
+    "affiliate_card_id": "",
+    "sources": [
+      "https://www.ana.co.jp/ja/jp/amc/premium/news/premium/premium_upgrade_platinum/",
+      "https://www.ana.co.jp/ja/jp/amc/premium/news/premium/premium_upgrade_diamond/",
+      "https://xtech.nikkei.com/atcl/nxt/news/24/03507/"
+    ]
+  },
+  "media": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "materials": [
+    "1VnYFSxz8lByiA7HtBI11Pl0nAA8ugI1h",
+    "1KznfM6QmSXo9YcgLd-GXHOo2NHLLrjfc",
+    "1QxJ6NmXKL_XNnEN4Or0LCMTGxNjM2NdJ",
+    "1lR-Iq00r3KZCycoCMYrNbjUwBZ0SyuRF",
+    "1-_WaRfSiu92zXL4R4rVu2s_T_HrCpp9E",
+    "14OlaQVUL4DoxQUQAuYkKBmlyhTh08cv6",
+    "1d_RFPrxXJHGNJEAyc2eOrEyEsWBN8zhv",
+    "1Es0kdcgWWxA_8tSL-6_ahg8LcGfI97q8",
+    "1vLh2_QnFJxRFyR51CLHPSpklv3FpyekY"
+  ],
+  "warnings": []
+}
