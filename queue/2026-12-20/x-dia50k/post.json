@@ -1,0 +1,18 @@
+{
+  "id": "x-dia50k",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-20T21:29:00+09:00",
+  "theme": "制度改定（2027年度ダイヤに50,000マイル）",
+  "intent": "毎晩の点検で追加。ANA公式「アップグレードポイントのサービス終了について」で確認",
+  "text": "2027年度のダイヤモンド会員には、50,000マイルが付与されます。\n\n・対象：2027/4/1時点でダイヤモンドの人\n・積算：2027年4月頃（期間限定マイル）\n・理由：アップグレードポイントの廃止に伴う措置\n\n私は今年の修行で5万PPを目指しました。届いたら使い道も報告します。",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/jp/amc/termination-of-upgrade-point/"
+  ],
+  "blog_url": "",
+  "media": [],
+  "materials": [],
+  "warnings": []
+}
