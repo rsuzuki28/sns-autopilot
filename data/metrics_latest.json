@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:14:25.819155+09:00",
+  "updated_at": "2026-12-20T03:46:59.876136+09:00",
   "posts": [
     {
       "key": "2026-12-08/x-01",
@@ -212,13 +212,13 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 155,
+        "impression_count": 156,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "score": 0.15
+      "score": 0.16
     },
     {
       "key": "2026-12-16/x-routeA",
@@ -237,13 +237,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 13,
+        "impression_count": 17,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 153.86
+      "score": 117.66
     },
     {
       "key": "2026-12-16/x-sfc2",
@@ -262,13 +262,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 68,
+        "impression_count": 69,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 29.48
+      "score": 29.05
     },
     {
       "key": "2026-12-16/x-routeB",
@@ -333,7 +333,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 27,
+        "impression_count": 28,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -360,13 +360,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 32,
+        "impression_count": 36,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 62.53
+      "score": 55.59
     },
     {
       "key": "2026-12-18/x-04",
@@ -386,13 +386,59 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 3,
+        "impression_count": 5,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 666.67
+      "score": 400.0
+    },
+    {
+      "key": "2026-12-19/x-01",
+      "platform": "x",
+      "kind": "post",
+      "remote_id": "2134053989100699856",
+      "posted_at": "2026-12-19T07:31:34.571901+09:00",
+      "theme": "ふるさと納税（締切12/31と支払い方法による締切時刻の違い）",
+      "intent": "朝の軽め枠。締切12日前のリマインドで、締切時刻の違いを詳しく書いたブログ記事（リプ欄リンク）へ誘導する",
+      "summary": "ふるさと納税の締切は12/31。\nただ「31日中に払えばOK」とは限りません。\n\nその年の寄付として扱われる時刻は、支払い方法で変わります。\n\n年末は出張や会食で手が止まりがち。\n上限額を確かめて、この週末に済ませておくと安心です。",
+      "blog_url": "",
+      "materials": [],
+      "url": "https://x.com/i/web/status/2134053989100699856",
+      "thread_ids": [],
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "score": 0.0
+    },
+    {
+      "key": "2026-12-19/x-02",
+      "platform": "x",
+      "kind": "post",
+      "remote_id": "2134125324841484492",
+      "posted_at": "2026-12-19T12:15:02.371966+09:00",
+      "theme": "クレカ比較・年会費回収（SFC PLUSの300万円とマリオットアメックス・プレミアムの400万円、決済をどちらに寄せるか）",
+      "intent": "伸びる型（制度改定×保有者の一人称×決済額で線引き）の検証。末尾を金額の二択にして他者リプを狙う",
+      "summary": "300万円と400万円。\nSFCとマリオットアメックス・プレミアムを持つ私が、来年の決済で考える数字です。\n\n・SFC PLUS：ANAカード等で年300万円以上\n・マリオット無料宿泊：年400万円以上（2025/8/21以降の申込者）\n\n両方なら年700万円。\n寄せるなら？\nA：ANAに300万円\nB：マリオットに400万円",
+      "blog_url": "",
+      "materials": [],
+      "url": "https://x.com/i/web/status/2134125324841484492",
+      "thread_ids": [],
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 17,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "score": 0.02
     },
     {
       "key": "2026-11-23/ig-carousel",
