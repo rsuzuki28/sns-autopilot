@@ -447,13 +447,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 63,
+   "impression_count": 68,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 31.81
+  "score": 29.48
  },
  "2026-12-16/x-routeB": {
   "key": "2026-12-16/x-routeB",
@@ -514,6 +514,103 @@
   "materials": [],
   "url": "https://www.instagram.com/p/DhBwh7ljdPb/",
   "permalink": "https://www.instagram.com/p/DhBwh7ljdPb/",
+  "metrics": {},
+  "score": 0.0
+ },
+ "2026-12-18/x-01": {
+  "key": "2026-12-18/x-01",
+  "platform": "x",
+  "kind": "post",
+  "remote_id": "2133695035455475936",
+  "posted_at": "2026-12-18T07:45:13.598349+09:00",
+  "theme": "空港ラウンジ・ダイヤモンドの動線（朝の軽め・写真付き）",
+  "intent": "朝は軽めの実体験で、ダイヤの価値を「時短」で見せる。記録｜テーマタグ:ラウンジ・特典／形式:単発・写真1枚／予定07:30・実投稿（記入）／素材:有（素材なし版は本文のみで成立）／1行目:A（キーワード）／CTA:なし／ブログ誘導:なし",
+  "summary": "ANA SUITE LOUNGEの入口。\nこの時期はクリスマスリースが飾られています。\n\nダイヤモンドになって一番効いているのは、専用チェックインからラウンジまでの動線。\n忙しい人ほど、修行で得られる実利は「空港での時短」だと感じています。",
+  "blog_url": "",
+  "materials": [
+   "1yGsjl_1poJhVI3Jpov3yhJeXucrx2_Mh"
+  ],
+  "url": "https://x.com/i/web/status/2133695035455475936",
+  "thread_ids": [],
+  "metrics": {
+   "bookmark_count": 0,
+   "impression_count": 27,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0
+  },
+  "score": 0.03
+ },
+ "2026-12-18/x-03": {
+  "key": "2026-12-18/x-03",
+  "platform": "x",
+  "kind": "post",
+  "remote_id": "2133765325300621332",
+  "posted_at": "2026-12-18T12:24:41.693835+09:00",
+  "theme": "ANAダイヤモンド2027年度：決済額の集計は締切済み、残りは12/31までのPP",
+  "intent": "伸びる型（制度×保有者の一人称×決済額で線引き）。12/31締切の13日前に、残る行動はPPだけと整理し保存を狙う。記録｜テーマタグ:制度改定／形式:スレッド4ツイート／予定18:30・実投稿（記入）／素材:無／1行目:A（数字）／CTA:二択の問いかけ（金額）／ブログ誘導:なし",
+  "summary": "500万円か、400万円か。\nANAダイヤモンド（2027年度）は、ANAカード・ANA Payの決済額で必要なPPが変わります。\n\n・50,000PP＋7サービス以上＋500万円\n・80,000PP＋7サービス以上＋400万円\n\nこのうち決済額とサービス数の集計は、12/15で締め切られました。",
+  "blog_url": "",
+  "materials": [],
+  "url": "https://x.com/i/web/status/2133765325300621332",
+  "thread_ids": [
+   "2133765339213136053",
+   "2133765352999747987",
+   "2133765366807503182"
+  ],
+  "metrics": {
+   "bookmark_count": 0,
+   "impression_count": 32,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 1,
+   "retweet_count": 0
+  },
+  "score": 62.53
+ },
+ "2026-12-18/x-04": {
+  "key": "2026-12-18/x-04",
+  "platform": "x",
+  "kind": "post",
+  "remote_id": "2133900081145200694",
+  "posted_at": "2026-12-18T21:20:06.655649+09:00",
+  "theme": "マリオットアメックス・プレミアム：無料宿泊400万円と年会費82,500円を決済額で線引き",
+  "intent": "21:30必達枠。165インプの「300万円。」型を、保有カードの値上げ×決済額の線引きで再検証。入会特典の時期に合わせて「作る前の判断材料」として保存を狙う。記録｜テーマタグ:年会費回収／形式:スレッド3ツイート／予定21:30・実投稿（記入）／素材:無／1行目:A（数字）／CTA:二択の問いかけ（金額）／ブログ誘導:なし（該当記事が旧年会費のため）",
+  "summary": "400万円。\nマリオットアメックス・プレミアムを2025/8/21以降に申し込んだ人が、無料宿泊（最大75,000ポイント・1泊）をもらうための年間利用額です。\n\n改定前は150万円・最大50,000ポイント。\n保有者の私も、年会費は82,500円（改定前49,500円）になりました。",
+  "blog_url": "",
+  "materials": [],
+  "url": "https://x.com/i/web/status/2133900081145200694",
+  "thread_ids": [
+   "2133900094957117898",
+   "2133900108714430763"
+  ],
+  "metrics": {
+   "bookmark_count": 0,
+   "impression_count": 3,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 1,
+   "retweet_count": 0
+  },
+  "score": 666.67
+ },
+ "2026-12-18/ig-carousel": {
+  "key": "2026-12-18/ig-carousel",
+  "platform": "instagram",
+  "kind": "carousel",
+  "remote_id": "17893464405479521",
+  "posted_at": "2026-12-18T19:48:00.642736+09:00",
+  "theme": "ANAダイナース プレミアムの年会費回収：決済額の線引き＋SFC判定開始で集約の理由が増えた",
+  "intent": "",
+  "summary": "ANAダイナース プレミアムの年会費は198,000円（税込）に。\n保有者として、残すかどうかは「年間の決済額」で線引きしています。\n12/16からはSFCの決済判定も始まり、1枚に集約する理由がもう1つ増えました。\n\n※年会費・SFCの条件は2026/11/23時点の確認です。最新は公式で確認を。\n詳しくはプロフィールのリンクから。\n\n更新前の判断に使えるので保存を。カードと修行の実例はフォロー",
+  "blog_url": "",
+  "materials": [
+   "1b5ryEddsptIDWcslIoYFSpL0awk4LAya",
+   "17oMlKtO3LbbRYuX_B2JrfRpoonn3d9XI"
+  ],
+  "url": "https://www.instagram.com/p/DhFkuzLgLeg/",
+  "permalink": "https://www.instagram.com/p/DhFkuzLgLeg/",
   "metrics": {},
   "score": 0.0
  }
