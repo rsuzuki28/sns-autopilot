@@ -5,10 +5,11 @@
   "scheduled_at": "2026-12-21T08:02:00+09:00",
   "theme": "ANAマイレージクラブ停止の影響｜12/12〜14搭乗分のマイル・PP確認",
   "intent": "記録｜テーマタグ:制度改定（今週の速報枠1本目）／形式:単発／予定07:40・実投稿:__:__（記入）／素材:なし／1行目の型:A（日付＋対象者）／CTA種別:行動喚起（確認）／ブログ誘導:なし。狙い：年末に修行を締める人へのリマインドで、保有者・修行中の人の関心を取る",
-  "text": "12/12〜14にANA便に乗った人へ。\n\nANAマイレージクラブは不正アクセス検知で停止し、12/14夜に再開。\nこの期間の搭乗でマイル・PPが自動で付いていなければ、事後登録が必要です。\n\n年内にPPを締める人ほど、今のうちに確認を。",
+  "text": "12/12〜14にANA便に乗った人へ。\n\nANAマイレージクラブの会員向けサービスは、不正アクセス検知に伴う予防的措置で一時停止し、12/14 21時頃に再開。\nこの期間の搭乗でマイル・PPが自動で付いていなければ「マイル事後登録」が必要です（ANA公式）。\n\n年内にPPを締める人ほど、今のうちに確認を。",
   "thread": [],
   "affiliate_card_id": "",
   "sources": [
+    "https://www.ana.co.jp/ja/jp/special-notice/001661.html",
     "https://xtech.nikkei.com/atcl/nxt/news/24/03507/",
     "https://rocket-boys.co.jp/security-measures-lab/ana-mileage-club-service-resumption-login-error-2026/"
   ],

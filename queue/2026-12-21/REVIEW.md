@@ -127,3 +127,9 @@
 > #ANA #SFC修行 #ダイヤ修行 #ANAラウンジ #プレミアムポイント
 
 出典: https://www.ana.co.jp/ja/jp/amc/premium/news/premium/premium_upgrade_platinum/ / https://www.ana.co.jp/ja/jp/amc/premium/news/premium/premium_upgrade_diamond/ / https://xtech.nikkei.com/atcl/nxt/news/24/03507/
+
+## 12/19 夜の自動レビュー（Claude）
+- x-01: ANA公式お知らせ（special-notice/001661）で裏取り。文面を公式表現に修正。
+- x-02 ふるさと納税: 12/19 07:31 投稿と同じテーマのため外した。
+- x-03 2028年度ライフソリューション: 公式ページを読めず報道ベースのみのため外した。
+- ig-reel SUITEラウンジ: ユーザーが音楽を付けて手動で仕上げる方針のため自動投稿から外した（Driveに残置）。
