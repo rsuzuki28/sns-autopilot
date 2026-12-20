@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T03:46:59.876136+09:00",
+  "updated_at": "2026-12-21T03:48:24.574378+09:00",
   "posts": [
     {
       "key": "2026-12-08/x-01",
@@ -212,7 +212,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 156,
+        "impression_count": 157,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -237,13 +237,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 17,
+        "impression_count": 19,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 117.66
+      "score": 105.28
     },
     {
       "key": "2026-12-16/x-sfc2",
@@ -333,7 +333,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 28,
+        "impression_count": 30,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -360,13 +360,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 36,
+        "impression_count": 37,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 55.59
+      "score": 54.09
     },
     {
       "key": "2026-12-18/x-04",
@@ -386,13 +386,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 5,
+        "impression_count": 6,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 400.0
+      "score": 333.34
     },
     {
       "key": "2026-12-19/x-01",
@@ -432,13 +432,61 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 17,
+        "impression_count": 30,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "score": 0.02
+      "score": 0.03
+    },
+    {
+      "key": "2026-12-20/x-01",
+      "platform": "x",
+      "kind": "post",
+      "remote_id": "2134418572126638459",
+      "posted_at": "2026-12-20T07:40:18.104431+09:00",
+      "theme": "空港ラウンジ・特典：SFC LITEのANAラウンジ利用（9/29見直し後）",
+      "intent": "【記録欄】テーマタグ：ラウンジ・特典／形式：単発ポスト（写真1枚）／予定時刻：07:40・実投稿時刻：（記入）／素材：あり（ANA LOUNGE入口サイン）。素材なし版は本文そのままで成立／1行目の型：A（キーワード「SFC LITE」）／CTA種別：なし（朝の軽め枠）／ブログ誘導：なし（URL空欄）。狙い：4月時点の古い記事が検索に残っているため、9/29見直し後の内容で誤解を訂正し、SFC保有者・修行予定者の保存を狙う",
+      "summary": "「SFC LITEはANAラウンジに入れない」は、4月時点の古い情報です。\n\n9/29の見直し後（300万円未満のLITE）\n・国内線：混雑時以外は利用可（将来は事前予約制も）\n・国際線：ANAグループ便利用時、羽田・成田・ホノルル\n\n海外でスタアラ・ゴールドが要るなら、PLUS（年300万円）が必要です。",
+      "blog_url": "",
+      "materials": [
+        "1fzlhq1PkS-nWYLbSuBto0DK7TJqooUGz"
+      ],
+      "url": "https://x.com/i/web/status/2134418572126638459",
+      "thread_ids": [],
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 71,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "score": 0.07
+    },
+    {
+      "key": "2026-12-20/x-dia50k",
+      "platform": "x",
+      "kind": "post",
+      "remote_id": "2134627878331400338",
+      "posted_at": "2026-12-20T21:32:00.459185+09:00",
+      "theme": "制度改定（2027年度ダイヤに50,000マイル）",
+      "intent": "毎晩の点検で追加。ANA公式「アップグレードポイントのサービス終了について」で確認",
+      "summary": "2027年度のダイヤモンド会員には、50,000マイルが付与されます。\n\n・対象：2027/4/1時点でダイヤモンドの人\n・積算：2027年4月頃（期間限定マイル）\n・理由：アップグレードポイントの廃止に伴う措置\n\n私は今年の修行で5万PPを目指しました。届いたら使い道も報告します。",
+      "blog_url": "",
+      "materials": [],
+      "url": "https://x.com/i/web/status/2134627878331400338",
+      "thread_ids": [],
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 5,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "score": 0.01
     },
     {
       "key": "2026-11-23/ig-carousel",
