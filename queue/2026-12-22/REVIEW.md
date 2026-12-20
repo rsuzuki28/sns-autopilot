@@ -74,3 +74,8 @@
 > （3口目からは6,000ポイントに下がります）
 
 出典: https://www.ana.co.jp/ja/jp/special-notice/001661.html / https://aviationwire.jp/archives/356739 / https://www.watch.impress.co.jp/docs/news/2165053.html / https://www.americanexpress.com/ja-jp/benefits/ana-cards/ / https://www.ana.co.jp/ja/jp/mycampaign/marriott-2026-12/ / https://www.americanexpress.com/ja-jp/benefits/lifestyle/dining/transit-cafe/ / https://www.poitan.jp/archives/195189
+
+## 12/20 夜の自動レビュー（Claude）
+- x-01 機内食（伊丹発）: 写真に顔・映り込みなし。メニューカードと本文一致。採用。
+- x-02 ふるさと納税: 12/19投稿と重複（3回目）のため外した。
+- x-03 年末〜1月末の期限まとめ: 事後登録は12/21 x-01、ふるさと納税は12/19と重複。マリオット増量・ANAアメックス特典変更・アメックス特典終了は公式ページを読めず未確認のため外した。
