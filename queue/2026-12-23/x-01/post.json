@@ -1,0 +1,20 @@
+{
+  "id": "x-01",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-23T07:26:00+09:00",
+  "theme": "ANA会員サービス停止とトクたびマイル休止の確認ポイント（ニュース・軽め）",
+  "intent": "【記録欄】テーマタグ：キャンペーン速報（航空ニュース枠）／形式：単発／予定時刻 07:40・実投稿時刻：（記入）／素材：なし／1行目の型：A（ANA＋日付の数字）／CTA：なし／ブログ誘導：なし（URLなし）／ねらい：朝は短く、保有者がすぐ確認できる実務チェックだけを置く",
+  "text": "ANAの会員サービス停止（12/12〜14夜）のあと、確認しておきたい3つ。\n\n・マイル積算が反映されているか\n・ANA Payの残高と履歴\n・パスワードの使い回しがないか\n\n「今週のトクたびマイル」は12/14付で一時休止が告知されました。再開は公式で確認を。",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.aviationwire.jp/archives/356367",
+    "https://www.watch.impress.co.jp/docs/news/2164360.html",
+    "https://www.traicy.com/?p=396484"
+  ],
+  "blog_url": "",
+  "media": [],
+  "materials": [],
+  "warnings": []
+}

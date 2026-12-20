@@ -1,0 +1,104 @@
+{
+  "id": "ig-reel",
+  "platform": "instagram",
+  "kind": "reel",
+  "scheduled_at": "2026-12-23T20:09:00+09:00",
+  "theme": "マイル旅行実例：1日で4空港（羽田→石垣→那覇→伊丹→羽田）を空港ごとに数え上げ",
+  "caption": "某日、羽田→石垣→那覇→伊丹→羽田を1日で。\n4つの空港を回って、全区間プレミアムクラス。\n\n・朝の羽田から石垣へ\n・機窓の離島を見ながら那覇へ\n・乗り継ぎはラウンジ、食事は機内\n・伊丹で551を買って羽田へ\n\n鉄板ルートとは別に組んだ日です。\nルートと費用は、プロフィールのリンクからブログへ。\n\n修行の計画に使えるよう保存しておいてください。続きはフォローで届きます。\n\n※条件・特典は変更される場合があります。最新情報は公式サイトをご確認ください。\n\n#ANA修行 #SFC修行 #ダイヤ修行 #プレミアムクラス #ANAラウンジ #石垣空港 #伊丹空港",
+  "affiliate_card_id": "",
+  "sources": [],
+  "blog_url": "",
+  "script": {
+    "theme": "マイル旅行実例：1日で4空港（羽田→石垣→那覇→伊丹→羽田）を空港ごとに数え上げ",
+    "hook": "1日で4空港。全区間プレミアムクラス",
+    "hook_material_id": "1VnYFSxz8lByiA7HtBI11Pl0nAA8ugI1h",
+    "scenes": [
+      {
+        "text": "①羽田 朝の便で石垣へ",
+        "narration": "朝の羽田から、まず石垣へ。",
+        "seconds": 3,
+        "material_id": "1KznfM6QmSXo9YcgLd-GXHOo2NHLLrjfc"
+      },
+      {
+        "text": "②石垣 着陸前にこの海",
+        "narration": "着陸前、窓の下にこの海。",
+        "seconds": 3,
+        "material_id": "11vukm30LJGB0WidSIMSQVhpozarpA-Fq"
+      },
+      {
+        "text": "③那覇へ 機窓に離島",
+        "narration": "石垣から那覇へ。機窓に離島が続きます。",
+        "seconds": 3,
+        "material_id": "1K-0fbb29J5d3Jot1J-YsLyEserTbG5UB"
+      },
+      {
+        "text": "乗り継ぎはラウンジで",
+        "narration": "乗り継ぎの待ち時間はラウンジで。",
+        "seconds": 3,
+        "material_id": "18ZpZ98Nskt6rlA6YOXgHp9xGlRekzfFU"
+      },
+      {
+        "text": "食事は機内で済ませる",
+        "narration": "食事は機内で。空港で店を探さなくていい。",
+        "seconds": 3,
+        "material_id": "1RN2CGLxUx_NtOoYOkMiFi_MW7r4FZ7pQ"
+      },
+      {
+        "text": "④伊丹もプレミアムチェックイン",
+        "narration": "那覇から伊丹へ。伊丹もプレミアムチェックインで手続き。",
+        "seconds": 3,
+        "material_id": "1JlG7zqceYRZhgA0_j9nGsv_nH36KTgz-"
+      },
+      {
+        "text": "伊丹で551を買って帰る",
+        "narration": "お土産は551。",
+        "seconds": 3,
+        "material_id": "1SxQXLP_PZ2TZNqS7qaNZmo9j_GU68_rC"
+      },
+      {
+        "text": "⑤羽田へ 毛布で一休み",
+        "narration": "最後は羽田へ。毛布をかけて一休み。",
+        "seconds": 3,
+        "material_id": "17qdfij6nghiqCjE_5-UCkWHUCsckNe7n"
+      },
+      {
+        "text": "ルートと費用はブログに",
+        "narration": "ルートと費用は、プロフィールのリンクからブログへ。",
+        "seconds": 3,
+        "material_id": "1ScnB3CQt8L9EnsNNvyip27i5qqRg9yRd"
+      }
+    ],
+    "blog_url": "",
+    "caption": "某日、羽田→石垣→那覇→伊丹→羽田を1日で。\n4つの空港を回って、全区間プレミアムクラス。\n\n・朝の羽田から石垣へ\n・機窓の離島を見ながら那覇へ\n・乗り継ぎはラウンジ、食事は機内\n・伊丹で551を買って羽田へ\n\n鉄板ルートとは別に組んだ日です。\nルートと費用は、プロフィールのリンクからブログへ。\n\n修行の計画に使えるよう保存しておいてください。続きはフォローで届きます。",
+    "hashtags": [
+      "#ANA修行",
+      "#SFC修行",
+      "#ダイヤ修行",
+      "#プレミアムクラス",
+      "#ANAラウンジ",
+      "#石垣空港",
+      "#伊丹空港"
+    ],
+    "affiliate_card_id": "",
+    "sources": []
+  },
+  "media": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "materials": [
+    "1VnYFSxz8lByiA7HtBI11Pl0nAA8ugI1h",
+    "1KznfM6QmSXo9YcgLd-GXHOo2NHLLrjfc",
+    "11vukm30LJGB0WidSIMSQVhpozarpA-Fq",
+    "1K-0fbb29J5d3Jot1J-YsLyEserTbG5UB",
+    "18ZpZ98Nskt6rlA6YOXgHp9xGlRekzfFU",
+    "1RN2CGLxUx_NtOoYOkMiFi_MW7r4FZ7pQ",
+    "1JlG7zqceYRZhgA0_j9nGsv_nH36KTgz-",
+    "1SxQXLP_PZ2TZNqS7qaNZmo9j_GU68_rC",
+    "17qdfij6nghiqCjE_5-UCkWHUCsckNe7n",
+    "1ScnB3CQt8L9EnsNNvyip27i5qqRg9yRd"
+  ],
+  "warnings": [
+    "ブログ一覧に無いURLなので外しました: https://cc-lifeblog.com/ana-diamond-shugyo-2026-pp-record/?utm_source=instagram&utm_medium=social&utm_campaign=2026w52"
+  ]
+}
