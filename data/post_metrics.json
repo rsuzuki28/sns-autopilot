@@ -397,7 +397,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 157,
+   "impression_count": 159,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -587,13 +587,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 6,
+   "impression_count": 7,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 333.34
+  "score": 285.72
  },
  "2026-12-18/ig-carousel": {
   "key": "2026-12-18/ig-carousel",
@@ -652,13 +652,13 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 30,
+   "impression_count": 35,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
    "retweet_count": 0
   },
-  "score": 0.03
+  "score": 0.04
  },
  "2026-12-20/x-01": {
   "key": "2026-12-20/x-01",
@@ -677,13 +677,13 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 71,
+   "impression_count": 88,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
    "retweet_count": 0
   },
-  "score": 0.07
+  "score": 0.09
  },
  "2026-12-20/x-dia50k": {
   "key": "2026-12-20/x-dia50k",
@@ -700,7 +700,30 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 5,
+   "impression_count": 8,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0
+  },
+  "score": 0.01
+ },
+ "2026-12-21/x-01": {
+  "key": "2026-12-21/x-01",
+  "platform": "x",
+  "kind": "post",
+  "remote_id": "2134787208225710207",
+  "posted_at": "2026-12-21T08:05:07.659893+09:00",
+  "theme": "ANAマイレージクラブ停止の影響｜12/12〜14搭乗分のマイル・PP確認",
+  "intent": "記録｜テーマタグ:制度改定（今週の速報枠1本目）／形式:単発／予定07:40・実投稿:__:__（記入）／素材:なし／1行目の型:A（日付＋対象者）／CTA種別:行動喚起（確認）／ブログ誘導:なし。狙い：年末に修行を締める人へのリマインドで、保有者・修行中の人の関心を取る",
+  "summary": "12/12〜14にANA便に乗った人へ。\n\nANAマイレージクラブの会員向けサービスは、不正アクセス検知に伴う予防的措置で一時停止し、12/14 21時頃に再開。\nこの期間の搭乗でマイル・PPが自動で付いていなければ「マイル事後登録」が必要です（ANA公式）。\n\n年内にPPを締める人ほど、今のうちに確認を。",
+  "blog_url": "",
+  "materials": [],
+  "url": "https://x.com/i/web/status/2134787208225710207",
+  "thread_ids": [],
+  "metrics": {
+   "bookmark_count": 0,
+   "impression_count": 6,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
