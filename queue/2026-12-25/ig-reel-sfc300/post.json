@@ -1,0 +1,20 @@
+{
+  "id": "ig-reel-sfc300",
+  "platform": "instagram",
+  "kind": "reel",
+  "scheduled_at": "2026-12-25T20:58:00+09:00",
+  "theme": "SFC新制度（経営者の300万円決済）",
+  "intent": "手動制作リール＋オリジナルBGM（自動生成）",
+  "caption": "経営者のSFC、300万円決済の落とし穴。\n12/16から判定が始まっています（〜2027/12/15）。\n\n・ANAカード・ANA Payで年300万円以上 → SFC PLUS\n・300万円未満 → SFC LITE（スタアラはシルバーに）\n・ANAカード〈法人用〉の決済は数えられない\n・家族カードの利用は本会員に合算される\n\n経費を法人カードで払っている人ほど、個人カードの決済額が足りなくなりがちです。\n私は ①法人カードの年間決済額を確認 ②個人の生活費をANAカードに集約 ③家族カードも合算、の順で組み立てます。\n\nあなたは法人カード派？個人カード派？コメントで教えてください。\n保存して、年末に決済額を見直すときに使ってください\n\n修行の費用とルートの実額はプロフィールのリンク（ブログ）から。\n🗞 制度ニュースの解説はXで毎日 @Mr_NoR_\n\n※ANA公式の制度変更ページで確認（12/16時点）。条件は変更される場合があります。\n\n#SFC #SFC修行 #ANAカード #法人カード #経営者 #anaマイル #ANA修行",
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/jp/amc/super-flyers-card/update2026/"
+  ],
+  "blog_url": "https://cc-lifeblog.com/sfc-plus-lite-300man/",
+  "media": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "materials": [],
+  "warnings": []
+}
