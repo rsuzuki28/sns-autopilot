@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T14:57:35.530366+09:00",
+  "updated_at": "2026-12-22T07:13:05.568260+09:00",
   "posts": [
     {
       "key": "2026-12-08/x-01",
@@ -212,7 +212,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 159,
+        "impression_count": 160,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -262,13 +262,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 69,
+        "impression_count": 70,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 29.05
+      "score": 28.64
     },
     {
       "key": "2026-12-16/x-routeB",
@@ -360,13 +360,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 37,
+        "impression_count": 42,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 54.09
+      "score": 47.66
     },
     {
       "key": "2026-12-18/x-04",
@@ -386,13 +386,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 7,
+        "impression_count": 9,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 285.72
+      "score": 222.23
     },
     {
       "key": "2026-12-19/x-01",
@@ -432,7 +432,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 35,
+        "impression_count": 45,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -457,13 +457,13 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 88,
-        "like_count": 0,
+        "impression_count": 101,
+        "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "score": 0.09
+      "score": 10.0
     },
     {
       "key": "2026-12-20/x-dia50k",
@@ -503,7 +503,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 6,
+        "impression_count": 10,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -599,6 +599,24 @@
       ],
       "url": "https://www.instagram.com/p/DhFkuzLgLeg/",
       "permalink": "https://www.instagram.com/p/DhFkuzLgLeg/",
+      "metrics": {},
+      "score": 0.0
+    },
+    {
+      "key": "2026-12-21/ig-reel-lastflight",
+      "platform": "instagram",
+      "kind": "reel",
+      "remote_id": "18019441937975999",
+      "posted_at": "2026-12-21T21:02:29.515432+09:00",
+      "theme": "SFC・ダイヤ修行（最終日の日記リール）",
+      "intent": "ユーザー制作（CapCutで音楽付き）の最終日リール",
+      "summary": "修行、最終日の記録。\n羽田→伊丹→新千歳→羽田、3区間すべてプレミアムクラス。\n朝の機内でメールを片づけて、伊丹で551、新千歳で寿司。\nかかった費用と獲得PPは、次の投稿で。\n\n📝 ルートと費用の詳細はプロフィールのリンク（ブログ）から\n🗞 制度ニュースの解説はXで毎日 @Mr_NoR_\n保存して見返してね\n\n#SFC修行 #ダイヤ修行 #ANA #プレミアムクラス #機内食 #伊丹空港 #新千",
+      "blog_url": "https://cc-lifeblog.com/ana-diamond-shugyo-2026-day5/",
+      "materials": [
+        "12/17素材（顔・映り込み・キャラクター除外済み）"
+      ],
+      "url": "https://www.instagram.com/reel/DhNbkyIB5Ho/",
+      "permalink": "https://www.instagram.com/reel/DhNbkyIB5Ho/",
       "metrics": {},
       "score": 0.0
     }
