@@ -1,0 +1,20 @@
+{
+  "id": "x-4airports",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-23T21:27:00+09:00",
+  "theme": "SFC・ダイヤ修行（4日目・1日で4空港の実額）",
+  "intent": "リールと連動・ブログ誘導",
+  "text": "1日で4空港を回った日の実額です。\n\n羽田→石垣→那覇→伊丹→羽田、4区間すべてプレミアムクラス。\n獲得7,819PP、航空券代202,190円。\n\n石垣→那覇・伊丹→羽田のような短い区間はPPが伸びません。\nそのかわり、5万PPの「端数合わせ」に使いやすい。\n\n区間ごとの運賃とPPは↓",
+  "thread": [
+    "4日目の記録（ルート・運賃・PP・乗り継ぎ時間）\nhttps://cc-lifeblog.com/ana-diamond-shugyo-2026-day4/"
+  ],
+  "affiliate_card_id": "",
+  "sources": [],
+  "blog_url": "https://cc-lifeblog.com/ana-diamond-shugyo-2026-day4/",
+  "media": [
+    "photo.jpg"
+  ],
+  "materials": [],
+  "warnings": []
+}
