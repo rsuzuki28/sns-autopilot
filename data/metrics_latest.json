@@ -1,54 +1,6 @@
 {
-  "updated_at": "2026-12-22T07:13:05.568260+09:00",
+  "updated_at": "2026-12-23T05:31:39.795385+09:00",
   "posts": [
-    {
-      "key": "2026-12-08/x-01",
-      "platform": "x",
-      "kind": "post",
-      "remote_id": "2130130545128456648",
-      "posted_at": "2026-12-08T11:41:12.879577+09:00",
-      "theme": "キャンペーン速報｜ANAカードマイルプラス最大4倍（12/15まで）",
-      "intent": "記録｜タグ=キャンペーン速報（初心者向け基礎を兼ねる）｜形式=単発｜投稿時刻=07:30｜素材=あり（羽田のANA FESTA併設スタバ）｜1行目の型=A（数字）｜CTA=行動（参加登録）｜狙い=朝の軽い速報。締切12/15の7日前なので3日前ルールを満たす。1行目で『ANAカード保有者全般』に広く当てる",
-      "summary": "スタバ・ドラッグストアでANAマイル最大4倍。\nANAカードマイルプラスの企画は12/15（火）まで。\n\n・対象：スターバックス、マツモトキヨシ、ココカラファイン等\n・参加登録が必要\n・倍率と条件は公式で確認を\n\nANAカード保有者は、登録だけ先に。",
-      "blog_url": "",
-      "materials": [
-        "18SPfege_l48b6m_IFZ1E7hYXrq8lG7Bm"
-      ],
-      "url": "https://x.com/i/web/status/2130130545128456648",
-      "thread_ids": [],
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 23,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "score": 0.02
-    },
-    {
-      "key": "2026-12-08/x-03",
-      "platform": "x",
-      "kind": "post",
-      "remote_id": "2130287644454146389",
-      "posted_at": "2026-12-08T22:05:28.078486+09:00",
-      "theme": "キャンペーン速報／マイルの使い道｜ANA国際線 中国大陸の特典航空券が片道5,000マイルから",
-      "intent": "記録｜タグ=キャンペーン速報｜形式=単発｜投稿時刻=18:30｜素材=なし（中国路線の自分の素材が無いため文字のみ）｜1行目の型=A（数字）｜CTA=行動（公式で日程確認）｜狙い=『マイルの使い道に迷う人』まで対象を広げた速報。今週の速報系は本日2本目",
-      "summary": "片道5,000マイルで中国大陸へ。\nANA国際線の減額マイル対象です。\n\n・5,000マイル：12/5〜12/20、2027/2/22〜4/11搭乗\n・ハイシーズンは15,000→7,500マイル\n・対象外日あり（3/19〜4/5など）\n\n使い道に迷うマイルの候補に。発券期間は公式で確認を。",
-      "blog_url": "",
-      "materials": [],
-      "url": "https://x.com/i/web/status/2130287644454146389",
-      "thread_ids": [],
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 39,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "score": 0.04
-    },
     {
       "key": "2026-12-09/x-01",
       "platform": "x",
@@ -262,13 +214,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 70,
+        "impression_count": 72,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 28.64
+      "score": 27.85
     },
     {
       "key": "2026-12-16/x-routeB",
@@ -308,7 +260,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 6,
+        "impression_count": 7,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -333,7 +285,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 30,
+        "impression_count": 32,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -386,13 +338,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 9,
+        "impression_count": 10,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 222.23
+      "score": 200.01
     },
     {
       "key": "2026-12-19/x-01",
@@ -457,13 +409,13 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 101,
+        "impression_count": 106,
         "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "score": 10.0
+      "score": 9.54
     },
     {
       "key": "2026-12-20/x-dia50k",
@@ -503,13 +455,63 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 10,
+        "impression_count": 18,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "score": 0.02
+    },
+    {
+      "key": "2026-12-22/x-01",
+      "platform": "x",
+      "kind": "post",
+      "remote_id": "2135146906699362770",
+      "posted_at": "2026-12-22T07:54:26.668690+09:00",
+      "theme": "ANAマイル・SFC・ダイヤ修行（プレミアムクラス機内食の実体験・朝の軽め枠）",
+      "intent": "【記録欄】テーマタグ：ラウンジ・特典／形式：単発＋写真1枚／予定時刻 07:40・実投稿時刻（記入）／素材：あり（伊丹発プレミアムクラス軽食・メニューカード）／1行目の型：A（キーワード「プレミアムクラス」）／CTA：なし（朝は軽め）／ブログ誘導：なし。素材なし版：同じ本文をテキストのみで投稿可。狙い：実体験素材の週2本枠の1本目。快適さを具体的に見せる",
+      "summary": "ANAプレミアムクラス、伊丹発の便で出た軽食です。\n\n・カレーコロッケのサンド\n・いちごホイップのブレッドカップ\n・柚子ウインナーのドッグサンド\n・ベーコンと白菜のスープ\n・フルーツとコーヒー\n\n軽食の便でもメニューカード付き。\n修行の移動中に、1食分が機内で済みます。",
+      "blog_url": "",
+      "materials": [
+        "1-LBc8vQaxJW_sEXzuoAOb2H5rTBVL9ZG"
+      ],
+      "url": "https://x.com/i/web/status/2135146906699362770",
+      "thread_ids": [],
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
       "score": 0.01
+    },
+    {
+      "key": "2026-12-22/x-cost",
+      "platform": "x",
+      "kind": "post",
+      "remote_id": "2135352725177262526",
+      "posted_at": "2026-12-22T21:32:20.816101+09:00",
+      "theme": "SFC・ダイヤ修行（5日間の全費用・ブログ誘導）",
+      "intent": "ブログ誘導",
+      "summary": "ANAダイヤ修行、5日間の費用を全部まとめました。\n\n全19区間プレミアムクラスで1,183,855円。\n獲得は50,228PP（予約内容ベース）、1PPあたり23.6円。\n\nいちばん効率がよかったのは最終日の20.6円。\n短い区間で端数を合わせたのが効きました。\n\n1日ずつの実額はブログに↓",
+      "blog_url": "https://cc-lifeblog.com/ana-diamond-shugyo-2026-day5/",
+      "materials": [],
+      "url": "https://x.com/i/web/status/2135352725177262526",
+      "thread_ids": [
+        "2135352739362415077"
+      ],
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 12,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "score": 166.68
     },
     {
       "key": "2026-11-23/ig-carousel",
@@ -617,6 +619,22 @@
       ],
       "url": "https://www.instagram.com/reel/DhNbkyIB5Ho/",
       "permalink": "https://www.instagram.com/reel/DhNbkyIB5Ho/",
+      "metrics": {},
+      "score": 0.0
+    },
+    {
+      "key": "2026-12-22/ig-carousel-cost",
+      "platform": "instagram",
+      "kind": "carousel",
+      "remote_id": "18137789689780453",
+      "posted_at": "2026-12-22T21:01:52.401815+09:00",
+      "theme": "SFC・ダイヤ修行（5日間の全費用公開）",
+      "intent": "保存されるまとめ投稿。参考アカウントの数字フック型",
+      "summary": "ANAダイヤ修行、5日間の費用を全部公開します。\n\n19区間すべてプレミアムクラスで、合計1,183,855円。\n獲得は50,228PP（予約内容ベース）、1PPあたり23.6円でした。\n\n・1〜3日目：同じ4区間を3回（878,995円）\n・4・5日目：残りPPに合わせてルート調整\n・安く積むコツは5枚目\n\nPP単価より「何日で終わるか」「1日を仕事に使えるか」で組んでいます。\n\n📝 1日ずつの",
+      "blog_url": "https://cc-lifeblog.com/ana-diamond-shugyo-2026-day5/",
+      "materials": [],
+      "url": "https://www.instagram.com/p/DhQAXN0mi6l/",
+      "permalink": "https://www.instagram.com/p/DhQAXN0mi6l/",
       "metrics": {},
       "score": 0.0
     }

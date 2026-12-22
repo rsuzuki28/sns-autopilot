@@ -447,13 +447,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 70,
+   "impression_count": 72,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 28.64
+  "score": 27.85
  },
  "2026-12-16/x-routeB": {
   "key": "2026-12-16/x-routeB",
@@ -493,7 +493,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 6,
+   "impression_count": 7,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -534,7 +534,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 30,
+   "impression_count": 32,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -587,13 +587,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 9,
+   "impression_count": 10,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 222.23
+  "score": 200.01
  },
  "2026-12-18/ig-carousel": {
   "key": "2026-12-18/ig-carousel",
@@ -677,13 +677,13 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 101,
+   "impression_count": 106,
    "like_count": 1,
    "quote_count": 0,
    "reply_count": 0,
    "retweet_count": 0
   },
-  "score": 10.0
+  "score": 9.54
  },
  "2026-12-20/x-dia50k": {
   "key": "2026-12-20/x-dia50k",
@@ -723,13 +723,13 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 10,
+   "impression_count": 18,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
    "retweet_count": 0
   },
-  "score": 0.01
+  "score": 0.02
  },
  "2026-12-21/ig-reel-lastflight": {
   "key": "2026-12-21/ig-reel-lastflight",
@@ -746,6 +746,72 @@
   ],
   "url": "https://www.instagram.com/reel/DhNbkyIB5Ho/",
   "permalink": "https://www.instagram.com/reel/DhNbkyIB5Ho/",
+  "metrics": {},
+  "score": 0.0
+ },
+ "2026-12-22/x-01": {
+  "key": "2026-12-22/x-01",
+  "platform": "x",
+  "kind": "post",
+  "remote_id": "2135146906699362770",
+  "posted_at": "2026-12-22T07:54:26.668690+09:00",
+  "theme": "ANAマイル・SFC・ダイヤ修行（プレミアムクラス機内食の実体験・朝の軽め枠）",
+  "intent": "【記録欄】テーマタグ：ラウンジ・特典／形式：単発＋写真1枚／予定時刻 07:40・実投稿時刻（記入）／素材：あり（伊丹発プレミアムクラス軽食・メニューカード）／1行目の型：A（キーワード「プレミアムクラス」）／CTA：なし（朝は軽め）／ブログ誘導：なし。素材なし版：同じ本文をテキストのみで投稿可。狙い：実体験素材の週2本枠の1本目。快適さを具体的に見せる",
+  "summary": "ANAプレミアムクラス、伊丹発の便で出た軽食です。\n\n・カレーコロッケのサンド\n・いちごホイップのブレッドカップ\n・柚子ウインナーのドッグサンド\n・ベーコンと白菜のスープ\n・フルーツとコーヒー\n\n軽食の便でもメニューカード付き。\n修行の移動中に、1食分が機内で済みます。",
+  "blog_url": "",
+  "materials": [
+   "1-LBc8vQaxJW_sEXzuoAOb2H5rTBVL9ZG"
+  ],
+  "url": "https://x.com/i/web/status/2135146906699362770",
+  "thread_ids": [],
+  "metrics": {
+   "bookmark_count": 0,
+   "impression_count": 6,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0
+  },
+  "score": 0.01
+ },
+ "2026-12-22/x-cost": {
+  "key": "2026-12-22/x-cost",
+  "platform": "x",
+  "kind": "post",
+  "remote_id": "2135352725177262526",
+  "posted_at": "2026-12-22T21:32:20.816101+09:00",
+  "theme": "SFC・ダイヤ修行（5日間の全費用・ブログ誘導）",
+  "intent": "ブログ誘導",
+  "summary": "ANAダイヤ修行、5日間の費用を全部まとめました。\n\n全19区間プレミアムクラスで1,183,855円。\n獲得は50,228PP（予約内容ベース）、1PPあたり23.6円。\n\nいちばん効率がよかったのは最終日の20.6円。\n短い区間で端数を合わせたのが効きました。\n\n1日ずつの実額はブログに↓",
+  "blog_url": "https://cc-lifeblog.com/ana-diamond-shugyo-2026-day5/",
+  "materials": [],
+  "url": "https://x.com/i/web/status/2135352725177262526",
+  "thread_ids": [
+   "2135352739362415077"
+  ],
+  "metrics": {
+   "bookmark_count": 0,
+   "impression_count": 12,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 1,
+   "retweet_count": 0
+  },
+  "score": 166.68
+ },
+ "2026-12-22/ig-carousel-cost": {
+  "key": "2026-12-22/ig-carousel-cost",
+  "platform": "instagram",
+  "kind": "carousel",
+  "remote_id": "18137789689780453",
+  "posted_at": "2026-12-22T21:01:52.401815+09:00",
+  "theme": "SFC・ダイヤ修行（5日間の全費用公開）",
+  "intent": "保存されるまとめ投稿。参考アカウントの数字フック型",
+  "summary": "ANAダイヤ修行、5日間の費用を全部公開します。\n\n19区間すべてプレミアムクラスで、合計1,183,855円。\n獲得は50,228PP（予約内容ベース）、1PPあたり23.6円でした。\n\n・1〜3日目：同じ4区間を3回（878,995円）\n・4・5日目：残りPPに合わせてルート調整\n・安く積むコツは5枚目\n\nPP単価より「何日で終わるか」「1日を仕事に使えるか」で組んでいます。\n\n📝 1日ずつの",
+  "blog_url": "https://cc-lifeblog.com/ana-diamond-shugyo-2026-day5/",
+  "materials": [],
+  "url": "https://www.instagram.com/p/DhQAXN0mi6l/",
+  "permalink": "https://www.instagram.com/p/DhQAXN0mi6l/",
   "metrics": {},
   "score": 0.0
  }
