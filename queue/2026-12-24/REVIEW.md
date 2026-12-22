@@ -75,3 +75,8 @@
 - ブログ一覧に無いURLなので外しました: https://cc-lifeblog.com/sfc-plus-lite-300man/?utm_source=x&utm_medium=social&utm_campaign=2026w52
 
 出典: https://www.ana.co.jp/ja/jp/amc/super-flyers-card/update2026/ / https://news.yahoo.co.jp/articles/d70f8f911f8804925884629b6ac91b50a0955c18 / https://www.bontatsu-mile.com/entry/ana-sfc-lite-lounge-revised-2026-09 / https://www.watch.impress.co.jp/docs/news/2104424.html
+
+## 12/22 夜の自動レビュー（Claude）
+- x-01 80,000PP→SUITE LOUNGE利用券3枚: ANA公式（premium_upgrade_platinum）で枚数・申込不要・3月頃発送・ダイヤ対象外を確認。写真は入口サインのみで人物なし。採用。
+- x-02 PPとSFC決済判定の締め: 公式記載と一致。採用。
+- x-03 SFC LITEで足りない3つ: ANA公式（update-2026-revised）で国際線は羽田・成田・ホノルル、国内線は混雑時除く、スタアラはシルバーを確認。本人についての記述を「私の修行はANA便だけです」に修正して採用。
