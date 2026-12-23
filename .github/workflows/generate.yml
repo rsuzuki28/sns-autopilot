@@ -30,7 +30,14 @@ jobs:
           python-version: "3.12"
           cache: pip
       - name: 日本語フォントとffmpegを入れる
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk ffmpeg
+        timeout-minutes: 12
+        run: |
+          # apt のミラーが詰まると40分止まるため、各段に時間制限をかけて再試行する
+          for i in 1 2 3; do
+            sudo timeout 180 apt-get install -y -qq --no-install-recommends fonts-noto-cjk ffmpeg && exit 0
+            sudo timeout 180 apt-get update -qq -o Acquire::Retries=3 || true
+          done
+          exit 1
       - run: pip install -r requirements.txt
       - name: 対象日を決める
         id: day
