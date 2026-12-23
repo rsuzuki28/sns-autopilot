@@ -422,13 +422,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 19,
+   "impression_count": 22,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 105.28
+  "score": 90.93
  },
  "2026-12-16/x-sfc2": {
   "key": "2026-12-16/x-sfc2",
@@ -447,13 +447,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 72,
+   "impression_count": 76,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 27.85
+  "score": 26.39
  },
  "2026-12-16/x-routeB": {
   "key": "2026-12-16/x-routeB",
@@ -561,13 +561,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 42,
+   "impression_count": 43,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 47.66
+  "score": 46.55
  },
  "2026-12-18/x-04": {
   "key": "2026-12-18/x-04",
@@ -587,13 +587,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 10,
+   "impression_count": 14,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 200.01
+  "score": 142.87
  },
  "2026-12-18/ig-carousel": {
   "key": "2026-12-18/ig-carousel",
@@ -652,13 +652,13 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 45,
+   "impression_count": 51,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
    "retweet_count": 0
   },
-  "score": 0.04
+  "score": 0.05
  },
  "2026-12-20/x-01": {
   "key": "2026-12-20/x-01",
@@ -677,13 +677,13 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 106,
+   "impression_count": 113,
    "like_count": 1,
    "quote_count": 0,
    "reply_count": 0,
    "retweet_count": 0
   },
-  "score": 9.54
+  "score": 8.96
  },
  "2026-12-20/x-dia50k": {
   "key": "2026-12-20/x-dia50k",
@@ -700,7 +700,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 8,
+   "impression_count": 9,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -723,13 +723,13 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 18,
+   "impression_count": 26,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
    "retweet_count": 0
   },
-  "score": 0.02
+  "score": 0.03
  },
  "2026-12-21/ig-reel-lastflight": {
   "key": "2026-12-21/ig-reel-lastflight",
@@ -766,7 +766,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 6,
+   "impression_count": 9,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -791,13 +791,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 12,
+   "impression_count": 17,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 166.68
+  "score": 117.66
  },
  "2026-12-22/ig-carousel-cost": {
   "key": "2026-12-22/ig-carousel-cost",
@@ -812,6 +812,47 @@
   "materials": [],
   "url": "https://www.instagram.com/p/DhQAXN0mi6l/",
   "permalink": "https://www.instagram.com/p/DhQAXN0mi6l/",
+  "metrics": {},
+  "score": 0.0
+ },
+ "2026-12-23/x-4airports": {
+  "key": "2026-12-23/x-4airports",
+  "platform": "x",
+  "kind": "post",
+  "remote_id": "2135716444969296263",
+  "posted_at": "2026-12-23T21:37:38.302526+09:00",
+  "theme": "SFC・ダイヤ修行（4日目・1日で4空港の実額）",
+  "intent": "リールと連動・ブログ誘導",
+  "summary": "1日で4空港を回った日の実額です。\n\n羽田→石垣→那覇→伊丹→羽田、4区間すべてプレミアムクラス。\n獲得7,819PP、航空券代202,190円。\n\n石垣→那覇・伊丹→羽田のような短い区間はPPが伸びません。\nそのかわり、5万PPの「端数合わせ」に使いやすい。\n\n区間ごとの運賃とPPは↓",
+  "blog_url": "https://cc-lifeblog.com/ana-diamond-shugyo-2026-day4/",
+  "materials": [],
+  "url": "https://x.com/i/web/status/2135716444969296263",
+  "thread_ids": [
+   "2135716458957345080"
+  ],
+  "metrics": {
+   "bookmark_count": 0,
+   "impression_count": 7,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 1,
+   "retweet_count": 0
+  },
+  "score": 285.72
+ },
+ "2026-12-23/ig-reel-4airports": {
+  "key": "2026-12-23/ig-reel-4airports",
+  "platform": "instagram",
+  "kind": "reel",
+  "remote_id": "18101605589140867",
+  "posted_at": "2026-12-23T21:02:47.316632+09:00",
+  "theme": "SFC・ダイヤ修行（1日で4空港・4日目ルート）",
+  "intent": "手動制作リール＋オリジナルBGM（自動生成）",
+  "summary": "ダイヤ修行、1日で4空港。\n羽田→石垣→那覇→伊丹→羽田の4区間を、全部プレミアムクラスで回りました。\n\n・機内食は4回（朝のサンドイッチ→弁当×3）\n・石垣の乗り継ぎ2時間40分で、空港ラーメンとミーバイの寿司\n・伊丹では551を買って帰る\n・この日の獲得は7,819PP\n\n石垣往復＋那覇往復の「鉄板ルート」より約4,600PP少ないルートです。\nそれでもこの日にした理由と、実際の運賃はブログに",
+  "blog_url": "https://cc-lifeblog.com/ana-diamond-shugyo-2026-day4/",
+  "materials": [],
+  "url": "https://www.instagram.com/reel/DhSlNwMwD9W/",
+  "permalink": "https://www.instagram.com/reel/DhSlNwMwD9W/",
   "metrics": {},
   "score": 0.0
  }
