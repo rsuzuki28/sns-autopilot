@@ -1,0 +1,109 @@
+{
+  "id": "ig-reel",
+  "platform": "instagram",
+  "kind": "reel",
+  "scheduled_at": "2026-12-26T19:52:00+09:00",
+  "theme": "ANAダイヤ修行（5日間・19区間の費用全公開リール）",
+  "caption": "ANAダイヤ修行、5日間の費用を全部公開します。\n\n19区間すべてプレミアムクラスで1,183,855円。\n獲得は50,228PP（予約内容ベース）、1PPあたり23.6円。\nPP単価の安さより、日数と疲れにくさを優先した組み方です。\n\nルートと日別の費用は、詳しくはプロフィールのリンクから。\n見返せるように保存、修行の実例を追うならフォローをどうぞ。\n\n※条件・特典は変更される場合があります。最新情報は公式サイトをご確認ください。\n\n#ANAダイヤモンド #ダイヤ修行 #SFC修行 #プレミアムクラス #ANAマイル #機内食",
+  "affiliate_card_id": "",
+  "sources": [
+    "https://cc-lifeblog.com/ana-diamond-shugyo-2026-pp-record/",
+    "https://cc-lifeblog.com/ana-diamond-shugyo-2026-day2/",
+    "https://cc-lifeblog.com/ana-diamond-shugyo-2026-day3/",
+    "https://cc-lifeblog.com/ana-diamond-shugyo-2026-day4/",
+    "https://cc-lifeblog.com/ana-diamond-shugyo-2026-day5/"
+  ],
+  "blog_url": "",
+  "script": {
+    "theme": "ANAダイヤ修行（5日間・19区間の費用全公開リール）",
+    "hook": "修行5日間、総額1,183,855円",
+    "hook_material_id": "1VnYFSxz8lByiA7HtBI11Pl0nAA8ugI1h",
+    "scenes": [
+      {
+        "text": "1〜3日目は同じ4区間×3回",
+        "narration": "最初の3日は、羽田・石垣・那覇を回る同じ4区間。全部プレミアムクラス。",
+        "seconds": 3,
+        "material_id": "1pLPHobBB8kJf-RkSqDOz5juUTi7pwTCq"
+      },
+      {
+        "text": "1日目 12,196PP／281,430円",
+        "narration": "1日目、12,196PPで281,430円。",
+        "seconds": 3,
+        "material_id": "1DVpVltIdjSpD8tHjhbAu-cIXIb_4cxQ_"
+      },
+      {
+        "text": "2日目 12,787PP／310,745円",
+        "narration": "2日目は1区間だけ運賃を変えて、12,787PP。",
+        "seconds": 3,
+        "material_id": "1uVpSNvPUn35Ia2FErE2C2QRXmUwu9vEo"
+      },
+      {
+        "text": "3日目 12,441PP／286,820円",
+        "narration": "3日目は株主優待と往復運賃で費用を抑えました。",
+        "seconds": 3,
+        "material_id": "1a6qwjZxMkj-NlQt8OdkjNg177hFPZ-A4"
+      },
+      {
+        "text": "4日目 7,819PP／202,190円",
+        "narration": "4日目は残りPPに合わせて、石垣・那覇・伊丹と乗り継ぎ。",
+        "seconds": 3,
+        "material_id": "1kczgCzoNxVPVhU0bgZBrdTKwsHwdDouL"
+      },
+      {
+        "text": "5日目 4,985PP／102,670円",
+        "narration": "最終日は伊丹と新千歳の3区間で締め。",
+        "seconds": 3,
+        "material_id": "1pdxNnDVEPWgPbM1K4uWepvk-ChFPvrOL"
+      },
+      {
+        "text": "19区間 50,228PP・1PP23.6円",
+        "narration": "19区間で50,228PP、予約内容ベース。1PPあたり23.6円。",
+        "seconds": 3,
+        "material_id": "1k8g0k1HMdNNsFTuCGlz4Oc9iJ9pKSuR9"
+      },
+      {
+        "text": "ルートと費用はブログで",
+        "narration": "日別のルートと費用はブログにまとめています。",
+        "seconds": 3,
+        "material_id": "1hJ2xtzpxlqe_3mKWoRZrXwA_UAonY2Si"
+      }
+    ],
+    "blog_url": "",
+    "caption": "ANAダイヤ修行、5日間の費用を全部公開します。\n\n19区間すべてプレミアムクラスで1,183,855円。\n獲得は50,228PP（予約内容ベース）、1PPあたり23.6円。\nPP単価の安さより、日数と疲れにくさを優先した組み方です。\n\nルートと日別の費用は、詳しくはプロフィールのリンクから。\n見返せるように保存、修行の実例を追うならフォローをどうぞ。",
+    "hashtags": [
+      "#ANAダイヤモンド",
+      "#ダイヤ修行",
+      "#SFC修行",
+      "#プレミアムクラス",
+      "#ANAマイル",
+      "#機内食"
+    ],
+    "affiliate_card_id": "",
+    "sources": [
+      "https://cc-lifeblog.com/ana-diamond-shugyo-2026-pp-record/",
+      "https://cc-lifeblog.com/ana-diamond-shugyo-2026-day2/",
+      "https://cc-lifeblog.com/ana-diamond-shugyo-2026-day3/",
+      "https://cc-lifeblog.com/ana-diamond-shugyo-2026-day4/",
+      "https://cc-lifeblog.com/ana-diamond-shugyo-2026-day5/"
+    ]
+  },
+  "media": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "materials": [
+    "1VnYFSxz8lByiA7HtBI11Pl0nAA8ugI1h",
+    "1pLPHobBB8kJf-RkSqDOz5juUTi7pwTCq",
+    "1DVpVltIdjSpD8tHjhbAu-cIXIb_4cxQ_",
+    "1uVpSNvPUn35Ia2FErE2C2QRXmUwu9vEo",
+    "1a6qwjZxMkj-NlQt8OdkjNg177hFPZ-A4",
+    "1kczgCzoNxVPVhU0bgZBrdTKwsHwdDouL",
+    "1pdxNnDVEPWgPbM1K4uWepvk-ChFPvrOL",
+    "1k8g0k1HMdNNsFTuCGlz4Oc9iJ9pKSuR9",
+    "1hJ2xtzpxlqe_3mKWoRZrXwA_UAonY2Si"
+  ],
+  "warnings": [
+    "ブログ一覧に無いURLなので外しました: https://cc-lifeblog.com/ana-diamond-shugyo-2026-pp-record/?utm_source=instagram&utm_medium=social&utm_campaign=2026w52",
+    "ファクト集・リサーチで確認できない数字: 1,183,855円, 102,670円, 12,196P, 12,441P, 12,787P, 202,190円, 23.6円, 281,430円, 286,820円, 310,745円, 4,985P, 50,228P, 7,819P"
+  ]
+}
