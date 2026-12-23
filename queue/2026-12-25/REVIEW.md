@@ -90,3 +90,9 @@
 - ファクト集・リサーチで確認できない数字: 12,000P
 
 出典: https://www.ana.co.jp/ja/jp/special-notice/001661.html / https://www.ana.co.jp/ja/jp/mycampaign/marriott-2026-12/ / https://www.ana.co.jp/ja/in/amc/termination-of-upgrade-point/ / https://www.ana.co.jp/ja/jp/amc/premium/overview/status-life/ / https://www.ana.co.jp/ja/jp/amc/super-flyers-card/update2026/ / https://www.bebolog.com/entry/ana-mileage-club-suspension-expiring-miles-2026
+
+## 12/23 夜の自動レビュー（Claude）
+- ig-carousel（期限まとめ）: 会員サービス停止など使わない話題を含み、20:58のリール（ig-reel-sfc300）と同じ夜に重なるため外した。
+- x-01 マリオット20%増量: ANA公式で期間・1〜2口目の12,000P・口数の合算を確認。公式で確認できない「確認画面に増量分が出ない」「3口目6,000P」は表現を弱めた。
+- x-02 アップグレードポイント終了: ANA公式（2510_upgrade-point）で確認。ダイヤの2倍アップグレードは国際線と明記。写真は足元のみで人物の顔なし。
+- x-03 PLUS/LITEの線引き: 281字だったので短縮。本人の保有カードについての未確認の記述を削除。
