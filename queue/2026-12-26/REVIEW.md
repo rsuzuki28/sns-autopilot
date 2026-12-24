@@ -104,3 +104,10 @@
 - ファクト集・リサーチで確認できない数字: 1,183,855円, 102,670円, 12,196P, 12,441P, 12,787P, 202,190円, 23.6円, 281,430円, 286,820円, 310,745円, 4,985P, 50,228P, 7,819P
 
 出典: https://cc-lifeblog.com/ana-diamond-shugyo-2026-pp-record/ / https://cc-lifeblog.com/ana-diamond-shugyo-2026-day2/ / https://cc-lifeblog.com/ana-diamond-shugyo-2026-day3/ / https://cc-lifeblog.com/ana-diamond-shugyo-2026-day4/ / https://cc-lifeblog.com/ana-diamond-shugyo-2026-day5/
+
+## 12/24 夜の自動レビュー（Claude）
+- ig-reel（自動生成・費用全公開）: 自動生成リールは自動投稿しない方針。内容も12/22のカルーセルと重複のため外した。
+- x-01 東京モノレール40マイル: ANA公式（tokyomonorail-2026-12）で期間・40マイル・1日4回上限を確認。採用。
+- x-02 アップグレードポイント期限: 12/25 x-02 と同じテーマのため外した。SFC等の移行措置は報道のみ。
+- x-03 LITE/PLUSの線引き: 12/25 x-03 と重複、かつ「私はPLUS狙い」は本人未確認のため外した。
+- 追加 x-day3（12:12）・x-day2（21:14）: ブログと同じ自社の確定数字（株主優待17.4円/PP、ANAカード優待17.3円/PP）でブログ誘導。リンクはスレッドの返信に。
