@@ -1,0 +1,20 @@
+{
+  "id": "x-03",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-27T21:48:00+09:00",
+  "theme": "SFC PLUSかLITEか、最初に見る1点（はい／いいえで答えられる問い）",
+  "intent": "今週の候補「LITEで足りる人／PLUSが要る人」をはい／いいえの1語で答えられる問いにし、自分の答えを先に置いて他者リプを狙う。ブログリンクはリプ欄。【記録欄】テーマタグ：制度改定／形式：単発・文字のみ／予定時刻21:30・実投稿時刻：＿＿（必ず記入）／素材：なし／1行目の型：B（結論から書きます。＋SFC）／CTA種別：はい／いいえの問いかけ＋リプ欄ブログ誘導／ブログ誘導：あり（https://cc-lifeblog.com/sfc-plus-lite-300man/?utm_source=x&utm_medium=social&utm_campaign=2026w52）／前後15分で「SFC 300万円」検索→数字入りリプ5件：□□□□□",
+  "text": "結論から書きます。SFC PLUSかLITEか、最初に見るのは「ANA以外のスターアライアンス便に乗るか」です。\n\n2028年4月から（ANA公式・11/23確認）\n・年間カード決済300万円以上→PLUS：スターアライアンスゴールド\n・300万円未満→LITE：同シルバー\n\n私はANA便のみなので「いいえ」。あなたは？",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/jp/amc/super-flyers-card/update2026/"
+  ],
+  "blog_url": "",
+  "media": [],
+  "materials": [],
+  "warnings": [
+    "ブログ一覧に無いURLなので外しました: https://cc-lifeblog.com/sfc-plus-lite-300man/?utm_source=x&utm_medium=social&utm_campaign=2026w52"
+  ]
+}

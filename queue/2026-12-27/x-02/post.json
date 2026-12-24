@@ -1,0 +1,20 @@
+{
+  "id": "x-02",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-27T12:47:00+09:00",
+  "theme": "アメックス→JALマイル10%増量（12/31移行完了分まで）とANA派の判断",
+  "intent": "締切4日前の期限付き情報。使うべき人（JALに寄せる人）と見送る人（ANA中心）を分ける。【記録欄】テーマタグ：キャンペーン速報／形式：単発・文字のみ／予定時刻12:30・実投稿時刻：＿＿（必ず記入）／素材：なし／1行目の型：A（キーワード・数字始まり）／CTA種別：なし（判断の提示のみ）／ブログ誘導：なし（URLなし）／前後15分のリプ5件：□□□□□",
+  "text": "アメックス→JALマイルの10%増量は12/31移行完了分まで（要参加登録）。\n\n・MR+登録者：2,500ポイント→1,100マイル\n・初回移行の人の申込は12/17で締切済み\n\nANAは1ポイント→1マイル（ANAコース年5,500円）。\nANAマイル中心の人は見送りでいいと考えています。",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.jal.co.jp/jp/ja/121campaign/2026/amex_winter/",
+    "https://www.americanexpress.com/ja-jp/rewards/membership-rewards/partner/JAL%E3%83%9E%E3%82%A4%E3%83%AC%E3%83%BC%E3%82%B8%E3%83%90%E3%83%B3%E3%82%AF/JAL-RTN",
+    "https://www.americanexpress.com/ja-jp/rewards/membership-rewards/agency/ANA/移行上限なしキャンペーン/ana1-ncap"
+  ],
+  "blog_url": "",
+  "media": [],
+  "materials": [],
+  "warnings": []
+}
