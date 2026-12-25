@@ -51,3 +51,9 @@
 - ブログ一覧に無いURLなので外しました: https://cc-lifeblog.com/sfc-plus-lite-300man/?utm_source=x&utm_medium=social&utm_campaign=2026w52
 
 出典: https://www.ana.co.jp/ja/jp/amc/super-flyers-card/update2026/
+
+## 12/25 夜の自動レビュー（Claude）
+- x-01 機内食（和食）: 写真に人物・映り込みなし。読み取れない銘柄名は一般的な表現に変更して採用。
+- x-02 アメックス→JALマイル: ANAのみの方針（JALは扱わない）のため外した。
+- x-03 PLUS/LITEの最初の1点: 12/25 x-03 と同テーマ（3日以内）、かつ「私はANA便のみ」は本人未確認のため外した。
+- 追加 x-day1（12:47）: 1日目記事のPP計算式でブログ誘導。x-hub（21:48）: まとめページ cc-lifeblog.com/ana/ への誘導（自社の確定数字のみ）。
