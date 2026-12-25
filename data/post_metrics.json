@@ -534,7 +534,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 35,
+   "impression_count": 36,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -652,7 +652,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 51,
+   "impression_count": 52,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -677,13 +677,13 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 118,
+   "impression_count": 127,
    "like_count": 1,
    "quote_count": 0,
    "reply_count": 0,
    "retweet_count": 0
   },
-  "score": 8.59
+  "score": 8.0
  },
  "2026-12-20/x-dia50k": {
   "key": "2026-12-20/x-dia50k",
@@ -700,7 +700,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 9,
+   "impression_count": 10,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -723,7 +723,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 27,
+   "impression_count": 28,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -766,7 +766,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 10,
+   "impression_count": 14,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -791,13 +791,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 21,
+   "impression_count": 23,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 95.26
+  "score": 86.98
  },
  "2026-12-22/ig-carousel-cost": {
   "key": "2026-12-22/ig-carousel-cost",
@@ -832,13 +832,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 14,
+   "impression_count": 15,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 142.87
+  "score": 133.35
  },
  "2026-12-23/ig-reel-4airports": {
   "key": "2026-12-23/ig-reel-4airports",
@@ -873,7 +873,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 11,
+   "impression_count": 15,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -896,13 +896,13 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 35,
+   "impression_count": 50,
    "like_count": 1,
    "quote_count": 0,
    "reply_count": 0,
    "retweet_count": 0
   },
-  "score": 28.61
+  "score": 20.05
  },
  "2026-12-24/x-03": {
   "key": "2026-12-24/x-03",
@@ -919,12 +919,99 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 39,
+   "impression_count": 77,
    "like_count": 1,
    "quote_count": 0,
    "reply_count": 0,
    "retweet_count": 0
   },
-  "score": 25.68
+  "score": 13.06
+ },
+ "2026-12-25/x-01": {
+  "key": "2026-12-25/x-01",
+  "platform": "x",
+  "kind": "post",
+  "remote_id": "2136227288857653758",
+  "posted_at": "2026-12-25T07:27:29.641448+09:00",
+  "theme": "空港ラウンジ・ポイ活・交換ルート（ANAマイル→マリオット20%増量の口数の注意）",
+  "intent": "朝の軽め投稿。既出の「20%増量中」の紹介ではなく、口数の数え方と確認画面の落とし穴に絞る。【記録】テーマタグ：キャンペーン速報／形式：単発／予定07:40・実投稿__:__（必ず記入）／素材：なし／1行目の型：A（キーワード始まり）／CTA：なし（注意喚起のみ）／ブログ誘導：なし／投稿前後15分のリプ5件（自分の数字入り）：□□□□□",
+  "summary": "ANAマイル→マリオットの20%増量、申し込む前に1つ確認を。\n\n交換率は4月〜翌3月の累計口数（1口＝1万マイル）で変わり、マリオット以外の提携ポイントへの交換も合算されます。\n・年度内1〜2口目：1万マイル→12,000P\n・3口目以降は交換率が下がる\n\n申込は2027/1/31 23:59まで（ANA公式）。",
+  "blog_url": "",
+  "materials": [],
+  "url": "https://x.com/i/web/status/2136227288857653758",
+  "thread_ids": [],
+  "metrics": {
+   "bookmark_count": 0,
+   "impression_count": 6,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0
+  },
+  "score": 0.01
+ },
+ "2026-12-25/x-02": {
+  "key": "2026-12-25/x-02",
+  "platform": "x",
+  "kind": "post",
+  "remote_id": "2136299848815271969",
+  "posted_at": "2026-12-25T12:15:49.402636+09:00",
+  "theme": "最新の改悪・制度改定（ダイヤ限定アップグレードの終了リマインド）",
+  "intent": "昼のSFC以外の単発。期限（3/31）の3か月前に、忙しい人が出張に組み込めるよう先出し。残高は書かない。【記録】テーマタグ：制度改定／形式：単発（写真1枚）／予定12:30・実投稿__:__（必ず記入）／素材：あり（プレミアムクラスの足元写真）／1行目の型：A（キーワード始まり）／CTA：なし／ブログ誘導：なし／投稿前後15分のリプ5件：□□□□□",
+  "summary": "アップグレードポイントは、2026年度分の提供で終わります（ANA公式）。\n\nダイヤモンド会員だけの「2倍のポイントで、対象外の予約クラスも国際線アップグレード」は2027/3/31まで。\n\n年度末の出張で使い切る計画を今のうちに。\n国内線は2026/5/19搭乗分から、マイルでもアップグレードできます。",
+  "blog_url": "",
+  "materials": [
+   "1G-x0BXD48FrBsIE7q8OiPCFnAtPD7EW8"
+  ],
+  "url": "https://x.com/i/web/status/2136299848815271969",
+  "thread_ids": [],
+  "metrics": {
+   "bookmark_count": 0,
+   "impression_count": 8,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0
+  },
+  "score": 0.01
+ },
+ "2026-12-25/x-03": {
+  "key": "2026-12-25/x-03",
+  "platform": "x",
+  "kind": "post",
+  "remote_id": "2136439883321282897",
+  "posted_at": "2026-12-25T21:32:16.115535+09:00",
+  "theme": "ANAマイル・SFC（PLUSが要る人／LITEで足りる人の線引き）",
+  "intent": "夜のSFC系・保存されやすい線引き。今週の候補「LITEで足りる人／PLUSが要る人」。問いは「はい／いいえ」で答えられる形にし、自分の答えを先に置く。ブログリンクは本文に入れずリプ欄へ。【記録】テーマタグ：制度改定／形式：単発／予定21:30・実投稿__:__（必ず記入）／素材：なし／1行目の型：B（結論から書きます。）／CTA：はい・いいえの問いかけ＋リプ欄にブログ／ブログ誘導：あり https://cc-lifeblog.com/sfc-plus-lite-300man/?utm_source=x&utm_medium=social&utm_campaign=2026w52 ／「SFC 300万円」検索→他アカウントへのリプ5件（投稿前後15分）：□□□□□",
+  "summary": "結論から書きます。SFCのPLUSかLITEかは「海外で乗るか」で決まります。\n\nPLUS（年300万円以上）が要る人\n・海外でスターアライアンス便に乗る\n\nLITE（300万円未満）で足りる人\n・ANA国内線が中心\n・ホテル系カードにも決済を回したい\n\nあなたは年300万円、ANAカードに寄せますか？",
+  "blog_url": "",
+  "materials": [],
+  "url": "https://x.com/i/web/status/2136439883321282897",
+  "thread_ids": [],
+  "metrics": {
+   "bookmark_count": 0,
+   "impression_count": 19,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0
+  },
+  "score": 0.02
+ },
+ "2026-12-25/ig-reel-sfc300": {
+  "key": "2026-12-25/ig-reel-sfc300",
+  "platform": "instagram",
+  "kind": "reel",
+  "remote_id": "18131206256314297",
+  "posted_at": "2026-12-25T21:02:08.303657+09:00",
+  "theme": "SFC新制度（経営者の300万円決済）",
+  "intent": "手動制作リール＋オリジナルBGM（自動生成）",
+  "summary": "経営者のSFC、300万円決済の落とし穴。\n12/16から判定が始まっています（〜2027/12/15）。\n\n・ANAカード・ANA Payで年300万円以上 → SFC PLUS\n・300万円未満 → SFC LITE（スタアラはシルバーに）\n・ANAカード〈法人用〉の決済は数えられない\n・家族カードの利用は本会員に合算される\n\n経費を法人カードで払っている人ほど、個人カードの決済額が足りなくな",
+  "blog_url": "https://cc-lifeblog.com/sfc-plus-lite-300man/",
+  "materials": [],
+  "url": "https://www.instagram.com/reel/DhXutwCBS85/",
+  "permalink": "https://www.instagram.com/reel/DhXutwCBS85/",
+  "metrics": {},
+  "score": 0.0
  }
 }
