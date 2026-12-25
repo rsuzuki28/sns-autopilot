@@ -1,0 +1,19 @@
+{
+  "id": "x-02",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-28T12:31:00+09:00",
+  "theme": "アメックス・プラチナ系の年末年始タスク（ALL Accorゴールド申込＋レストラン・カフェ特典の使い切り）",
+  "intent": "先週から持ち越したアメックス特典終了の使い切りリマインドを、12/17のALL Accor追加とまとめて『休み中に済ませる作業』として出す。【記録欄】テーマタグ：ラウンジ・特典／形式：単発／予定時刻 12:30・実投稿時刻 ____（必ず記入）／素材：なし／1行目の型：対象外（非SFC）／CTA種別：なし／ブログ誘導：なし（URLなし）",
+  "text": "アメックスのプラチナ系を持つ人が、年末年始にやること2つ。\n\n・ALL Accorゴールド：12/17に追加（公式）。自動では付かず、申し込みが必要\n・レストラン・カフェ特典：2027/1/31で終了。使うなら1月中に\n\n私は非保有。条件は公式で確認を。",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.americanexpress.com/jp/customer-service/latest-update.html",
+    "https://xn--u9jugla0b3c4ai9yif2582a27xa.jp/news/amex-platinum-all-accor-gold-status-start.html"
+  ],
+  "blog_url": "",
+  "media": [],
+  "materials": [],
+  "warnings": []
+}
