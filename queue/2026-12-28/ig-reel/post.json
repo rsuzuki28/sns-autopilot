@@ -1,0 +1,96 @@
+{
+  "id": "ig-reel",
+  "platform": "instagram",
+  "kind": "reel",
+  "scheduled_at": "2026-12-28T19:57:00+09:00",
+  "theme": "ANAダイヤ修行 5日間・19便の費用全公開（情報カード型）",
+  "caption": "ANAダイヤ修行、5日間の費用を全部出します。\n全19区間プレミアムクラスで合計1,183,855円、獲得50,228PP（予約内容ベース）。\n\n1日目 281,430円／12,196PP\n2日目 310,745円／12,787PP\n3日目 286,820円／12,441PP\n4日目 202,190円／7,819PP\n5日目 102,670円／4,985PP\n\nPP単価の安さより、5日で終わらせることを優先しました。\nルートと費用はブログに。詳しくはプロフィールのリンクから。\n保存して修行計画の見返し用に。フォローで続きもどうぞ。\n\n※条件・特典は変更される場合があります。最新情報は公式サイトをご確認ください。\n\n#ANAダイヤモンド #ダイヤ修行 #SFC修行 #ANAプレミアムクラス #マイル修行",
+  "affiliate_card_id": "",
+  "sources": [],
+  "blog_url": "",
+  "script": {
+    "theme": "ANAダイヤ修行 5日間・19便の費用全公開（情報カード型）",
+    "hook": "ダイヤ修行5日間、総額いくら？",
+    "hook_material_id": "1VnYFSxz8lByiA7HtBI11Pl0nAA8ugI1h",
+    "scenes": [
+      {
+        "text": "1日目 281,430円",
+        "narration": "1日目。羽田・石垣・那覇の鉄板ルート4区間で、12,196PP。",
+        "seconds": 3.5,
+        "material_id": "1fI_jR06rC5kysg1eH6jOC9x_SM6nlJ6C"
+      },
+      {
+        "text": "2日目 310,745円",
+        "narration": "2日目も同じ4区間。1区間だけ運賃を変えて12,787PP。",
+        "seconds": 3.5,
+        "material_id": "1lHlGUAZFxj--e0GvMluNgYeqdkpjwk6A"
+      },
+      {
+        "text": "3日目 286,820円",
+        "narration": "3日目は株主優待と往復運賃で、12,441PP。",
+        "seconds": 3,
+        "material_id": "1U03pOytl0gfeXDsXtvGAaDRKl2SaI8CD"
+      },
+      {
+        "text": "4日目 202,190円",
+        "narration": "4日目は残りPPに合わせて、石垣から那覇、伊丹へ。7,819PP。",
+        "seconds": 3.5,
+        "material_id": "1RxvqIq_2muAtKnNzeZjppD9n0RShTO88"
+      },
+      {
+        "text": "5日目 102,670円",
+        "narration": "最終日は伊丹と新千歳を回って、4,985PP。",
+        "seconds": 3,
+        "material_id": "1pdxNnDVEPWgPbM1K4uWepvk-ChFPvrOL"
+      },
+      {
+        "text": "合計 1,183,855円",
+        "narration": "全19区間プレミアムクラスで、合計1,183,855円。",
+        "seconds": 3,
+        "material_id": "1Wz-TPPDhAm0ZHvvb5VAXjkRRawgzQtVx"
+      },
+      {
+        "text": "50,228PP／全19便プレミアム",
+        "narration": "獲得は50,228PP。1PPあたり約23.6円です。",
+        "seconds": 3,
+        "material_id": "1ScnB3CQt8L9EnsNNvyip27i5qqRg9yRd"
+      },
+      {
+        "text": "ルートと費用はブログで",
+        "narration": "ルートと費用の内訳は、ブログにまとめています。",
+        "seconds": 3,
+        "material_id": "1Es0kdcgWWxA_8tSL-6_ahg8LcGfI97q8"
+      }
+    ],
+    "blog_url": "",
+    "caption": "ANAダイヤ修行、5日間の費用を全部出します。\n全19区間プレミアムクラスで合計1,183,855円、獲得50,228PP（予約内容ベース）。\n\n1日目 281,430円／12,196PP\n2日目 310,745円／12,787PP\n3日目 286,820円／12,441PP\n4日目 202,190円／7,819PP\n5日目 102,670円／4,985PP\n\nPP単価の安さより、5日で終わらせることを優先しました。\nルートと費用はブログに。詳しくはプロフィールのリンクから。\n保存して修行計画の見返し用に。フォローで続きもどうぞ。",
+    "hashtags": [
+      "#ANAダイヤモンド",
+      "#ダイヤ修行",
+      "#SFC修行",
+      "#ANAプレミアムクラス",
+      "#マイル修行"
+    ],
+    "affiliate_card_id": "",
+    "sources": []
+  },
+  "media": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "materials": [
+    "1VnYFSxz8lByiA7HtBI11Pl0nAA8ugI1h",
+    "1fI_jR06rC5kysg1eH6jOC9x_SM6nlJ6C",
+    "1lHlGUAZFxj--e0GvMluNgYeqdkpjwk6A",
+    "1U03pOytl0gfeXDsXtvGAaDRKl2SaI8CD",
+    "1RxvqIq_2muAtKnNzeZjppD9n0RShTO88",
+    "1pdxNnDVEPWgPbM1K4uWepvk-ChFPvrOL",
+    "1Wz-TPPDhAm0ZHvvb5VAXjkRRawgzQtVx",
+    "1ScnB3CQt8L9EnsNNvyip27i5qqRg9yRd",
+    "1Es0kdcgWWxA_8tSL-6_ahg8LcGfI97q8"
+  ],
+  "warnings": [
+    "ブログ一覧に無いURLなので外しました: https://cc-lifeblog.com/ana-diamond-shugyo-2026-pp-record/?utm_source=instagram&utm_medium=social&utm_campaign=2026w53",
+    "ファクト集・リサーチで確認できない数字: 1,183,855円, 102,670円, 12,196P, 12,441P, 12,787P, 202,190円, 23.6円, 281,430円, 286,820円, 310,745円, 4,985P, 50,228P, 7,819P"
+  ]
+}
