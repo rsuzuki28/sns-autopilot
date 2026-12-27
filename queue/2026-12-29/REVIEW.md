@@ -72,3 +72,9 @@
 - ブログ一覧に無いURLなので外しました: https://cc-lifeblog.com/sfc-plus-lite-300man/?utm_source=x&utm_medium=social&utm_campaign=2026w52
 
 出典: https://www.ana.co.jp/ja/jp/amc/super-flyers-card/update2026/
+
+## 12/27 夜の自動レビュー（Claude）
+- x-01 ラウンジのフード: 写真に人物・映り込みなし。札から読んだ商品名は一般名に、「私は軽め派」（本人未確認）は問いかけに変更して採用。
+- x-02 マイル失効と偽メール: 280字超、出典が公式でない。外した。
+- x-03 SFCは2段階: PLUS/LITEは12/29まで使わない、「私は2024年に①から」は本人未確認。外した。
+- 追加 x-day5（12:13）: 5日目記事の誘導（12/22から1週間）。x-hours（21:19）: 1日ごとの拘束時間（ブログの確定値、リンクなし）。
