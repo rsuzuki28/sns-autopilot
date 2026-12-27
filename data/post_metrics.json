@@ -677,13 +677,13 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 129,
+   "impression_count": 130,
    "like_count": 1,
    "quote_count": 0,
    "reply_count": 0,
    "retweet_count": 0
   },
-  "score": 7.88
+  "score": 7.82
  },
  "2026-12-20/x-dia50k": {
   "key": "2026-12-20/x-dia50k",
@@ -700,7 +700,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 10,
+   "impression_count": 11,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -723,7 +723,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 28,
+   "impression_count": 31,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -766,7 +766,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 16,
+   "impression_count": 17,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -791,13 +791,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 25,
+   "impression_count": 27,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 80.03
+  "score": 74.1
  },
  "2026-12-22/ig-carousel-cost": {
   "key": "2026-12-22/ig-carousel-cost",
@@ -832,13 +832,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 15,
+   "impression_count": 17,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 133.35
+  "score": 117.66
  },
  "2026-12-23/ig-reel-4airports": {
   "key": "2026-12-23/ig-reel-4airports",
@@ -873,7 +873,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 17,
+   "impression_count": 19,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -896,13 +896,13 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 60,
+   "impression_count": 71,
    "like_count": 1,
    "quote_count": 0,
    "reply_count": 0,
    "retweet_count": 0
   },
-  "score": 16.73
+  "score": 14.16
  },
  "2026-12-24/x-03": {
   "key": "2026-12-24/x-03",
@@ -919,13 +919,13 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 90,
+   "impression_count": 106,
    "like_count": 1,
    "quote_count": 0,
    "reply_count": 0,
    "retweet_count": 0
   },
-  "score": 11.2
+  "score": 9.54
  },
  "2026-12-25/x-01": {
   "key": "2026-12-25/x-01",
@@ -942,7 +942,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 10,
+   "impression_count": 12,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -967,13 +967,13 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 14,
+   "impression_count": 18,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
    "retweet_count": 0
   },
-  "score": 0.01
+  "score": 0.02
  },
  "2026-12-25/x-03": {
   "key": "2026-12-25/x-03",
@@ -990,13 +990,13 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 47,
+   "impression_count": 67,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
    "retweet_count": 0
   },
-  "score": 0.05
+  "score": 0.07
  },
  "2026-12-25/ig-reel-sfc300": {
   "key": "2026-12-25/ig-reel-sfc300",
@@ -1029,7 +1029,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 17,
+   "impression_count": 20,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -1054,13 +1054,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 1,
+   "impression_count": 3,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 2000.0
+  "score": 666.67
  },
  "2026-12-26/x-day2": {
   "key": "2026-12-26/x-day2",
@@ -1079,12 +1079,87 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 11,
+   "impression_count": 17,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 181.83
+  "score": 117.66
+ },
+ "2026-12-27/x-01": {
+  "key": "2026-12-27/x-01",
+  "platform": "x",
+  "kind": "post",
+  "remote_id": "2136957786932273590",
+  "posted_at": "2026-12-27T07:50:14.090234+09:00",
+  "theme": "ダイヤ修行中のANAプレミアムクラス和食（朝の軽め・写真付き）",
+  "intent": "朝は写真で軽く見せ、「時間を優先する修行」の快適さを実体験で伝える。【記録欄】テーマタグ：マイル旅行実例／形式：単発・写真1枚／予定時刻07:40・実投稿時刻：＿＿（必ず記入）／素材：あり（1iSps3BU336oZbil0QsjvcGZEgx1TH8OW）／1行目の型：A（キーワード始まり）／CTA種別：なし／ブログ誘導：なし（URLなし）／前後15分のリプ5件：□□□□□",
+  "summary": "ANAプレミアムクラスの和食。\nダイヤ修行中の1食です。\n\n・松花堂風の前菜\n・炊き込みご飯\n・煮物と味噌汁\n・食後に小さなお菓子付き\n\n1日に何区間も乗る日でも、食事のために空港の店で並ばずに済みます。",
+  "blog_url": "",
+  "materials": [
+   "1iSps3BU336oZbil0QsjvcGZEgx1TH8OW"
+  ],
+  "url": "https://x.com/i/web/status/2136957786932273590",
+  "thread_ids": [],
+  "metrics": {
+   "bookmark_count": 0,
+   "impression_count": 15,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0
+  },
+  "score": 0.01
+ },
+ "2026-12-27/x-day1": {
+  "key": "2026-12-27/x-day1",
+  "platform": "x",
+  "kind": "post",
+  "remote_id": "2137033266620465444",
+  "posted_at": "2026-12-27T12:50:12.970627+09:00",
+  "theme": "SFC・ダイヤ修行（自社の実額・ブログ誘導）",
+  "intent": "ブログ誘導",
+  "summary": "PPは「計算式」を知ると修行の組み方が変わります。\n\n区間基本マイル×積算率×2（国内線）＋搭乗ポイント400\n\n修行1日目は羽田⇔石垣・羽田⇔那覇の4区間を全部プレミアムクラスで12,196PP。\n長い区間ほど1区間あたりのPPが伸びます。\n\n区間ごとの計算は↓",
+  "blog_url": "https://cc-lifeblog.com/ana-diamond-shugyo-2026-pp-record/",
+  "materials": [],
+  "url": "https://x.com/i/web/status/2137033266620465444",
+  "thread_ids": [
+   "2137033280277057765"
+  ],
+  "metrics": {
+   "bookmark_count": 0,
+   "impression_count": 6,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 1,
+   "retweet_count": 0
+  },
+  "score": 333.34
+ },
+ "2026-12-27/x-hub": {
+  "key": "2026-12-27/x-hub",
+  "platform": "x",
+  "kind": "post",
+  "remote_id": "2137169415556956180",
+  "posted_at": "2026-12-27T21:51:13.479654+09:00",
+  "theme": "SFC・ダイヤ修行（自社の実額・ブログ誘導）",
+  "intent": "ブログ誘導",
+  "summary": "ANAダイヤ修行の記録を1ページにまとめました。\n\n・5日間・19区間、全部プレミアムクラス\n・合計1,183,855円、50,228PP（予約内容ベース）\n・1日ずつのルート・運賃・PP\n・SFC PLUS/LITEの新制度\n\n年末年始に来年の修行計画を立てる人の参考に↓",
+  "blog_url": "https://cc-lifeblog.com/ana/",
+  "materials": [],
+  "url": "https://x.com/i/web/status/2137169415556956180",
+  "thread_ids": [
+   "2137169429532483740"
+  ],
+  "metrics": {
+   "bookmark_count": 0,
+   "impression_count": 25,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 1,
+   "retweet_count": 0
+  },
+  "score": 80.03
  }
 }
