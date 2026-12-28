@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:04:41.128941+09:00",
+  "updated_at": "2026-12-29T08:56:54.021519+09:00",
   "posts": [
     {
       "key": "2026-12-15/x-sfc",
@@ -332,7 +332,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 18,
+        "impression_count": 19,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -357,13 +357,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 28,
+        "impression_count": 31,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 71.46
+      "score": 64.55
     },
     {
       "key": "2026-12-23/x-4airports",
@@ -382,13 +382,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 17,
+        "impression_count": 18,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 117.66
+      "score": 111.13
     },
     {
       "key": "2026-12-24/x-01",
@@ -407,7 +407,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 19,
+        "impression_count": 20,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -430,13 +430,13 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 72,
+        "impression_count": 74,
         "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "score": 13.96
+      "score": 13.59
     },
     {
       "key": "2026-12-24/x-03",
@@ -453,13 +453,13 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 110,
+        "impression_count": 113,
         "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "score": 9.2
+      "score": 8.96
     },
     {
       "key": "2026-12-25/x-01",
@@ -476,7 +476,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 12,
+        "impression_count": 13,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -501,7 +501,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 20,
+        "impression_count": 21,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -524,13 +524,13 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 72,
+        "impression_count": 77,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "score": 0.07
+      "score": 0.08
     },
     {
       "key": "2026-12-26/x-01",
@@ -547,7 +547,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 20,
+        "impression_count": 21,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -572,13 +572,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 3,
+        "impression_count": 5,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 666.67
+      "score": 400.0
     },
     {
       "key": "2026-12-26/x-day2",
@@ -597,13 +597,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 17,
+        "impression_count": 19,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 117.66
+      "score": 105.28
     },
     {
       "key": "2026-12-27/x-01",
@@ -622,7 +622,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 16,
+        "impression_count": 18,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -647,13 +647,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 7,
+        "impression_count": 11,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 285.72
+      "score": 181.83
     },
     {
       "key": "2026-12-27/x-hub",
@@ -672,13 +672,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 36,
+        "impression_count": 54,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 55.59
+      "score": 37.09
     },
     {
       "key": "2026-12-28/x-ppunit",
@@ -695,7 +695,55 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 0,
+        "impression_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "score": 0.0
+    },
+    {
+      "key": "2026-12-28/x-perseg",
+      "platform": "x",
+      "kind": "post",
+      "remote_id": "2137523965874909401",
+      "posted_at": "2026-12-28T21:20:01.528448+09:00",
+      "theme": "SFC・ダイヤ修行（自社の実額）",
+      "intent": "保存・リプ誘発",
+      "summary": "ダイヤ修行を「1区間あたり」で割ってみました。\n\n5日間・19区間、全部プレミアムクラス\n・1区間あたり 約2,644PP\n・1区間あたり 約62,308円\n（予約内容ベース）\n\n区間数を減らして1区間を長くすると、移動の疲れも減ります。\n年末年始に来年のルートを考える人の参考に。",
+      "blog_url": "",
+      "materials": [],
+      "url": "https://x.com/i/web/status/2137523965874909401",
+      "thread_ids": [],
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "score": 0.0
+    },
+    {
+      "key": "2026-12-29/x-01",
+      "platform": "x",
+      "kind": "post",
+      "remote_id": "2137677215819088126",
+      "posted_at": "2026-12-29T07:28:59.345375+09:00",
+      "theme": "空港ラウンジ（羽田のANAラウンジ、朝のフード）",
+      "intent": "【記録欄】テーマタグ：ラウンジ・特典／形式：単発・写真1枚／予定時刻：07:40／実投稿時刻：＿＿＿＿（必ず記入）／素材：あり（1t23hKEeuI0gsKdrdm5JCKdddMYv7mCYb）／1行目の型：対象外（非SFC・場所始まり）／CTA種別：はい・いいえの問いかけ（自分の答えを先に書く）／ブログ誘導：なし／48時間後のインプ：＿＿ 他者リプ：＿＿ いいね：＿＿。狙い：朝は軽めに、プレミアムクラス×ラウンジの快適さを写真1枚で見せる（SFC以外の単発枠①）",
+      "summary": "羽田のANAラウンジ、某日の朝のフードコーナーです。\n\n・おにぎり\n・いなり風の一品\n・パン数種類\n\n修行は全区間プレミアムクラスで、機内でも食事が出ます。\nラウンジでは軽めにして、機内食を待つのも一つの手です。\n\nラウンジでは食べる派ですか？軽め派ですか？",
+      "blog_url": "",
+      "materials": [
+        "1t23hKEeuI0gsKdrdm5JCKdddMYv7mCYb"
+      ],
+      "url": "https://x.com/i/web/status/2137677215819088126",
+      "thread_ids": [],
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
