@@ -1,0 +1,18 @@
+{
+  "id": "x-01",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-30T07:51:00+09:00",
+  "theme": "キャンペーン（ANA公式・百貨店ANAカード決済の抽選）",
+  "intent": "キャンペーン速報",
+  "text": "年末年始に百貨店で買い物をするなら、ANA公式の抽選キャンペーンを。\n\n・参加登録のうえ、対象百貨店でANAカード決済\n・合計1万円以上、1万円ごとに1口\n・抽選で1,000名に500〜5,000マイル\n・2027/1/15決済分まで\n\n大丸・松坂屋など対象店は公式で確認を。",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/jp/mycampaign/hyakkaten-2026-11/"
+  ],
+  "blog_url": "",
+  "media": [],
+  "materials": [],
+  "warnings": []
+}
