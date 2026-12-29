@@ -1,0 +1,21 @@
+{
+  "id": "x-02",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2027-01-01T12:46:00+09:00",
+  "theme": "制度改定（ANA×IHG新提携・ステイタスマッチの泊数）",
+  "intent": "今週の速報枠（週1本）。1月開始の制度を開始月の初日に出す。1行目に「SFC」を入れ、SFC保有者に関係する形にする。記録欄：テーマタグ=制度改定／形式=単発・文字のみ／予定時刻12:30・実投稿時刻=____／素材=なし／1行目の型=A（キーワード始まり）／CTA=なし／ブログ誘導=なし／他アカウントへのリプ実施件数=____",
+  "text": "SFCだけだと、ANA×IHGのステイタスマッチは一般会員と同じ5泊扱いとされています。\n\n1月から順次始まる新提携で、IHG上級会員の判定に数える泊数（IHG公式）\n・ダイヤモンド：38泊\n・プラチナ：20泊\n・ブロンズ：10泊\n・ステイタスなし：5泊\n\n登録開始日は未発表です。",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ihg.com/content/jp/ja/japan/ihg-ana",
+    "https://www.traicy.com/posts/20261106386985/",
+    "https://tabi-mile.com/ana-ihg-status-match-2027/",
+    "https://kumanekotravel.com/entry/ana-ihg-status-match"
+  ],
+  "blog_url": "",
+  "media": [],
+  "materials": [],
+  "warnings": []
+}

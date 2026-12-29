@@ -1,0 +1,23 @@
+{
+  "id": "x-01",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2027-01-01T07:52:00+09:00",
+  "theme": "ラウンジ・特典（ANA今週のトクたびマイル再開／元日の軽め投稿）",
+  "intent": "朝の軽め枠。元日の挨拶＋公式日付だけの実用情報1つ。記録欄：テーマタグ=ラウンジ・特典／形式=単発・写真付き（機窓の雲海）／予定時刻07:40・実投稿時刻=____／素材=あり／1行目の型=挨拶（A/B対象外）／CTA=なし／ブログ誘導=なし／他アカウントへのリプ実施件数=____",
+  "text": "あけましておめでとうございます。\n2027年最初は、マイル情報を1つだけ。\n\n止まっていた「今週のトクたびマイル」が再開します（ANA公式）。\n・路線の告知：1/5 正午ごろ\n・予約：1/6〜1/12\n・搭乗：1/13〜1/19\n\n正月明けの国内線を、少ないマイルで探す枠です。",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/jp/guide/amc/award/domestic/toku-tabi/",
+    "https://www.traicy.com/posts/20261222398117/"
+  ],
+  "blog_url": "",
+  "media": [
+    "photo.jpg"
+  ],
+  "materials": [
+    "1hJ2xtzpxlqe_3mKWoRZrXwA_UAonY2Si"
+  ],
+  "warnings": []
+}
