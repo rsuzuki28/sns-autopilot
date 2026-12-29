@@ -1,0 +1,16 @@
+{
+  "id": "x-rate",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2026-12-31T21:29:00+09:00",
+  "theme": "SFC・ダイヤ修行（自社の実額）",
+  "intent": "保存",
+  "text": "プレミアムクラスの「積算率」は、運賃で変わります。修行5日間で使った運賃です（搭乗時点）。\n\n・シンプル 120％\n・スタンダード 130％\n・株主優待割引 130％\n・ANAカード優待割引 150％\n\n同じ区間でも運賃でPPが変わります。来年の修行の参考に。最新の条件はANA公式で確認を。",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [],
+  "blog_url": "",
+  "media": [],
+  "materials": [],
+  "warnings": []
+}

@@ -87,3 +87,10 @@
 - ブログ一覧に無いURLなので外しました: https://cc-lifeblog.com/sfc-plus-lite-300man/?utm_source=x&utm_medium=social&utm_campaign=2027w01
 
 出典: https://www.ana.co.jp/ja/jp/amc/super-flyers-card/update2026/ / https://www.ana.co.jp/ja/tr/amc/super-flyers-card/update2026/ / https://www.traicy.com/posts/20260929383388/ / https://www.bontatsu-mile.com/entry/ana-sfc-lite-lounge-revised-2026-09
+
+## 12/29 夜の自動レビュー（Claude）
+- x-01 焼き菓子: 写真上端に画面の一部が写っていたため上を切り取り。パッケージから読んだ商品名は書かない方針のため一般名に変更して採用。
+- x-02 マリオットアメックス入会特典: アメックス公式で数字を裏取りできず。外した。
+- x-03 SFC固定用スレッド: PLUS/LITEは1/2まで使わない、スレッドの一部が報道・ブログ出典、「リンクはこの下」にリンクがない。外した。
+- 追加 x-rate（21:29）: 修行で使った運賃ごとの積算率（ブログ記事の確定値、リンクなし）。
+- 生成ジョブ（12/28夜）が失敗していたため12/29夜に再実行して作成。
