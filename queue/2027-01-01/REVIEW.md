@@ -139,3 +139,9 @@
 > #ANA #SFC #ANAダイヤモンド #IHG #ステイタスマッチ #ANAマイル #SFC修行 #ダイヤ修行 #ホテル好き #出張
 
 出典: https://www.ihg.com/content/jp/ja/japan/ihg-ana / https://www.traicy.com/posts/20261106386985/ / https://tabi-mile.com/ana-ihg-status-match-2027/ / https://kumanekotravel.com/entry/ana-ihg-status-match
+
+## 12/30 夜の自動レビュー（Claude）
+- ig-carousel IHG: 「私は今ダイヤモンド」は本人未確認（12/17の結果未確認）、SFC特典終了の期限が解説サイト出典、スライドは自動生成。外した。
+- x-01: 「トクたびマイル再開（1/5告知）」はANA公式ページで確認できず報道のみ。新年のあいさつ（雲の写真）に差し替え。
+- x-02 ANA×IHG: ANA公式ページ（ana.co.jp/ja/jp/promotion/amc/ihg/）で泊数と「2027年1月から順次開始」を確認。SFCの扱いは公式に明記がないため削除して採用。
+- x-03 SFC固定スレッド: PLUS/LITEは1/2から、「私も経費用の2枚目」は本人未確認。外した。
