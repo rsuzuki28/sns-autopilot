@@ -1,0 +1,96 @@
+{
+  "id": "ig-reel",
+  "platform": "instagram",
+  "kind": "reel",
+  "scheduled_at": "2027-01-02T19:49:00+09:00",
+  "theme": "ANAマイル・SFC・ダイヤ修行｜全区間プレミアムクラスの修行、空港で並ぶ時間を減らす動線（リール型①数字・体験系／テーマタグ：ラウンジ・特典）",
+  "caption": "全区間プレミアムクラスで修行すると、空港で並ぶ時間がかなり減ります。\n\n・プレミアムチェックインはプレミアムクラスでも対象\n・ダイヤモンドは専用チェックイン→専用検査場→ラウンジ\n・食事は機内で。羽田→石垣→羽田→那覇→羽田の4区間で4回\n\nルートと費用はブログにまとめています。詳しくはプロフィールのリンクから。\nあとで見返せるように保存、修行の実録はフォローしてチェックしてください。\n\n※条件・特典は変更される場合があります。最新情報は公式サイトをご確認ください。\n\n#SFC修行 #ANAダイヤモンド #プレミアムクラス #ANAラウンジ #マイル修行 #陸マイラー",
+  "affiliate_card_id": "",
+  "sources": [],
+  "blog_url": "",
+  "script": {
+    "theme": "ANAマイル・SFC・ダイヤ修行｜全区間プレミアムクラスの修行、空港で並ぶ時間を減らす動線（リール型①数字・体験系／テーマタグ：ラウンジ・特典）",
+    "hook": "修行の1日、並ぶのは最小限",
+    "hook_material_id": "1VnYFSxz8lByiA7HtBI11Pl0nAA8ugI1h",
+    "scenes": [
+      {
+        "text": "プレミアムクラスは専用カウンター",
+        "narration": "プレミアムクラスなら、専用カウンターで手続き。",
+        "seconds": 3,
+        "material_id": "1JlG7zqceYRZhgA0_j9nGsv_nH36KTgz-"
+      },
+      {
+        "text": "ダイヤは専用チェックイン",
+        "narration": "ダイヤモンドは羽田で専用チェックイン。",
+        "seconds": 3,
+        "material_id": "1yFXcNwgl9pSmiLjXNMfhPaV1cnB4jkyg"
+      },
+      {
+        "text": "専用検査場からラウンジへ",
+        "narration": "専用の保安検査場から、ラウンジへ直行。",
+        "seconds": 3,
+        "material_id": "1_MkRdF_6k3wRpWMUP_Qaotm54-obYwLo"
+      },
+      {
+        "text": "出発までラウンジで待機",
+        "narration": "出発までは、ラウンジで過ごします。",
+        "seconds": 3,
+        "material_id": "1Es0kdcgWWxA_8tSL-6_ahg8LcGfI97q8"
+      },
+      {
+        "text": "搭乗は優先グループ",
+        "narration": "搭乗は優先グループで、並ぶのは少しだけ。",
+        "seconds": 3,
+        "material_id": "1qOxJFYvWGerA5ZdtJXQ9TJiJPncpktrc"
+      },
+      {
+        "text": "座席にゆとり→疲れにくい",
+        "narration": "座席に余裕があるので、4区間でも疲れにくい。",
+        "seconds": 3,
+        "material_id": "1z_O_fm9UgzuseCRvKQG6lidgiwkuoIKg"
+      },
+      {
+        "text": "機内食で4回、店探しゼロ",
+        "narration": "食事は機内で4回。空港で店を探しません。",
+        "seconds": 3,
+        "material_id": "1UGrqAQEXz9-G7cvYotUltxvdSuMr_G6l"
+      },
+      {
+        "text": "ルートと費用はブログ",
+        "narration": "ルートと費用は、プロフィールのブログへ。",
+        "seconds": 3,
+        "material_id": "1-_WaRfSiu92zXL4R4rVu2s_T_HrCpp9E"
+      }
+    ],
+    "blog_url": "",
+    "caption": "全区間プレミアムクラスで修行すると、空港で並ぶ時間がかなり減ります。\n\n・プレミアムチェックインはプレミアムクラスでも対象\n・ダイヤモンドは専用チェックイン→専用検査場→ラウンジ\n・食事は機内で。羽田→石垣→羽田→那覇→羽田の4区間で4回\n\nルートと費用はブログにまとめています。詳しくはプロフィールのリンクから。\nあとで見返せるように保存、修行の実録はフォローしてチェックしてください。",
+    "hashtags": [
+      "#SFC修行",
+      "#ANAダイヤモンド",
+      "#プレミアムクラス",
+      "#ANAラウンジ",
+      "#マイル修行",
+      "#陸マイラー"
+    ],
+    "affiliate_card_id": "",
+    "sources": []
+  },
+  "media": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "materials": [
+    "1VnYFSxz8lByiA7HtBI11Pl0nAA8ugI1h",
+    "1JlG7zqceYRZhgA0_j9nGsv_nH36KTgz-",
+    "1yFXcNwgl9pSmiLjXNMfhPaV1cnB4jkyg",
+    "1_MkRdF_6k3wRpWMUP_Qaotm54-obYwLo",
+    "1Es0kdcgWWxA_8tSL-6_ahg8LcGfI97q8",
+    "1qOxJFYvWGerA5ZdtJXQ9TJiJPncpktrc",
+    "1z_O_fm9UgzuseCRvKQG6lidgiwkuoIKg",
+    "1UGrqAQEXz9-G7cvYotUltxvdSuMr_G6l",
+    "1-_WaRfSiu92zXL4R4rVu2s_T_HrCpp9E"
+  ],
+  "warnings": [
+    "ブログ一覧に無いURLなので外しました: https://cc-lifeblog.com/ana-diamond-shugyo-2026-pp-record/?utm_source=instagram&utm_medium=social&utm_campaign=2027w01"
+  ]
+}
