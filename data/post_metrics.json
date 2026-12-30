@@ -896,13 +896,13 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 76,
+   "impression_count": 79,
    "like_count": 1,
    "quote_count": 0,
    "reply_count": 0,
    "retweet_count": 0
   },
-  "score": 13.23
+  "score": 12.74
  },
  "2026-12-24/x-03": {
   "key": "2026-12-24/x-03",
@@ -919,13 +919,13 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 116,
+   "impression_count": 120,
    "like_count": 1,
    "quote_count": 0,
    "reply_count": 0,
    "retweet_count": 0
   },
-  "score": 8.74
+  "score": 8.45
  },
  "2026-12-25/x-01": {
   "key": "2026-12-25/x-01",
@@ -990,13 +990,13 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 83,
+   "impression_count": 88,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
    "retweet_count": 0
   },
-  "score": 0.08
+  "score": 0.09
  },
  "2026-12-25/ig-reel-sfc300": {
   "key": "2026-12-25/ig-reel-sfc300",
@@ -1104,7 +1104,7 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 19,
+   "impression_count": 20,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
@@ -1154,13 +1154,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 64,
+   "impression_count": 68,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 31.31
+  "score": 29.48
  },
  "2026-12-28/x-ppunit": {
   "key": "2026-12-28/x-ppunit",
@@ -1225,13 +1225,13 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 29,
+   "impression_count": 39,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
    "retweet_count": 0
   },
-  "score": 0.03
+  "score": 0.04
  },
  "2026-12-29/x-day5": {
   "key": "2026-12-29/x-day5",
@@ -1250,13 +1250,13 @@
   ],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 42,
+   "impression_count": 44,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 1,
    "retweet_count": 0
   },
-  "score": 47.66
+  "score": 45.5
  },
  "2026-12-29/x-hours": {
   "key": "2026-12-29/x-hours",
@@ -1273,7 +1273,78 @@
   "thread_ids": [],
   "metrics": {
    "bookmark_count": 0,
-   "impression_count": 11,
+   "impression_count": 13,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0
+  },
+  "score": 0.01
+ },
+ "2026-12-30/x-01": {
+  "key": "2026-12-30/x-01",
+  "platform": "x",
+  "kind": "post",
+  "remote_id": "2138045951130706337",
+  "posted_at": "2026-12-30T07:54:12.478169+09:00",
+  "theme": "キャンペーン（ANA公式・百貨店ANAカード決済の抽選）",
+  "intent": "キャンペーン速報",
+  "summary": "年末年始に百貨店で買い物をするなら、ANA公式の抽選キャンペーンを。\n\n・参加登録のうえ、対象百貨店でANAカード決済\n・合計1万円以上、1万円ごとに1口\n・抽選で1,000名に500〜5,000マイル\n・2027/1/15決済分まで\n\n大丸・松坂屋など対象店は公式で確認を。",
+  "blog_url": "",
+  "materials": [],
+  "url": "https://x.com/i/web/status/2138045951130706337",
+  "thread_ids": [],
+  "metrics": {
+   "bookmark_count": 0,
+   "impression_count": 5,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 0,
+   "retweet_count": 0
+  },
+  "score": 0.01
+ },
+ "2026-12-30/x-day4": {
+  "key": "2026-12-30/x-day4",
+  "platform": "x",
+  "kind": "post",
+  "remote_id": "2138120186007900289",
+  "posted_at": "2026-12-30T12:49:14.720433+09:00",
+  "theme": "SFC・ダイヤ修行（自社の実額・ブログ誘導）",
+  "intent": "ブログ誘導",
+  "summary": "短い区間は、PPの4割前後が「搭乗ポイント400」です。\n\n修行4日目は羽田→石垣→那覇→伊丹→羽田の4区間、全部プレミアムクラスで7,819PP。\n・石垣→那覇 247マイル\n・伊丹→羽田 280マイル\n\n長い区間でPPを稼ぎ、短い区間で端数を合わせる組み方です↓",
+  "blog_url": "https://cc-lifeblog.com/ana-diamond-shugyo-2026-day4/",
+  "materials": [],
+  "url": "https://x.com/i/web/status/2138120186007900289",
+  "thread_ids": [
+   "2138120199530270808"
+  ],
+  "metrics": {
+   "bookmark_count": 0,
+   "impression_count": 1,
+   "like_count": 0,
+   "quote_count": 0,
+   "reply_count": 1,
+   "retweet_count": 0
+  },
+  "score": 2000.0
+ },
+ "2026-12-30/x-03": {
+  "key": "2026-12-30/x-03",
+  "platform": "x",
+  "kind": "post",
+  "remote_id": "2138249264438665642",
+  "posted_at": "2026-12-30T21:22:06.172380+09:00",
+  "theme": "初心者向け基礎→SFC→300万円｜SFCを取るまでの3段階（夜・保存向け）",
+  "intent": "21:30投稿。今週0本の初心者向け基礎を、学びどおりSFC→300万円につなげる。1行目に「SFC」を入れたA型。保存されやすい3段階の手順型。ブログリンクは本文に入れずリプ欄へ（SFC改定のストック記事）。記録：テーマタグ=初心者向け基礎／形式=単発／予定21:30・実投稿__:__／素材なし／1行目=A（SFC始まり）／CTA=ブログ（リプ欄）／ブログ誘導あり sfc-plus-lite-300man（UTM付き）",
+  "summary": "SFCは「ANAプラチナ以上を一度達成した人」が申し込めるカードです。\n\n流れは3段階\n①年間50,000PPでプラチナ\n②達成後にSFCカードへ申込\n③2028年4月から、年300万円以上の決済でPLUS、未満はLITE（判定は2026/12/16〜2027/12/15）\n\nPPは搭乗、300万円は決済。準備は別々です。",
+  "blog_url": "",
+  "materials": [],
+  "url": "https://x.com/i/web/status/2138249264438665642",
+  "thread_ids": [],
+  "metrics": {
+   "bookmark_count": 0,
+   "impression_count": 15,
    "like_count": 0,
    "quote_count": 0,
    "reply_count": 0,
