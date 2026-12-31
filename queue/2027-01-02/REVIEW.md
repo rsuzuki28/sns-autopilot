@@ -119,3 +119,10 @@
 
 ⚠️ **要確認**
 - ブログ一覧に無いURLなので外しました: https://cc-lifeblog.com/ana-diamond-shugyo-2026-pp-record/?utm_source=instagram&utm_medium=social&utm_campaign=2027w01
+
+## 12/31 夜の自動レビュー（Claude）
+- ig-reel: 自動生成リールは自動投稿しない。外した。
+- x-01 トクたびマイル再開: 出典が報道のみ（ANA公式で未確認）。外した。
+- x-02 ANAダイナース プレミアム: 「SFC判定とセットで考えています」は本人未確認、金額の公式裏取りなし。外した。
+- x-03 SFC固定スレッド: 「記事はリプ欄に」に実際のリンク（sfc-plus-lite-300man）を入れ、法人・家族カードの扱いに「公式FAQで確認を」を追記して採用。
+- 追加 x-day3（07:42・往復で買う）、x-day2（12:52・同じルートを繰り返す／SKYコイン不可）。どちらもブログの確定値。
