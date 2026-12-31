@@ -1,0 +1,19 @@
+{
+  "id": "x-02",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2027-01-03T12:48:00+09:00",
+  "theme": "制度改定（アメックスの飲食特典終了・使い切りリマインド）",
+  "intent": "12:30投稿。持ち越し時事①（1/10までに出す予定だった使い切りリマインド）。締切1/29・1/31の3日以上前。今週の速報枠（週1本）をこれで使う。11月の告知投稿とは切り口を変え、ホテルダイニング特典の予約締切1/29を追加。",
+  "text": "1月で終わるアメックスの飲食特典です（公式）。\n\n1/31で終了\n・プラチナ：レストラン15%割引、カフェコーヒー特典\n・全対象カード：ホテルダイニング特典（予約は1/29まで）\n\nグリーン、ゴールド、ゴールド・プリファードは前者2つが継続。\n予約が要るものは早めに。",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.americanexpress.com/jp/index/offers/Topics/2026/amex-news-034.html",
+    "https://www.americanexpress.com/ja-jp/benefits/lifestyle/dining/hotel-dining/"
+  ],
+  "blog_url": "",
+  "media": [],
+  "materials": [],
+  "warnings": []
+}
