@@ -1,0 +1,26 @@
+{
+  "id": "x-03",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2027-01-02T21:26:00+09:00",
+  "theme": "ANAマイル・SFC｜【固定用】SFC 300万円まとめスレッド（テーマタグ：制度改定／形式：スレッド4ツイート／予定21:30／1行目の型A）",
+  "intent": "夜のSFC枠（今週のスレッド1本目）。持ち越しの固定用まとめ（300万円の線引き／LITEの誤解訂正／経営者の法人カード注意／ブログはリプ欄）を全文で用意。投稿後にプロフィールへ固定し、SFC記事への誘導を常設する",
+  "text": "SFCの300万円、固定用に要点をまとめます（ANA公式・1/2確認）。\n\n・判定：2026/12/16〜2027/12/15の決済\n・対象：ANAカード・ANA Pay\n・2028年4月〜 300万円以上→SFC PLUS、未満→SFC LITE\n\n既存のSFC会員も対象。届かなくても退会にはなりません。",
+  "thread": [
+    "SFC LITEでよく見る誤解は「SFCを失う」です。\n\nLITEでもSFCは持ち続けられます。\n変わるのはスターアライアンスでの扱い（PLUSはゴールド維持、LITEはシルバー）。\n\nANAラウンジの扱いは9月に見直しが入っています。古い記事ではなく、公式の比較表で確認を。",
+    "経営者が見落としやすいのは法人カードです。\n\n・ANAカード〈法人用〉の決済は300万円に入らない\n・家族カードは本会員の決済に合算\n\n経費を法人カードに集めている人は、個人のANAカードだけで年300万円に届くか、先に試算しておくと安心です。細かい扱いはANA公式のFAQで確認を。",
+    "PLUSとLITEの分かれ目を、修行勢の損得で整理した記事です。\nhttps://cc-lifeblog.com/sfc-plus-lite-300man/\n\n判定の締めは2027/12/15。\nこの投稿は固定しておくので、保存して見返してください。"
+  ],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/jp/amc/premium/sfc/update2026/",
+    "https://cad.www.ana.co.jp/ja/jp/promotion/sfc/update-2026-revised/",
+    "https://www.aviationwire.jp/archives/342406"
+  ],
+  "blog_url": "https://cc-lifeblog.com/sfc-plus-lite-300man/",
+  "media": [],
+  "materials": [],
+  "warnings": [
+    "ブログ一覧に無いURLなので外しました: https://cc-lifeblog.com/sfc-plus-lite-300man/?utm_source=x&utm_medium=social&utm_campaign=2027w01"
+  ]
+}
