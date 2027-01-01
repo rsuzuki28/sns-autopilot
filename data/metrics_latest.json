@@ -1,84 +1,6 @@
 {
-  "updated_at": "2027-01-01T06:01:44.509099+09:00",
+  "updated_at": "2027-01-02T06:27:34.926097+09:00",
   "posts": [
-    {
-      "key": "2026-12-18/x-01",
-      "platform": "x",
-      "kind": "post",
-      "remote_id": "2133695035455475936",
-      "posted_at": "2026-12-18T07:45:13.598349+09:00",
-      "theme": "空港ラウンジ・ダイヤモンドの動線（朝の軽め・写真付き）",
-      "intent": "朝は軽めの実体験で、ダイヤの価値を「時短」で見せる。記録｜テーマタグ:ラウンジ・特典／形式:単発・写真1枚／予定07:30・実投稿（記入）／素材:有（素材なし版は本文のみで成立）／1行目:A（キーワード）／CTA:なし／ブログ誘導:なし",
-      "summary": "ANA SUITE LOUNGEの入口。\nこの時期はクリスマスリースが飾られています。\n\nダイヤモンドになって一番効いているのは、専用チェックインからラウンジまでの動線。\n忙しい人ほど、修行で得られる実利は「空港での時短」だと感じています。",
-      "blog_url": "",
-      "materials": [
-        "1yGsjl_1poJhVI3Jpov3yhJeXucrx2_Mh"
-      ],
-      "url": "https://x.com/i/web/status/2133695035455475936",
-      "thread_ids": [],
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 36,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "score": 0.04
-    },
-    {
-      "key": "2026-12-18/x-03",
-      "platform": "x",
-      "kind": "post",
-      "remote_id": "2133765325300621332",
-      "posted_at": "2026-12-18T12:24:41.693835+09:00",
-      "theme": "ANAダイヤモンド2027年度：決済額の集計は締切済み、残りは12/31までのPP",
-      "intent": "伸びる型（制度×保有者の一人称×決済額で線引き）。12/31締切の13日前に、残る行動はPPだけと整理し保存を狙う。記録｜テーマタグ:制度改定／形式:スレッド4ツイート／予定18:30・実投稿（記入）／素材:無／1行目:A（数字）／CTA:二択の問いかけ（金額）／ブログ誘導:なし",
-      "summary": "500万円か、400万円か。\nANAダイヤモンド（2027年度）は、ANAカード・ANA Payの決済額で必要なPPが変わります。\n\n・50,000PP＋7サービス以上＋500万円\n・80,000PP＋7サービス以上＋400万円\n\nこのうち決済額とサービス数の集計は、12/15で締め切られました。",
-      "blog_url": "",
-      "materials": [],
-      "url": "https://x.com/i/web/status/2133765325300621332",
-      "thread_ids": [
-        "2133765339213136053",
-        "2133765352999747987",
-        "2133765366807503182"
-      ],
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 43,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 0
-      },
-      "score": 46.55
-    },
-    {
-      "key": "2026-12-18/x-04",
-      "platform": "x",
-      "kind": "post",
-      "remote_id": "2133900081145200694",
-      "posted_at": "2026-12-18T21:20:06.655649+09:00",
-      "theme": "マリオットアメックス・プレミアム：無料宿泊400万円と年会費82,500円を決済額で線引き",
-      "intent": "21:30必達枠。165インプの「300万円。」型を、保有カードの値上げ×決済額の線引きで再検証。入会特典の時期に合わせて「作る前の判断材料」として保存を狙う。記録｜テーマタグ:年会費回収／形式:スレッド3ツイート／予定21:30・実投稿（記入）／素材:無／1行目:A（数字）／CTA:二択の問いかけ（金額）／ブログ誘導:なし（該当記事が旧年会費のため）",
-      "summary": "400万円。\nマリオットアメックス・プレミアムを2025/8/21以降に申し込んだ人が、無料宿泊（最大75,000ポイント・1泊）をもらうための年間利用額です。\n\n改定前は150万円・最大50,000ポイント。\n保有者の私も、年会費は82,500円（改定前49,500円）になりました。",
-      "blog_url": "",
-      "materials": [],
-      "url": "https://x.com/i/web/status/2133900081145200694",
-      "thread_ids": [
-        "2133900094957117898",
-        "2133900108714430763"
-      ],
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 14,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 0
-      },
-      "score": 142.87
-    },
     {
       "key": "2026-12-19/x-01",
       "platform": "x",
@@ -478,13 +400,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 20,
+        "impression_count": 22,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 100.02
+      "score": 90.93
     },
     {
       "key": "2026-12-27/x-01",
@@ -553,13 +475,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 80,
+        "impression_count": 81,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 25.08
+      "score": 24.77
     },
     {
       "key": "2026-12-28/x-ppunit",
@@ -624,7 +546,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 40,
+        "impression_count": 42,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -695,7 +617,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 7,
+        "impression_count": 8,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -720,13 +642,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 1,
+        "impression_count": 3,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 2000.0
+      "score": 666.67
     },
     {
       "key": "2026-12-30/x-03",
@@ -743,7 +665,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 30,
+        "impression_count": 32,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -791,13 +713,61 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 8,
+        "impression_count": 22,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "score": 0.01
+      "score": 0.02
+    },
+    {
+      "key": "2027-01-01/x-01",
+      "platform": "x",
+      "kind": "post",
+      "remote_id": "2138770923205296171",
+      "posted_at": "2027-01-01T07:54:59.456742+09:00",
+      "theme": "新年のあいさつ",
+      "intent": "朝の軽め枠。元日の挨拶＋公式日付だけの実用情報1つ。記録欄：テーマタグ=ラウンジ・特典／形式=単発・写真付き（機窓の雲海）／予定時刻07:40・実投稿時刻=____／素材=あり／1行目の型=挨拶（A/B対象外）／CTA=なし／ブログ誘導=なし／他アカウントへのリプ実施件数=____",
+      "summary": "あけましておめでとうございます。\n\n修行中に機内の窓から見た雲の上です。\n今年もANAのマイル・SFC・プレミアムクラスの実額と、制度の変更点を公式で確かめて発信していきます。\n\n本年もよろしくお願いいたします。",
+      "blog_url": "",
+      "materials": [
+        "1hJ2xtzpxlqe_3mKWoRZrXwA_UAonY2Si"
+      ],
+      "url": "https://x.com/i/web/status/2138770923205296171",
+      "thread_ids": [],
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 20,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "score": 0.02
+    },
+    {
+      "key": "2027-01-01/x-02",
+      "platform": "x",
+      "kind": "post",
+      "remote_id": "2138844891149124063",
+      "posted_at": "2027-01-01T12:48:54.647591+09:00",
+      "theme": "制度改定（ANA×IHG新提携・ステイタスマッチの泊数）",
+      "intent": "今週の速報枠（週1本）。1月開始の制度を開始月の初日に出す。1行目に「SFC」を入れ、SFC保有者に関係する形にする。記録欄：テーマタグ=制度改定／形式=単発・文字のみ／予定時刻12:30・実投稿時刻=____／素材=なし／1行目の型=A（キーワード始まり）／CTA=なし／ブログ誘導=なし／他アカウントへのリプ実施件数=____",
+      "summary": "ANA×IHGの新しい提携が2027年1月から順次始まります（ANA公式）。\n\nアカウント連携で、ANAのステイタスに応じてIHGの判定に数える泊数がもらえます。\n・ダイヤモンド＋More 68泊\n・ダイヤモンド 38泊\n・プラチナ 20泊\n・ブロンズ 10泊\n・ステイタスなし 5泊\n\n登録の詳細は公式で確認を。",
+      "blog_url": "",
+      "materials": [],
+      "url": "https://x.com/i/web/status/2138844891149124063",
+      "thread_ids": [],
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 21,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "score": 0.02
     },
     {
       "key": "2026-12-09/ig-carousel",
