@@ -89,3 +89,9 @@
 - ブログ一覧に無いURLなので外しました: https://cc-lifeblog.com/sfc-plus-lite-300man/?utm_source=x&utm_medium=social&utm_campaign=2027w01
 
 出典: https://www.ana.co.jp/ja/jp/amc/super-flyers-card/update2026/
+
+## 1/1 夜の自動レビュー（Claude）
+- x-01 お品書き: お品書きから読んだ料理名は書かない方針のため一般的な表現に。写真左端の衣服部分を切り取って採用。
+- x-02 アメックス飲食特典の終了: アメックス公式で「1/31終了」を確認できず。外した。
+- x-03 SFC 300万円スレッド: 1/2に同じ固定スレッドを投稿予定のため重複。外した。
+- 追加 x-day1（12:48）: 1日目で5万PPの約24%（1日目記事の誘導、12/27から1週間）。1/3はXが2本。
