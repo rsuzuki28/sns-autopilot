@@ -1,29 +1,6 @@
 {
-  "updated_at": "2026-12-31T05:52:40.162325+09:00",
+  "updated_at": "2027-01-01T06:01:44.509099+09:00",
   "posts": [
-    {
-      "key": "2026-12-17/x-final",
-      "platform": "x",
-      "kind": "post",
-      "remote_id": "2133333900038414786",
-      "posted_at": "2026-12-17T07:50:12.110518+09:00",
-      "theme": "SFC・ダイヤ修行（最終日）",
-      "intent": "12/15依頼：木曜までの投稿（手動作成）",
-      "summary": "今日がダイヤ修行の最終日。\n\n残りは4,757PP。\n羽田→伊丹→新千歳→羽田の3区間で4,985PPの予定なので、予定どおり飛べば50,228PPで終わります。\n\n5日間・19便。最後まで全区間プレミアムクラスです。",
-      "blog_url": "",
-      "materials": [],
-      "url": "https://x.com/i/web/status/2133333900038414786",
-      "thread_ids": [],
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 7,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "score": 0.01
-    },
     {
       "key": "2026-12-18/x-01",
       "platform": "x",
@@ -451,7 +428,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 22,
+        "impression_count": 23,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -526,7 +503,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 20,
+        "impression_count": 23,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -576,13 +553,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 68,
+        "impression_count": 80,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 29.48
+      "score": 25.08
     },
     {
       "key": "2026-12-28/x-ppunit",
@@ -622,7 +599,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 5,
+        "impression_count": 6,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -647,7 +624,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 39,
+        "impression_count": 40,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -672,13 +649,13 @@
       ],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 44,
+        "impression_count": 45,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "score": 45.5
+      "score": 44.49
     },
     {
       "key": "2026-12-29/x-hours",
@@ -718,7 +695,7 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 5,
+        "impression_count": 7,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -766,7 +743,55 @@
       "thread_ids": [],
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 15,
+        "impression_count": 30,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "score": 0.03
+    },
+    {
+      "key": "2026-12-31/x-01",
+      "platform": "x",
+      "kind": "post",
+      "remote_id": "2138410324785291471",
+      "posted_at": "2026-12-31T08:02:06.088952+09:00",
+      "theme": "機内の小さな快適さ（大晦日の朝・軽め）",
+      "intent": "07:40投稿。年末の朝に軽く読める写真付きの単発投稿。プレミアムクラスの快適さを実体験で見せる（PP・費用の話は入れない）。テーマタグ：マイル旅行実例／形式：単発・写真あり／1行目の型：その他（A/B外）／CTA：なし",
+      "summary": "大晦日の朝なので軽めに。\n修行中、プレミアムクラスで出た小さな焼き菓子です。\n\n1日に何区間も乗る日は、食事のあとにこういう1品があると助かります。\n\n今年も読んでいただき、ありがとうございました。",
+      "blog_url": "",
+      "materials": [
+        "1SaF2zv2YZEFudK4HDSyizgj0kuIf8b8z"
+      ],
+      "url": "https://x.com/i/web/status/2138410324785291471",
+      "thread_ids": [],
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "score": 0.0
+    },
+    {
+      "key": "2026-12-31/x-rate",
+      "platform": "x",
+      "kind": "post",
+      "remote_id": "2138614170400735567",
+      "posted_at": "2026-12-31T21:32:06.549753+09:00",
+      "theme": "SFC・ダイヤ修行（自社の実額）",
+      "intent": "保存",
+      "summary": "プレミアムクラスの「積算率」は、運賃で変わります。修行5日間で使った運賃です（搭乗時点）。\n\n・シンプル 120％\n・スタンダード 130％\n・株主優待割引 130％\n・ANAカード優待割引 150％\n\n同じ区間でも運賃でPPが変わります。来年の修行の参考に。最新の条件はANA公式で確認を。",
+      "blog_url": "",
+      "materials": [],
+      "url": "https://x.com/i/web/status/2138614170400735567",
+      "thread_ids": [],
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 8,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
