@@ -1,0 +1,20 @@
+{
+  "id": "x-03",
+  "platform": "x",
+  "kind": "post",
+  "scheduled_at": "2027-01-05T21:33:00+09:00",
+  "theme": "SFC｜300万円を判定期間12か月で割ると月25万円（1/1起点のペース確認）",
+  "intent": "21:30 夜のSFC枠（週5本のうち1本）。型A（1行目に『SFC』『300万円』＋数字）。切り口は③日付起点：判定開始から約3週間の時点で、年300万円を月25万円のペースに置き換え、年明けに明細を確認する行動につなげる。ブログ誘導はリプ欄（今週の誘導1本目）。",
+  "text": "SFCの300万円は、月25万円。\n判定期間の12か月で割った目安です。\n\n・判定：2026/12/16〜2027/12/15\n・ANAカード・ANA Payの決済が対象\n・ANAカード〈法人用〉は入らない\n\n12/16以降の分、月25万円ペースか明細で確認を。",
+  "thread": [],
+  "affiliate_card_id": "",
+  "sources": [
+    "https://www.ana.co.jp/ja/jp/amc/super-flyers-card/update2026/"
+  ],
+  "blog_url": "",
+  "media": [],
+  "materials": [],
+  "warnings": [
+    "ブログ一覧に無いURLなので外しました: https://cc-lifeblog.com/sfc-plus-lite-300man/?utm_source=x&utm_medium=social&utm_campaign=2027w01"
+  ]
+}
