@@ -126,3 +126,10 @@
 - ブログ一覧に無いURLなので外しました: https://cc-lifeblog.com/sfc-plus-lite-300man/?utm_source=instagram&utm_medium=social&utm_campaign=2027w01
 
 出典: https://www.ana.co.jp/ja/jp/amc/super-flyers-card/update2026/ / https://www.ana.co.jp/ja/jp/amc/premium/overview/status-life/ / https://www.watch.impress.co.jp/docs/news/2104424.html
+
+## 1/2 夜の自動レビュー（Claude）
+- ig-reel: 自動生成リールは自動投稿しない。外した。
+- x-01 ノートPCの写真: PCの画面が写り、左端に人物の一部が入っているため外した。
+- x-02 トクたびマイル再開: 出典が報道のみ（ANA公式で未確認）。外した。
+- x-03 SFC固定スレッド: 1/2に同じ固定スレッドを投稿済み。PLUS/LITEは1/5まで使わない、「SFCのANAダイナース プレミアムをメインに使うダイヤモンド会員」は本人未確認、出典にブログを含む。外した。
+- 追加 x-hub（12:33）: まとめページの誘導（12/27から1週間）。1/4はXが1本。
